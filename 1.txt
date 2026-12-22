@@ -1,0 +1,1104 @@
+2720 /sdcard/deepbuffer-window.txt
+12-22 17:06:20.084  2334  3069 D BiometricScheduler: [Started] {[24] com.android.server.biometrics.sensors.face.aidl.FaceResetLockoutClient, proto=12, owner=android, cookie=0, requestId=-1, userId=0}
+12-22 17:06:20.085  2334  3069 V BiometricSchedulerOperation: started: {[24] com.android.server.biometrics.sensors.face.aidl.FaceResetLockoutClient, proto=12, owner=android, cookie=0, requestId=-1, userId=0}, State: 2
+12-22 17:06:20.091  3265  4171 D BiometricStatusRepositoryImpl: authenticationState updated: Stopped(biometricSourceType=FINGERPRINT, requestReason=NotRunning)
+12-22 17:06:20.100  3245  3245 D NfcService: Don't start polling when KeyguardLocked
+12-22 17:06:20.116 21164 21164 E         : [6-005a]aw8622x_haptic_stop enter
+12-22 17:06:20.117 21164 21164 E         : [6-005a]aw8622x_haptic_stop entered standby! glb_state=0x00
+12-22 17:06:20.120 21164 21164 E         : [6-005a]aw8622x_haptic_upload_lra write f0_cali_data to trim_lra = 0x3C
+12-22 17:06:20.106  1550 22673 D vendor.qti.vibratorOL: Starting on on another thread
+12-22 17:06:20.123 21164 21164 E         : [6-005a]aw8622x_haptic_stop enter
+12-22 17:06:20.124 21164 21164 E         : [6-005a]aw8622x_haptic_stop entered standby! glb_state=0x00
+12-22 17:06:20.108  2334  3473 I wm_set_resumed_activity: [0,com.zvooq.openplay/.app.view.MainActivity,resumeTopActivity - onActivityStateChanged]
+12-22 17:06:20.108  2334  3473 I wm_resume_activity: [0,230786748,9,com.zvooq.openplay/.app.view.MainActivity]
+12-22 17:06:20.118  3861  3861 I wm_on_restart_called: [230786748,com.zvooq.openplay.app.view.MainActivity,performRestart,0]
+12-22 17:06:20.124  3265  3265 I KeyguardTransitionRepository: STARTED transition: TransitionStep(from=LOCKSCREEN, to=GONE, value=0.0, transitionState=STARTED, ownerName=FromLockscreenTransitionInteractor(keyguard interactor says keyguard is going away))
+12-22 17:06:20.129  2334  3473 D WindowManager: setClientSurface Surface(name=SnapshotStartingWindow for taskId=9 - task-snapshot-surface#744)/@0x9b14e7a for a7358e9 SnapshotStartingWindow for taskId=9
+12-22 17:06:20.133  3861  3861 I wm_on_start_called: [230786748,com.zvooq.openplay.app.view.MainActivity,handleStartActivity,15]
+12-22 17:06:20.140  2334  2534 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] flags= 0 errorCallbackToken=null taskFragmentOrganizer=null }
+12-22 17:06:20.141  2334  2534 V WindowManager:         {WCT{RemoteToken{dc0bcfe Task{71ecf4d #9 type=standard A=10328:com.zvooq.openplay nonResizable}}} m=TO_FRONT f=FLAG_CHANGED_INTERACTIVE p=WCT{RemoteToken{55d2c0c DefaultTaskDisplayArea@22198210}} leash=Surface(name=Task=9#361)/@0x5b9a280 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1 winMode=1 userId=0},
+12-22 17:06:20.144  3265  3795 V WindowManagerShell: start keyguard going-away transition, info = {id=186 t=TO_BACK f=0x104 trk=0 r=[0@Point(0, 0)] c=[{m=TO_FRONT f=FLAG_CHANGED_INTERACTIVE p=WCT{android.os.BinderProxy@6601a35} leash=Surface(name=Task=9#361)/@0xfa74b2a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1 winMode=1 userId=0},{m=TO_FRONT f=FLAG_IS_TASK_DISPLAY_AREA leash=Surface(name=DefaultTaskDisplayArea#9)/@0xf9dfd1b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}]}
+12-22 17:06:20.144  3265  3795 D KeyguardService: Starts IRemoteAnimationRunner: info={id=186 t=TO_BACK f=0x104 trk=0 r=[0@Point(0, 0)] c=[{m=TO_FRONT f=FLAG_CHANGED_INTERACTIVE p=WCT{android.os.BinderProxy@6601a35} leash=Surface(name=Task=9#361)/@0xfa74b2a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1 winMode=1 userId=0},{m=TO_FRONT f=FLAG_IS_TASK_DISPLAY_AREA leash=Surface(name=DefaultTaskDisplayArea#9)/@0xf9dfd1b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}]}
+12-22 17:06:20.146  3265  3265 D KeyguardViewMediator: handleStartKeyguardExitAnimation startTime=0 fadeoutDuration=0
+12-22 17:06:20.146  3265  3265 D KeyguardUnlock: playCannedUnlockAnimation, surfaceBehindEntryAnimator#start
+12-22 17:06:20.146  3265  3265 D KeyguardViewMediator: KeyguardViewMediator queue processing message: START_KEYGUARD_EXIT_ANIM
+12-22 17:06:20.162 21164 21164 E         : [6-005a]aw8622x_haptic_stop enter
+12-22 17:06:20.163 21164 21164 E         : [6-005a]aw8622x_haptic_stop wait for standby, glb_state=0x07
+12-22 17:06:20.165 21164 21164 E         : [6-005a]aw8622x_haptic_stop entered standby! glb_state=0x00
+12-22 17:06:20.168 21164 21164 E         : [6-005a]aw8622x_haptic_upload_lra write f0_cali_data to trim_lra = 0x3C
+12-22 17:06:20.180 21164 21164 E         : [6-005a]aw8622x_haptic_stop enter
+12-22 17:06:20.181 21164 21164 E         : [6-005a]aw8622x_haptic_stop entered standby! glb_state=0x00
+12-22 17:06:20.183 21164 21164 E         : [6-005a]aw8622x_haptic_upload_lra write f0_cali_data to trim_lra = 0x3C
+12-22 17:06:20.187 21164 21164 E         : [6-005a]aw8622x_haptic_stop enter
+12-22 17:06:20.187 21164 21164 E         : [6-005a]aw8622x_haptic_stop entered standby! glb_state=0x00
+12-22 17:06:20.164  1550 22687 D vendor.qti.vibratorOL: Starting on on another thread
+12-22 17:06:20.193  3861  3861 I wm_on_resume_called: [230786748,com.zvooq.openplay.app.view.MainActivity,RESUME_ACTIVITY,1]
+12-22 17:06:20.199  3861  3861 I wm_on_top_resumed_gained_called: [230786748,com.zvooq.openplay.app.view.MainActivity,topWhenResuming]
+12-22 17:06:20.204  2334  3751 D WindowManager: setClientSurface Surface(name=VRI-com.zvooq.openplay/com.zvooq.openplay.app.view.MainActivity#747)/@0x8f5c5b8 for c21033d com.zvooq.openplay/com.zvooq.openplay.app.view.MainActivity
+12-22 17:06:20.220 21164 21164 E         : [6-005a]aw8622x_haptic_stop enter
+12-22 17:06:20.220 21164 21164 E         : [6-005a]aw8622x_haptic_stop wait for standby, glb_state=0x07
+12-22 17:06:20.223 21164 21164 E         : [6-005a]aw8622x_haptic_stop entered standby! glb_state=0x00
+12-22 17:06:20.226 21164 21164 E         : [6-005a]aw8622x_haptic_upload_lra write f0_cali_data to trim_lra = 0x3C
+12-22 17:06:20.217  3232  3948 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:150 Scan: in shim layer stopped
+12-22 17:06:20.218  3232  3948 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:150 Scan: in shim layer started
+12-22 17:06:20.219  3232  3616 I bluetooth: system/gd/hci/le_scanning_manager_impl.cc:778 stop_scan: Scanning already stopped, return. caller=configure_scan
+12-22 17:06:20.220  3891  3891 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START xflg=0x4 pkg=com.google.android.gms }
+12-22 17:06:20.220  3891  3891 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START xflg=0x4 pkg=com.google.android.gms }
+12-22 17:06:20.259  2334  3751 W PackageConfigPersister: App-specific configuration not found for packageName: com.zvooq.openplay and userId: 0
+12-22 17:06:20.260  2334  3751 W PackageConfigPersister: App-specific configuration not found for packageName: com.zvooq.openplay and userId: 0
+12-22 17:06:20.291  3861  3861 I viewroot_draw_event: [VRI[MainActivity]214d212,Start draw after previous draw not visible]
+12-22 17:06:20.383  3861  3872 W .zvooq.openplay: Suspending all threads took: 29.395ms
+12-22 17:06:20.468  2334  3496 I MR2ServiceImpl: setDiscoveryRequestWithRouter2 | router: com.zvooq.openplay(id: 6), discovery request: RouteDiscoveryRequest{ preferredFeatures={com.google.android.gms.cast.CATEGORY_CAST/1879C32F///ALLOW_IPV6, android.media.route.feature.REMOTE_PLAYBACK}, activeScan=false }
+12-22 17:06:20.550  3861  3872 I .zvooq.openplay: Background concurrent mark compact GC freed 17MB AllocSpace bytes, 230(10MB) LOS objects, 72% free, 35MB/131MB, paused 31.233ms,34.050ms total 304.187ms
+12-22 17:06:20.553  2334  2495 D FaceProvider/default: Starting watchdog for face
+12-22 17:06:20.553  2334  2495 E BiometricScheduler: Current operation is null,no need to start watchdog
+12-22 17:06:20.571  3265  3265 W ConstraintSet: id unknown media_action_barrier_start
+12-22 17:06:20.573  2334  2491 W System  : A resource failed to call HardwareBuffer.close. 
+12-22 17:06:20.578  1461  4354 D AHAL: AudioStream: out_update_source_metadata_v7: 1000: track count is 1 for usecase(1: low-latency-playback)
+12-22 17:06:20.578  1461  4354 D AHAL: AudioStream: out_update_source_metadata_v7: 1032: Source metadata usage:13 content_type:4
+12-22 17:06:20.578  1461  4354 D AHAL: AudioStream: SetAggregateSourceMetadata: 3602: Agreegated Source metadata usage:13 content_type:4
+12-22 17:06:20.580  2334  3760 D FingerprintProvider/default: Starting watchdog for fingerprint
+12-22 17:06:20.580  2334  3760 E BiometricScheduler: Current operation is null,no need to start watchdog
+12-22 17:06:20.580  1461  4992 D AHAL: AudioStream: AutoPerfLock: 131: (Acquired) perf_lock_handle: 0x389, count: 1
+12-22 17:06:20.580  1461  4992 I AHAL: AudioStream: Open: 2844: Enter: OutPrimary usecase(1: low-latency-playback)
+12-22 17:06:20.580  1461  4992 D AHAL: AudioStream: Open: 2850: no_of_devices 1
+12-22 17:06:20.580  1461  4992 D AHAL: AudioStream: Open: 2905: halInputFormat 6 halOutputFormat 6 palformat 21
+12-22 17:06:20.580  1461  4992 I PAL: ResourceManager: getParameter: 9027: get parameter for HIFI PCM Filter
+12-22 17:06:20.580  1461  4992 D AHAL: AudioStream: Open: 2965: channels 2 samplerate 48000 format id 21, stream type 1  stream bitwidth 24
+12-22 17:06:20.601 16032 16032 I [Awinic][5-0035]aw882xx_startup: playback enter
+12-22 17:06:20.580  1461  4992 D AHAL: AudioStream: Open: 2966: msample_rate 0 mchannels 0 mNoOfOutDevices 1
+12-22 17:06:20.580  1461  4992 I PAL: API: pal_stream_open: 194: Enter, stream type:1
+12-22 17:06:20.580  1461  4992 I PAL: ResourceManager: isStreamSupported: 2611: config suppported
+12-22 17:06:20.580  1461  4992 I PAL: Device: setDeviceAttributes: 335: DeviceAttributes for Device Id 3 updated
+12-22 17:06:20.580  1461  4992 I PAL: ResourceManager: allocateFrontEndIds: 6293: allocateFrontEndIds: front end 117
+12-22 17:06:20.580  1461  4992 I PAL: PayloadBuilder: populateStreamKV: 2619: stream type 1
+12-22 17:06:20.580  1461  4992 I PAL: PayloadBuilder: getSelectorValues: 2446: Direction: 1
+12-22 17:06:20.580  1461  4992 I PAL: PayloadBuilder: getSelectorValues: 2462: Instance: 1
+12-22 17:06:20.580  1461  4992 I PAL: PayloadBuilder: findKVs: 2315: key: 0xa1000000 value: 0xa100000e
+12-22 17:06:20.580  1461  4992 I PAL: PayloadBuilder: findKVs: 2315: key: 0xab000000 value: 0x1
+12-22 17:06:20.580  1461  4992 I PAL: PayloadBuilder: populateDeviceKV: 2733: Enter device id:3
+12-22 17:06:20.580  1461  4992 I PAL: PayloadBuilder: findKVs: 2328: key: 0xa2000000 value: 0xa2000001
+12-22 17:06:20.580  1461  4992 I PAL: PayloadBuilder: populateDeviceKV: 2761: Exit device id:3, status 0
+12-22 17:06:20.581  1461  4992 I PAL: PayloadBuilder: populateDevicePPKV: 2874: Rx device id:3
+12-22 17:06:20.581  1461  4992 I PAL: PayloadBuilder: getSelectorValues: 2516: stream type: 1
+12-22 17:06:20.581  1461  4992 I PAL: PayloadBuilder: findKVs: 2315: key: 0xa2000000 value: 0xa2000001
+12-22 17:06:20.581  1461  4992 I PAL: PayloadBuilder: findKVs: 2315: key: 0xac000000 value: 0xac000002
+12-22 17:06:20.581  1461  4992 I PAL: PayloadBuilder: populateDevicePPCkv: 3071: SpeakerProt Status[0], RAS Status[0]
+12-22 17:06:20.581  1512  4995 I AGM: device: device_set_metadata: 744 Setting device metadata for MI2S-LPAIF-RX-PRIMARY
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 86 GKV size:1
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 93 
+12-22 17:06:20.581  1512  4995 D AGM: metadata: CKV count:0
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 98 
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 101 property count:2
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 108 
+12-22 17:06:20.581  1512  4995 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:20.581  1512  4995 D AGM: metadata: 
+12-22 17:06:20.581  1512  5154 I AGM: session: session_obj_set_sess_aif_metadata: 1827 Setting metadata for sess aif id 15
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 86 GKV size:2
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 89 key:0xac000000, value:0xac000002 
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 93 
+12-22 17:06:20.581  1512  5154 D AGM: metadata: CKV count:2
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 96 key:0xd2000000, value:0x0 
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 96 key:0xa5000000, value:0xbb80 
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 98 
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 101 property count:1
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 108 
+12-22 17:06:20.581  1512  5154 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:20.581  1512  5154 D AGM: metadata: 
+12-22 17:06:20.581  1512  5154 I AGM: session: session_obj_set_sess_aif_metadata: 1847 Exit
+12-22 17:06:20.581  1512  1512 D agm_server_wrapper: Aif id 15 already added to session list of 117
+12-22 17:06:20.581  1512  1512 I AGM: API: agm_session_aif_connect: 603 connecting aifid:15 with session id=117
+12-22 17:06:20.581  1461  4992 I PAL: Device: open: 457: Enter. deviceCount 0 for device id 3 (PAL_DEVICE_OUT_SPEAKER)
+12-22 17:06:20.581  1461  4992 I PAL: SessionAlsaUtils: setDeviceMediaConfig: 967: MI2S-LPAIF-RX-PRIMARY rate ch fmt data_fmt 48000 1 10 1
+12-22 17:06:20.581  1461  4992 I PAL: Device: open: 497: Exit. deviceCount 1 for device id 3 (PAL_DEVICE_OUT_SPEAKER), exit status: 0
+12-22 17:06:20.581  1461  4992 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:20.581  1461  4992 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:20.581  1461  4992 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:20.581  1461  4992 I PAL: API: pal_stream_open: 230: Exit. Value of stream_handle 0xb400007422829810K, status 0
+12-22 17:06:20.581  1461  4992 D AHAL: AudioStream: GetBufferSize: 2800: type 1
+12-22 17:06:20.581  1461  4992 D AHAL: AudioStream: Open: 3110: fragment_size_ 1152 fragments_ 2
+12-22 17:06:20.581  1461  4992 D AHAL: AudioStream: Open: 3140: Exit ret: 0
+12-22 17:06:20.581  1461  4992 D AHAL: AudioStream: ~AutoPerfLock: 141: (release) perf_lock_handle: 0x389, count: 1
+12-22 17:06:20.581  1461  4992 D AHAL: AudioStream: ~AutoPerfLock: 145: Releasing perf_lock_handle: 0x389
+12-22 17:06:20.581  1461  4992 D AHAL: AudioStream: AutoPerfLock: 131: (Acquired) perf_lock_handle: 0x38a, count: 1
+12-22 17:06:20.581  1461  4992 I PAL: API: pal_stream_start: 294: Enter. Stream handle 0xb400007422829810K
+12-22 17:06:20.581  1461  4992 I PAL: SessionAlsaUtils: setDeviceMediaConfig: 967: MI2S-LPAIF-RX-PRIMARY rate ch fmt data_fmt 48000 1 10 1
+12-22 17:06:20.581  1461  4992 I PAL: ResourceManager: voteSleepMonitor: 1603: Enter for stream type 1
+12-22 17:06:20.582  1461  4992 I PAL: ResourceManager: voteSleepMonitor: 1655: Voting done for nlpi use case, lpi votes 1, nlpi votes : 1
+12-22 17:06:20.582  1461  4992 D agm_client_wrapper: agm_session_open called with handle = 0x72363e4ad8 , *handle = 0
+12-22 17:06:20.584  2334  2534 V WindowManager: Finish Transition (#186): created at 12-22 17:06:20.101 collect-started=0.058ms request-sent=0.082ms started=16.205ms ready=16.155ms sent=37.78ms commit=16.937ms finished=482.472ms
+12-22 17:06:20.585  1512 16032 D AGM: graph: graph_open: 565 entry
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 86 GKV size:4
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 89 key:0xa1000000, value:0xa100000e 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 89 key:0xab000000, value:0x1 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 89 key:0xac000000, value:0xac000002 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 93 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: CKV count:3
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 96 key:0xa4000000, value:0xf 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 96 key:0xd2000000, value:0x0 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 96 key:0xa5000000, value:0xbb80 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 98 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 101 property count:4
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 106 0x1 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 108 
+12-22 17:06:20.585  1512 16032 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:20.585  1512 16032 D AGM: metadata: 
+12-22 17:06:20.585  1512 16032 D AGM: graph: print_graph_alias: 2248 gsl_get_graph_alias failed: ret = 19
+12-22 17:06:20.585  1512 16032 D AGM: graph: graph_open: 645 miid 40bd mid 7001000 tag c0000002
+12-22 17:06:20.585  1512 16032 D AGM: graph: graph_open: 693 miid 42d7 mid 700100a tag c0000004
+12-22 17:06:20.585  1512 16032 D AGM: graph: graph_open: 645 miid 40c4 mid 7001019 tag c0000006
+12-22 17:06:20.585  1512 16032 D AGM: graph: graph_open: 645 miid 40bf mid 7001005 tag c000000e
+12-22 17:06:20.585  1512 16032 D AGM: graph: graph_open: 645 miid 40c0 mid 7001003 tag c0000010
+12-22 17:06:20.585  1512 16032 D AGM: graph: graph_open: 645 miid 4165 mid 7001032 tag c0000013
+12-22 17:06:20.590  1512 16032 D AGM: graph: graph_open: 724 graph_handle 0x147534c
+12-22 17:06:20.590  1512 16032 D AGM: graph: graph_open: 759 exit, ret 0
+12-22 17:06:20.590  1461  4992 D agm_client_wrapper: agm_session_open Received handle = 0x72363e4ad8 , *handle = b40000781a489a90
+12-22 17:06:20.590  1461  4992 D PLUGIN: pcm: agm_pcm_hw_params: 470 agm_pcm_hw_params: mode: 0
+12-22 17:06:20.591  1461  4992 I PAL: Session: updateCustomPayload: 405: customPayloadSize = 32
+12-22 17:06:20.591  1512  5154 D AGM: graph: graph_set_config: 1124 entry graph_handle 0x147534c
+12-22 17:06:20.591  1512  5154 D AGM: graph: graph_set_config: 1132 exit, graph handle 0x147534c, ret 0
+12-22 17:06:20.592  1512  4999 D AGM: graph: graph_prepare: 825 entry graph_handle 0x147534c
+12-22 17:06:20.592  1512  4999 D AGM: graph_module: configure_pcm_shared_mem_ep: 1604 entry mod tag c0000002 miid 40bd mid 7001000
+12-22 17:06:20.593  1512  4999 D AGM: graph_module: configure_pcm_shared_mem_ep: 1680 exit, ret 0
+12-22 17:06:20.593  1512  4999 D AGM: graph_module: configure_hw_ep_media_config: 664 entry mod tag c0000004 miid 42d7 mid 700100a
+12-22 17:06:20.593  1512  4999 D AGM: graph_module: configure_hw_ep_media_config: 694 rate 48000 bw 32 ch 1, data_fmt 1
+12-22 17:06:20.593  1512  4999 D AGM: graph_module: configure_hw_ep_media_config: 704 exit, ret 0
+12-22 17:06:20.593  1512  4999 D AGM: graph_module: configure_i2s_ep: 385 exit, ret 0
+12-22 17:06:20.593  1512  4999 D AGM: graph_module: configure_output_media_format: 790 entry mod tag c000000e miid 40bf mid 7001005
+12-22 17:06:20.593  1512  4999 D AGM: graph_module: configure_output_media_format: 921 exit, ret 0
+12-22 17:06:20.593  1512  4999 D AGM: graph_module: configure_output_media_format: 790 entry mod tag c0000010 miid 40c0 mid 7001003
+12-22 17:06:20.593  1512  4999 D AGM: graph_module: configure_output_media_format: 921 exit, ret 0
+12-22 17:06:20.593  1512  4999 D AGM: graph_module: configure_spr: 1804 SPR module IID 4165
+12-22 17:06:20.593  1512  4999 D AGM: graph_module: configure_spr: 1827 HW EP module IID 42d7
+12-22 17:06:20.594  1512  4999 D AGM: graph: configure_buffer_params: 199 Enter
+12-22 17:06:20.594  1512  4999 D AGM: graph: configure_buffer_params: 262 Playback sess buf_sz 1152 num_bufs 2
+12-22 17:06:20.594  1512  4999 E AGM: graph: configure_buffer_params: 295 Unsupported buffer mode : 0, Default to Blocking
+12-22 17:06:20.594  1512  4999 D AGM: graph: configure_buffer_params: 315 exit, ret 0
+12-22 17:06:20.599  1512  4999 D AGM: graph: graph_prepare: 903 exit, ret 0
+12-22 17:06:20.599  1512 16032 D AGM: graph: graph_start: 917 entry graph_handle 0x147534c
+12-22 17:06:20.603  1512 16032 D AGM: graph: graph_start: 929 exit, ret 0
+12-22 17:06:20.620 16032 16032 I [Awinic][5-0035]aw882xx_start_pa: enter
+12-22 17:06:20.620 16032 16032 D [Awinic][5-0035]aw882xx_device_start: enter
+12-22 17:06:20.607  2334  2538 I input_focus: [Focus request c21033d com.zvooq.openplay/com.zvooq.openplay.app.view.MainActivity,reason=UpdateInputWindows]
+12-22 17:06:20.618  2334  2913 I input_focus: [Focus entering c21033d com.zvooq.openplay/com.zvooq.openplay.app.view.MainActivity,reason=setFocusedWindow]
+12-22 17:06:20.622  1461  4992 I PAL: API: pal_stream_start: 331: Exit. status 0
+12-22 17:06:20.622  1461  4992 I AHAL: AudioStream: configurePalOutputStream: 3339: notify GEF client of device config
+12-22 17:06:20.622  1461  4992 D AHAL: AudioStream: ~AutoPerfLock: 141: (release) perf_lock_handle: 0x38a, count: 1
+12-22 17:06:20.622  1461  4992 D AHAL: AudioStream: ~AutoPerfLock: 145: Releasing perf_lock_handle: 0x38a
+12-22 17:06:20.623  3861  3861 I input_focus: ViewRootImpl focus=true for com.zvooq.openplay/com.zvooq.openplay.app.view.MainActivity
+12-22 17:06:20.638 16032 16032 I [Awinic][5-0035]aw882xx_monitor_start: enter
+12-22 17:06:20.638 16032 16032 D [Awinic]aw_qcom_write_msg_to_dsp: msg_id:0x10013d1b, write data[28] to dsp success
+12-22 17:06:20.638 16032 16032 D [Awinic][5-0035]aw882xx_dsp_write_cali_re: write cali re done
+12-22 17:06:20.638 16032 16032 I [Awinic][5-0035]aw882xx_device_start: done
+12-22 17:06:20.638 16032 16032 I [Awinic][5-0035]aw882xx_start_pa: start success
+12-22 17:06:20.649 19242 19242 D [Awinic][5-0035]aw_monitor_work_func: monitor_start:1, monitor_status:1, monitor_switch:1
+12-22 17:06:20.655 19242 19242 D [Awinic]aw_qcom_write_msg_to_dsp: msg_id:0x10013d17, write data[28] to dsp success
+12-22 17:06:20.655 19242 19242 D [Awinic][5-0035]aw882xx_dsp_write_vmax: write vmax done
+12-22 17:06:20.646  2334  2950 I ImeTracker: com.zvooq.openplay:b42dac6a: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false userId 0 displayId 0
+12-22 17:06:20.657  5007  5007 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1658 onStartInput(EditorInfo{EditorInfo{packageName=com.zvooq.openplay, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=1}}, false)
+12-22 17:06:20.662  3861  3861 I ImeTracker: com.zvooq.openplay:b42dac6a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-22 17:06:20.759  3861 22730 W System  : A resource failed to call response.body().close(). 
+12-22 17:06:20.759  3861 22730 W System  : A resource failed to call response.body().close(). 
+12-22 17:06:20.759  3861 22730 W System  : A resource failed to call response.body().close(). 
+12-22 17:06:20.834  1461  4354 D AHAL: AudioStream: out_update_source_metadata_v7: 1000: track count is 0 for usecase(1: low-latency-playback)
+12-22 17:06:20.834  1461  4354 E AHAL: AudioStream: SetAggregateSourceMetadata: 3587: total track count is 0, return without settng SourceMetadata
+12-22 17:06:20.834  1461  4354 E AHAL: AudioStream: out_update_source_metadata_v7: 1045: Set PAL_PARAM_ID_SET_SOURCE_METADATA for -22 failed
+12-22 17:06:20.895  2334  2552 I HMA-OSS : [DEBUG] <12-22 17:06:20> (ZygoteHook) @startZygoteProcess: Starting [android.os.ZygoteProcess@ddb898a, android.app.ActivityThread, com.tencent.mobileqq, 10409, 10409, [I@7a75f18, 23668736, 1, 34, default:targetSdkVersion=34:complete, arm64-v8a, arm64, /data/user/0/com.tencent.mobileqq, null, com.tencent.mobileqq, 0, false, [J@5ccfd71, [J@3e68756, false, {com.tencent.mobileqq=Pair{null 19119}}, {com.google.android.gms=Pair{null 5118}}, true, false, false, 475, [Ljava.lang.String;@8e803d7], modern: false
+12-22 17:06:20.907  2334  2552 I am_proc_start: [0,22775,10409,com.tencent.mobileqq,broadcast,{com.tencent.mobileqq/mqq.app.QQBroadcastReceiver}]
+12-22 17:06:20.907  2334  2552 I ActivityManager: Start proc 22775:com.tencent.mobileqq/u0a409 for broadcast {com.tencent.mobileqq/mqq.app.QQBroadcastReceiver}
+12-22 17:06:21.109  3891 22609 I NearbySharing: SendProvider: Starting discovery with options: SendManagerOptions(mode=BACKGROUND, flowId=1526070637327271154, uwbSenderInfo=null, deviceType=1, dataUsage=2, vendorId=0, enforceStrangerFallback=false).
+12-22 17:06:21.111  3891 22609 I NearbySharing: NearbySharing Internal event SendManagerStart(mode=BACKGROUND, useCase=0, sendSurfaceState=0, sendSurfaceStartTimeMillis=-1, useQrCode=false, success=true)
+12-22 17:06:21.111  3891 22609 I NearbySharing: Scanning has started in the BACKGROUND
+12-22 17:06:21.112  3891 22609 I NearbySharing: Start advertising with mode BACKGROUND certificate visibility SELF_SHARE data usage preference ONLINE, bt advertising false, vendorId 0, deviceName included: false
+12-22 17:06:21.114  3891  3986 I NearbyConnections: Client 213834967 requested discovery to start.
+12-22 17:06:21.114  3891 22615 I NearbySharing: Starting discovery session 7 (flowId=1526070637327271154, mode=BACKGROUND).
+12-22 17:06:21.117  3891 22610 I NearbyConnections: 213834967 0p:com.google.android.gms.nearby.sharing startDiscovery in nc mode.
+12-22 17:06:21.118  3891 22609 I NearbySharing: Advertising has started with mode BACKGROUND, Bt enabled : false
+12-22 17:06:21.119  3891 22609 I NearbySharing: Starting scanning for Fast Initiation.
+12-22 17:06:21.120  3891 22792 I NearbyConnections: In startNfcDiscovery(), client 213834967 couldn't start scanning on NFC for serviceId NearbySharing.
+12-22 17:06:21.123  3891 22609 I NearbySharing: Started scanning for FastInitiation with mode: SCAN_MODE_BALANCED
+12-22 17:06:21.134  3232  3948 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:150 Scan: in shim layer stopped
+12-22 17:06:21.134  3232  3948 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:150 Scan: in shim layer started
+12-22 17:06:21.134  3891 22609 I NearbySharing: Fast Initiation Scanning has started
+12-22 17:06:21.134  3232  3616 I bluetooth: system/gd/hci/le_scanning_manager_impl.cc:778 stop_scan: Scanning already stopped, return. caller=configure_scan
+12-22 17:06:21.135  3891 22609 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground.
+12-22 17:06:21.136  3891 22792 I NearbyMediums: Started BLE scanning, service-id=NearbySharing, is-extended-advert=true, power-level=2, scan-mode=3
+12-22 17:06:21.166  3891  3891 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-22 17:06:21.173  3232  3957 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:158 StartAdvertisingSet: in shim layer
+12-22 17:06:21.174  3232  3957 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:185 StartAdvertisingSet: create advertising set, client_id:255, reg_id:-33
+12-22 17:06:21.192  3891  3891 I NearbyMediums: [InstantOnLostManager] Start instant onLost extended advertising, hashes = [ 0x62 0x9f 0x35 0x11 ].
+12-22 17:06:21.192  3891 22609 I NearbyMediums: Successfully stopped BLE advertising for service NearbySharing
+12-22 17:06:21.194  3891 22609 I NearbyMediums: BLE extended advertising not started.
+12-22 17:06:21.198  3232  3957 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:158 StartAdvertisingSet: in shim layer
+12-22 17:06:21.198  3232  3957 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:185 StartAdvertisingSet: create advertising set, client_id:255, reg_id:-34
+12-22 17:06:21.204  3891 22609 I NearbyMediums: Started BLE Legacy advertising. Regular Header Advertised : false, Fast Advertised : true, AdvertisingSettings : BleAdvertisingSetting{powerLevel= BALANCED_POWER, isConnectable= false, isPrivateGatt= true}, isAcceptingConnection : false
+12-22 17:06:21.204  3891 22609 I NearbyMediums: Successfully started BLE advertising of size 23 for service NearbySharing, deviceToken : [ 0x2d 0xee ].
+12-22 17:06:21.205  3891 22792 I NearbySharing: [ClearcutLog] ADVERTISE_DEVICE_PRESENCE_START sessionId=0 flowId=438697818816683066 sessionStatus: 1, visibility: 4
+12-22 17:06:21.206 22775 22775 I NtStartupMonitor: curState: ProcessStart cost:225, nextState: ApplicationAttach, process:com.tencent.mobileqq
+12-22 17:06:21.208  3891 22610 I NearbySharing: Failed to log ADVERTISE_DEVICE_PRESENCE_START, due to clearcutLogger is null.
+12-22 17:06:21.212 22775 22775 D [NtStartup]: NtStartupExecutor allowCoreThreadTimeOut
+12-22 17:06:21.212 22775 22775 D [NtStartup]: start!!! [ApplicationAttach]
+12-22 17:06:21.212 22775 22775 D NtStartup: map size:76, taskId:CrashDefenderTask, contain:true
+12-22 17:06:21.212 22775 22775 D NtStartup: map size:76, taskId:MMKVInitTask, contain:true
+12-22 17:06:21.212 22775 22775 D NtStartup: map size:76, taskId:AttachStageCommonTask, contain:true
+12-22 17:06:21.212 22775 22775 D NtStartup: map size:76, taskId:SpInitTask, contain:true
+12-22 17:06:21.212 22775 22775 D NtStartup: map size:76, taskId:ArtTiHookTask, contain:true
+12-22 17:06:21.212 22775 22775 D NtStartup: map size:76, taskId:QLogInitTask, contain:true
+12-22 17:06:21.226 22775 22775 D CrashDefend_checkHolder: init startup step defend, listener:com.tencent.qqperf.crashdefend.CrashDefendManager$c@fb7ce5a
+12-22 17:06:21.226 22775 22775 D CrashDefend_startupChecker: default checker begin
+12-22 17:06:21.226 22775 22775 I PerfToolBridge: initStartupDefend isRegisterToSystem = true
+12-22 17:06:21.226 22775 22775 D CrashDefend: initStartupDefend success
+12-22 17:06:21.227 22775 22775 D [NtStartup]: task:CrashDefenderTask, wait:0, run:15, total:15, thread:main
+12-22 17:06:21.228 22775 22812 D [NtStartup]: task:ArtTiHookTask, wait:0, run:0, total:0, thread:NtStartup_pool_4
+12-22 17:06:21.238 22775 22810 E QMMKV   : 	at com.tencent.mobileqq.startup.task.cj.run(P:26)
+12-22 17:06:21.238 22775 22810 E QMMKV   : 	at com.tencent.qqnt.startup.NtStartupDispatcher.c(P:23)
+12-22 17:06:21.238 22775 22810 E QMMKV   : 	at com.tencent.qqnt.startup.NtStartupDispatcher.a(P:0)
+12-22 17:06:21.238 22775 22810 E QMMKV   : 	at com.tencent.qqnt.startup.NtStartupDispatcher$dispatcher$2.invoke(P:2)
+12-22 17:06:21.238 22775 22810 E QMMKV   : 	at com.tencent.qqnt.startup.NtStartupDispatcher$dispatcher$2.invoke(P:1)
+12-22 17:06:21.238 22775 22810 E QMMKV   : 	at com.tencent.qqnt.startup.b.run(P:8)
+12-22 17:06:21.243 22775 22810 D [NtStartup]: task:SpInitTask, wait:0, run:14, total:14, thread:NtStartup_pool_2
+12-22 17:06:21.244 22775 22813 D [NtStartup]: task:AttachStageCommonTask, wait:0, run:14, total:14, thread:NtStartup_pool_5
+12-22 17:06:21.272 22775 22775 W HMSSDK_PushPreferences: get new sharedPreferences failed,start to get from context. 
+12-22 17:06:21.277 22775 22775 D NtStartup: map size:76, taskId:MMKVMonitorTask, contain:true
+12-22 17:06:21.277 22775 22775 D NtStartup: map size:76, taskId:SkinInitTask, contain:true
+12-22 17:06:21.277 22775 22775 D NtStartup: map size:76, taskId:QIPCInitTask, contain:true
+12-22 17:06:21.277 22775 22775 D NtStartup: map size:76, taskId:ApplicationCreateCommonTask, contain:true
+12-22 17:06:21.277 22775 22775 D NtStartup: map size:76, taskId:UrlDrawableInitTask, contain:true
+12-22 17:06:21.277 22775 22775 D NtStartup: map size:76, taskId:DtSdkInitTask, contain:true
+12-22 17:06:21.277 22775 22775 D NtStartup: map size:76, taskId:RFWInitTask, contain:true
+12-22 17:06:21.277 22775 22775 D NtStartup: map size:76, taskId:EarlySdkInitTask, contain:true
+12-22 17:06:21.277 22775 22775 D NtStartup: map size:76, taskId:ArgusPreloadTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:CentaurInitTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:QQKMPCoreInitTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:MonitorInitTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:QShadowInitTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:LoadDexTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:MemoryCacheInitTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:AppCloneTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:BrowserGlobalSettingTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:AlbumInitTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:LoadModuleTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:ApplicationCreateEndTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:BeaconSDKInitTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:SafeModeTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:QRouteInitTask, contain:true
+12-22 17:06:21.280 22775 22775 D NtStartup: map size:76, taskId:ManagerThreadTask, contain:true
+12-22 17:06:21.375 22775 22852 W BootstrapClass: 	at com.tencent.mobileqq.startup.task.be.run(P:18)
+12-22 17:06:21.432 22775 22775 D AGC_ServiceRepository: addService start
+12-22 17:06:21.432 22775 22775 D AGC_ServiceRepository: addService start
+12-22 17:06:21.432 22775 22775 I AGC_Instance: initFinish callback start
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:GuardInitTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:RUDataPreloadTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:NoLoginTabInitTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:StartServiceTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:KernelInitTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:VersionUpdateTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:RaftKitInitTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:GuardRegisterTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:WxMiniMainInitTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:NewRuntimeTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:ThemeInitTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:MsgObserverTask, contain:true
+12-22 17:06:21.453 22775 22775 D NtStartup: map size:76, taskId:RdmInitTask, contain:true
+12-22 17:06:21.461  2334  2495 W ActivityManager: Background start not allowed: service Intent { xflg=0x4 pkg=com.tencent.mobileqq cmp=com.tencent.mobileqq/.msf.service.MsfService (has extras) } to com.tencent.mobileqq/.msf.service.MsfService from pid=22775 uid=10409 pkg=com.tencent.mobileqq startFg?=false
+12-22 17:06:21.478  2334  3225 W ActivityManager: Background start not allowed: service Intent { xflg=0x4 pkg=com.tencent.mobileqq cmp=com.tencent.mobileqq/.msf.service.MsfService (has extras) } to com.tencent.mobileqq/.msf.service.MsfService from pid=22775 uid=10409 pkg=com.tencent.mobileqq startFg?=false
+12-22 17:06:21.514 22775 22812 I eup     : regist start
+12-22 17:06:21.593 22775 22811 D nativeloader: Load /data/app/~~VjOtihb9LpPg-wm4UZGi_A==/com.tencent.mobileqq-pMiGR7TWUWkmURHoGHsqIQ==/lib/arm64/libstartup.so using class loader ns clns-9 (caller=/data/app/~~VjOtihb9LpPg-wm4UZGi_A==/com.tencent.mobileqq-pMiGR7TWUWkmURHoGHsqIQ==/base.apk): ok
+12-22 17:06:21.681  4267  4392 D TopOnAdsLog: ----initCustomData---- hasHuawei=1, hasMtg=1 : {isRadical=0, hasShareitSplash=1, hasMtg=1, hasShareit=1, hasHuawei13468=1, hasHuawei=1, hasMTGBidding=1, hasBannerIAD=1, isPlugin=1, hasBigo=1, hasVungleNative=1, hasUnity=1, use_vpn=0, hasMax=1, hasPangleNew=1, hasOnline=1, hasInmobi=1, model=2210129SG, hasVungle=1, hasPubnative=1, hasTopOn=1, hasShareitBanner=1, hasYandex=1}
+12-22 17:06:21.689  3891  3891 I MagicTether: (REDACTED) [TetherService] startNearbyClientRole: start: %s isInstantHotspotEnabled: %s isInstantWifiEnabled: %s
+12-22 17:06:21.689  3891  3891 I MagicTether: [TetherService] Stopping Nearby client role [CONTEXT service_id=276 ]
+12-22 17:06:21.689  3891  3891 I MagicTether: [ClientTetherRole] Client role already stopped [CONTEXT service_id=276 ]
+12-22 17:06:21.690  3891  3891 I MagicTether: (REDACTED) [TetherService] startNearbyHostRole: start: %s isInstantHotspotEnabled: %s isInstantWifiEnabled: %s
+12-22 17:06:21.691  3891  3891 I MagicTether: [HostTetherRole] Nearby host role already started [CONTEXT service_id=276 ]
+12-22 17:06:21.974 22775 22834 I AdIPCManager: init true
+12-22 17:06:22.087 22775 22842 I wlogin_sdk: init start
+12-22 17:06:22.139 22775 22842 I wlogin_sdk: loadTKTreeMap sigfile start name_file
+12-22 17:06:22.158 22775 22842 I wlogin_sdk: file /data/user/0/com.tencent.mobileqq/databases/name_file last update time 1788844947984,beforeWrite=false
+12-22 17:06:22.168 22775 22842 I wlogin_sdk: loadTKTreeMapFromBackDb start name_file_back
+12-22 17:06:22.171 22775 22842 I wlogin_sdk: file /data/user/0/com.tencent.mobileqq/databases/name_file_back last update time 1788844947996,beforeWrite=false
+12-22 17:06:22.176 22775 22842 I wlogin_sdk: start ShareKeyInit
+12-22 17:06:22.344 22775 22927 I wlogin_sdk: init start
+12-22 17:06:22.350 22775 22927 I wlogin_sdk: loadTKTreeMap sigfile start name_file
+12-22 17:06:22.350 22775 22927 I wlogin_sdk: file /data/user/0/com.tencent.mobileqq/databases/name_file last update time 1788844947984,beforeWrite=false
+12-22 17:06:22.352 22775 22927 I wlogin_sdk: start ShareKeyInit
+12-22 17:06:22.455  2334  3748 W ContentProviderHelper: Permission Denial: opening provider com.android.providers.contacts.ContactsProvider2 from ProcessRecord{e2332fb 22775:com.tencent.mobileqq/u0a409} (pid=22775, uid=10409) requires android.permission.READ_CONTACTS or android.permission.WRITE_CONTACTS
+12-22 17:06:22.748  1461  4354 D AHAL: AudioStream: astream_out_standby: 660: enter: stream (0xb4000072e282ecf0), usecase(1: low-latency-playback)
+12-22 17:06:22.748  1461  4354 D AHAL: AudioStream: Standby: 2172: Enter
+12-22 17:06:22.748  1461  4354 I PAL: API: pal_stream_stop: 346: Enter. Stream handle :0xb400007422829810K
+12-22 17:06:22.748  1512  1512 D AGM: graph: graph_stop: 945 entry graph_handle 0x147534c
+12-22 17:06:22.751  1512  1512 D AGM: graph: graph_stop: 990 exit, ret 0
+12-22 17:06:22.752  1461  4354 I PAL: ResourceManager: voteSleepMonitor: 1603: Enter for stream type 1
+12-22 17:06:22.752  1461  4354 I PAL: ResourceManager: voteSleepMonitor: 1655: Unvoting done for nlpi use case, lpi votes 1, nlpi votes : 0
+12-22 17:06:22.753  1461  4354 I PAL: API: pal_stream_stop: 382: Exit. status 0
+12-22 17:06:22.753  1461  4354 I PAL: API: pal_stream_close: 245: Enter. Stream handle :0xb400007422829810K
+12-22 17:06:22.753  1512 16032 I AGM: API: agm_session_aif_connect: 603 disconnecting aifid:15 with session id=117
+12-22 17:06:22.753  1512 16032 D AGM: graph: graph_stop: 945 entry graph_handle 0x147534c
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 86 GKV size:4
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 89 key:0xa1000000, value:0xa100000e 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 89 key:0xab000000, value:0x1 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 89 key:0xac000000, value:0xac000002 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 93 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: CKV count:3
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 96 key:0xa4000000, value:0x0 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 96 key:0xd2000000, value:0x0 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 96 key:0xa5000000, value:0xbb80 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 98 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 101 property count:3
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 108 
+12-22 17:06:22.753  1512 16032 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:22.753  1512 16032 D AGM: metadata: 
+12-22 17:06:22.755  1512 16032 D AGM: graph: graph_stop: 990 exit, ret 0
+12-22 17:06:22.772 16032 16032 D [Awinic][5-0035]aw882xx_device_stop: enter
+12-22 17:06:22.772 16032 16032 I [Awinic][5-0035]aw882xx_monitor_stop: enter
+12-22 17:06:22.803 16032 16032 I [Awinic][5-0035]aw882xx_device_stop: done
+12-22 17:06:22.803 16032 16032 I waipio-asoc-snd soc: spf_core_platform:sound: check_userspace_service_state: pcm_id 15 state 0
+12-22 17:06:22.787  1512  1512 I AGM: device: device_set_metadata: 744 Setting device metadata for MI2S-LPAIF-RX-PRIMARY
+12-22 17:06:22.787  1512  1512 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:22.787  1512  1512 D AGM: metadata: metadata_print: 86 GKV size:0
+12-22 17:06:22.787  1512  1512 D AGM: metadata: metadata_print: 93 
+12-22 17:06:22.787  1512  1512 D AGM: metadata: CKV count:0
+12-22 17:06:22.787  1512  1512 D AGM: metadata: metadata_print: 98 
+12-22 17:06:22.787  1512  1512 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:22.787  1512  1512 D AGM: metadata: metadata_print: 101 property count:2
+12-22 17:06:22.787  1512  1512 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:22.787  1512  1512 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:22.787  1512  1512 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:22.787  1512  1512 D AGM: metadata: metadata_print: 108 
+12-22 17:06:22.787  1512  1512 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:22.787  1512  1512 D AGM: metadata: 
+12-22 17:06:22.788  1512  5156 I AGM: session: session_obj_set_sess_aif_metadata: 1827 Setting metadata for sess aif id 15
+12-22 17:06:22.788  1512  5156 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:22.788  1512  5156 D AGM: metadata: metadata_print: 86 GKV size:0
+12-22 17:06:22.788  1512  5156 D AGM: metadata: metadata_print: 93 
+12-22 17:06:22.788  1512  5156 D AGM: metadata: CKV count:0
+12-22 17:06:22.788  1512  5156 D AGM: metadata: metadata_print: 98 
+12-22 17:06:22.788  1512  5156 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:22.788  1512  5156 D AGM: metadata: metadata_print: 101 property count:1
+12-22 17:06:22.788  1512  5156 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:22.788  1512  5156 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:22.788  1512  5156 D AGM: metadata: metadata_print: 108 
+12-22 17:06:22.788  1512  5156 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:22.788  1512  5156 D AGM: metadata: 
+12-22 17:06:22.788  1512  5156 I AGM: session: session_obj_set_sess_aif_metadata: 1847 Exit
+12-22 17:06:22.788  1512  5156 D AGM: session: session_close: 1337 enter
+12-22 17:06:22.788  1512  5156 D AGM: graph: graph_close: 776 entry handle 0x147534c
+12-22 17:06:22.789  1512  5156 D AGM: graph: graph_close: 801 exit, ret 0
+12-22 17:06:22.789  1512  5156 D AGM: session: session_close: 1386 exit, ret 0
+12-22 17:06:22.789  1461  4354 I PAL: ResourceManager: freeFrontEndIds: 6499: stream type 1, freeing 117
+12-22 17:06:22.789  1461  4354 I PAL: Device: close: 507: Enter. deviceCount 1 for device id 3 (PAL_DEVICE_OUT_SPEAKER)
+12-22 17:06:22.789  1461  4354 I PAL: Device: close: 519: Exit. deviceCount 0 for device id 3 (PAL_DEVICE_OUT_SPEAKER), exit status 0
+12-22 17:06:22.789  1461  4354 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:22.789  1461  4354 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:22.789  1461  4354 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:22.789  1461  4354 I PAL: ResourceManager: deregisterStream: 2898: stream type 1
+12-22 17:06:22.789  1461  4354 I PAL: API: pal_stream_close: 280: Exit. status 0
+12-22 17:06:22.789  1461  4354 D AHAL: AudioStream: Standby: 2253: Exit ret: 0
+12-22 17:06:22.789  1461  4354 D AHAL: AudioStream: astream_out_standby: 668: Exit ret: 0
+12-22 17:06:23.118  2334  2551 W ProcessStats: Tracking association SourceState{30558af com.zvooq.openplay/10328 BTop #15200} whose proc state 2 is better than process ProcessState{86f97bc com.facebook.katana/10266 pkg=com.facebook.katana} proc state 14 (235 skipped)
+12-22 17:06:23.702 22372 22761 I HiAdKit.CaLocEngine.pps-msg-queue:  start to query ca loc, type is 1
+12-22 17:06:24.120  5837  7953 I HMSPushLog61700300: [PushKit SourceFile:51] setSoLinger 0 when close socket
+12-22 17:06:24.122  5837  7953 I HMSPushLog61700300: [PushKit SourceFile:111] socket close, total duration: 5392, reason: 1
+12-22 17:06:24.134  5837  7921 D HMSPushLog61700300: [PushKit SourceFile:12] no network in ConnectServerProcessor:connect, so close socket
+12-22 17:06:24.140  5837  7921 I HMSPushLog61700300: [PushKit SourceFile:134] socket already closed, reason: -1
+12-22 17:06:24.440  2334  2913 I input_interaction: Interaction with: [c21033d com.zvooq.openplay/com.zvooq.openplay.app.view.MainActivity,PointerEventDispatcher0,[Gesture Monitor] swipe-up,[Gesture Monitor] edge-swipe], on displayId 0
+12-22 17:06:24.547  2334  3225 I MediaFocusControl: requestAudioFocus() from uid/pid 10328/3861 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@9d6953bni2@877b458 callingPack=com.zvooq.openplay req=1 flags=0x0 sdk=36
+12-22 17:06:24.548  1461  4354 D AHAL: AudioStream: out_update_source_metadata_v7: 1000: track count is 1 for usecase(1: low-latency-playback)
+12-22 17:06:24.548  1461  4354 D AHAL: AudioStream: out_update_source_metadata_v7: 1032: Source metadata usage:13 content_type:4
+12-22 17:06:24.548  1461  4354 D AHAL: AudioStream: SetAggregateSourceMetadata: 3602: Agreegated Source metadata usage:13 content_type:4
+12-22 17:06:24.552  1461  4992 D AHAL: AudioStream: AutoPerfLock: 131: (Acquired) perf_lock_handle: 0x38c, count: 1
+12-22 17:06:24.552  1461  4992 I AHAL: AudioStream: Open: 2844: Enter: OutPrimary usecase(1: low-latency-playback)
+12-22 17:06:24.552  1461  4992 D AHAL: AudioStream: Open: 2850: no_of_devices 1
+12-22 17:06:24.552  1461  4992 D AHAL: AudioStream: Open: 2905: halInputFormat 6 halOutputFormat 6 palformat 21
+12-22 17:06:24.552  1461  4992 I PAL: ResourceManager: getParameter: 9027: get parameter for HIFI PCM Filter
+12-22 17:06:24.552  1461  4992 D AHAL: AudioStream: Open: 2965: channels 2 samplerate 48000 format id 21, stream type 1  stream bitwidth 24
+12-22 17:06:24.552  1461  4992 D AHAL: AudioStream: Open: 2966: msample_rate 0 mchannels 0 mNoOfOutDevices 1
+12-22 17:06:24.552  1461  4992 I PAL: API: pal_stream_open: 194: Enter, stream type:1
+12-22 17:06:24.552  1461  4992 I PAL: ResourceManager: isStreamSupported: 2611: config suppported
+12-22 17:06:24.552  1461  4992 I PAL: Device: setDeviceAttributes: 335: DeviceAttributes for Device Id 3 updated
+12-22 17:06:24.552  1461  4992 I PAL: ResourceManager: allocateFrontEndIds: 6293: allocateFrontEndIds: front end 117
+12-22 17:06:24.552  1461  4992 I PAL: PayloadBuilder: populateStreamKV: 2619: stream type 1
+12-22 17:06:24.552  1461  4992 I PAL: PayloadBuilder: getSelectorValues: 2446: Direction: 1
+12-22 17:06:24.552  1461  4992 I PAL: PayloadBuilder: getSelectorValues: 2462: Instance: 1
+12-22 17:06:24.552  1461  4992 I PAL: PayloadBuilder: findKVs: 2315: key: 0xa1000000 value: 0xa100000e
+12-22 17:06:24.552  1461  4992 I PAL: PayloadBuilder: findKVs: 2315: key: 0xab000000 value: 0x1
+12-22 17:06:24.553  1461  4992 I PAL: PayloadBuilder: populateDeviceKV: 2733: Enter device id:3
+12-22 17:06:24.553  1461  4992 I PAL: PayloadBuilder: findKVs: 2328: key: 0xa2000000 value: 0xa2000001
+12-22 17:06:24.553  1461  4992 I PAL: PayloadBuilder: populateDeviceKV: 2761: Exit device id:3, status 0
+12-22 17:06:24.553  1461  4992 I PAL: PayloadBuilder: populateDevicePPKV: 2874: Rx device id:3
+12-22 17:06:24.553  1461  4992 I PAL: PayloadBuilder: getSelectorValues: 2516: stream type: 1
+12-22 17:06:24.553  1461  4992 I PAL: PayloadBuilder: findKVs: 2315: key: 0xa2000000 value: 0xa2000001
+12-22 17:06:24.553  1461  4992 I PAL: PayloadBuilder: findKVs: 2315: key: 0xac000000 value: 0xac000002
+12-22 17:06:24.553  1461  4992 I PAL: PayloadBuilder: populateDevicePPCkv: 3071: SpeakerProt Status[0], RAS Status[0]
+12-22 17:06:24.553  1512  1512 I AGM: device: device_set_metadata: 744 Setting device metadata for MI2S-LPAIF-RX-PRIMARY
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 86 GKV size:1
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.553  1512  1512 D AGM: metadata: CKV count:0
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 101 property count:2
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.553  1512  1512 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.553  1512  1512 D AGM: metadata: 
+12-22 17:06:24.553  1512 16032 I AGM: session: session_obj_set_sess_aif_metadata: 1827 Setting metadata for sess aif id 15
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 86 GKV size:2
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 89 key:0xac000000, value:0xac000002 
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.553  1512 16032 D AGM: metadata: CKV count:2
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 96 key:0xd2000000, value:0x0 
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 96 key:0xa5000000, value:0xbb80 
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 101 property count:1
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.553  1512 16032 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.553  1512 16032 D AGM: metadata: 
+12-22 17:06:24.554  1512 16032 I AGM: session: session_obj_set_sess_aif_metadata: 1847 Exit
+12-22 17:06:24.554  1512  1512 D agm_server_wrapper: Aif id 15 already added to session list of 117
+12-22 17:06:24.554  1512  1512 I AGM: API: agm_session_aif_connect: 603 connecting aifid:15 with session id=117
+12-22 17:06:24.554  1461  4992 I PAL: Device: open: 457: Enter. deviceCount 0 for device id 3 (PAL_DEVICE_OUT_SPEAKER)
+12-22 17:06:24.554  1461  4992 I PAL: SessionAlsaUtils: setDeviceMediaConfig: 967: MI2S-LPAIF-RX-PRIMARY rate ch fmt data_fmt 48000 1 10 1
+12-22 17:06:24.554  1461  4992 I PAL: Device: open: 497: Exit. deviceCount 1 for device id 3 (PAL_DEVICE_OUT_SPEAKER), exit status: 0
+12-22 17:06:24.554  1461  4992 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:24.554  1461  4992 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:24.554  1461  4992 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:24.554  1461  4992 I PAL: API: pal_stream_open: 230: Exit. Value of stream_handle 0xb400007422820f90K, status 0
+12-22 17:06:24.554  1461  4992 D AHAL: AudioStream: GetBufferSize: 2800: type 1
+12-22 17:06:24.554  1461  4992 D AHAL: AudioStream: Open: 3110: fragment_size_ 1152 fragments_ 2
+12-22 17:06:24.554  1461  4992 D AHAL: AudioStream: Open: 3140: Exit ret: 0
+12-22 17:06:24.554  1461  4992 D AHAL: AudioStream: ~AutoPerfLock: 141: (release) perf_lock_handle: 0x38c, count: 1
+12-22 17:06:24.554  1461  4992 D AHAL: AudioStream: ~AutoPerfLock: 145: Releasing perf_lock_handle: 0x38c
+12-22 17:06:24.555  1461  4992 D AHAL: AudioStream: AutoPerfLock: 131: (Acquired) perf_lock_handle: 0x38d, count: 1
+12-22 17:06:24.555  1461  4992 I PAL: API: pal_stream_start: 294: Enter. Stream handle 0xb400007422820f90K
+12-22 17:06:24.555  1461  4992 I PAL: SessionAlsaUtils: setDeviceMediaConfig: 967: MI2S-LPAIF-RX-PRIMARY rate ch fmt data_fmt 48000 1 10 1
+12-22 17:06:24.555  1461  4992 I PAL: ResourceManager: voteSleepMonitor: 1603: Enter for stream type 1
+12-22 17:06:24.555  1461  4992 I PAL: ResourceManager: voteSleepMonitor: 1655: Voting done for nlpi use case, lpi votes 1, nlpi votes : 1
+12-22 17:06:24.556  1461  4992 D agm_client_wrapper: agm_session_open called with handle = 0x72363e4ad8 , *handle = 0
+12-22 17:06:24.561  1512  1512 D AGM: graph: graph_open: 565 entry
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 86 GKV size:4
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 89 key:0xa1000000, value:0xa100000e 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 89 key:0xab000000, value:0x1 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 89 key:0xac000000, value:0xac000002 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: CKV count:3
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 96 key:0xa4000000, value:0xf 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 96 key:0xd2000000, value:0x0 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 96 key:0xa5000000, value:0xbb80 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 101 property count:4
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 106 0x1 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.561  1512  1512 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.561  1512  1512 D AGM: metadata: 
+12-22 17:06:24.561  1512  1512 D AGM: graph: print_graph_alias: 2248 gsl_get_graph_alias failed: ret = 19
+12-22 17:06:24.561  1512  1512 D AGM: graph: graph_open: 645 miid 40bd mid 7001000 tag c0000002
+12-22 17:06:24.561  1512  1512 D AGM: graph: graph_open: 693 miid 42d7 mid 700100a tag c0000004
+12-22 17:06:24.561  1512  1512 D AGM: graph: graph_open: 645 miid 40c4 mid 7001019 tag c0000006
+12-22 17:06:24.561  1512  1512 D AGM: graph: graph_open: 645 miid 40bf mid 7001005 tag c000000e
+12-22 17:06:24.561  1512  1512 D AGM: graph: graph_open: 645 miid 40c0 mid 7001003 tag c0000010
+12-22 17:06:24.561  1512  1512 D AGM: graph: graph_open: 645 miid 4165 mid 7001032 tag c0000013
+12-22 17:06:24.576  1512  1512 I [Awinic][5-0035]aw882xx_startup: playback enter
+12-22 17:06:24.563  2334  3748 I WifiService: acquireWifiLock uid=10328 lockMode=4 packageName=com.zvooq.openplay
+12-22 17:06:24.566  1512  1512 D AGM: graph: graph_open: 724 graph_handle 0x147534c
+12-22 17:06:24.566  1512  1512 D AGM: graph: graph_open: 759 exit, ret 0
+12-22 17:06:24.566  1461  4992 D agm_client_wrapper: agm_session_open Received handle = 0x72363e4ad8 , *handle = b40000781a489a90
+12-22 17:06:24.566  1461  4992 D PLUGIN: pcm: agm_pcm_hw_params: 470 agm_pcm_hw_params: mode: 0
+12-22 17:06:24.566  1461  4992 I PAL: Session: updateCustomPayload: 405: customPayloadSize = 32
+12-22 17:06:24.566  1512  2053 D AGM: graph: graph_set_config: 1124 entry graph_handle 0x147534c
+12-22 17:06:24.567  1512  2053 D AGM: graph: graph_set_config: 1132 exit, graph handle 0x147534c, ret 0
+12-22 17:06:24.568  1512  2053 D AGM: graph: graph_prepare: 825 entry graph_handle 0x147534c
+12-22 17:06:24.568  1512  2053 D AGM: graph_module: configure_pcm_shared_mem_ep: 1604 entry mod tag c0000002 miid 40bd mid 7001000
+12-22 17:06:24.568  1512  2053 D AGM: graph_module: configure_pcm_shared_mem_ep: 1680 exit, ret 0
+12-22 17:06:24.568  1512  2053 D AGM: graph_module: configure_hw_ep_media_config: 664 entry mod tag c0000004 miid 42d7 mid 700100a
+12-22 17:06:24.568  1512  2053 D AGM: graph_module: configure_hw_ep_media_config: 694 rate 48000 bw 32 ch 1, data_fmt 1
+12-22 17:06:24.568  1512  2053 D AGM: graph_module: configure_hw_ep_media_config: 704 exit, ret 0
+12-22 17:06:24.568  1512  2053 D AGM: graph_module: configure_i2s_ep: 385 exit, ret 0
+12-22 17:06:24.568  1512  2053 D AGM: graph_module: configure_output_media_format: 790 entry mod tag c000000e miid 40bf mid 7001005
+12-22 17:06:24.568  1512  2053 D AGM: graph_module: configure_output_media_format: 921 exit, ret 0
+12-22 17:06:24.568  1512  2053 D AGM: graph_module: configure_output_media_format: 790 entry mod tag c0000010 miid 40c0 mid 7001003
+12-22 17:06:24.568  1512  2053 D AGM: graph_module: configure_output_media_format: 921 exit, ret 0
+12-22 17:06:24.569  1512  2053 D AGM: graph_module: configure_spr: 1804 SPR module IID 4165
+12-22 17:06:24.569  1512  2053 D AGM: graph_module: configure_spr: 1827 HW EP module IID 42d7
+12-22 17:06:24.569  1512  2053 D AGM: graph: configure_buffer_params: 199 Enter
+12-22 17:06:24.569  1512  2053 D AGM: graph: configure_buffer_params: 262 Playback sess buf_sz 1152 num_bufs 2
+12-22 17:06:24.569  1512  2053 E AGM: graph: configure_buffer_params: 295 Unsupported buffer mode : 0, Default to Blocking
+12-22 17:06:24.569  1512  2053 D AGM: graph: configure_buffer_params: 315 exit, ret 0
+12-22 17:06:24.572  1594  1772 D AudioFlinger: moveEffectChain_ll: successful move of session 0 from srcThread 0xb400007b4b177fe8 to dstThread 0xb400007b4aba2fe8 (1 effects moved, 1 effects started)
+12-22 17:06:24.573  2334  3767 E AppOps  : attributionTag  not declared in manifest of com.zvooq.openplay
+12-22 17:06:24.574  1461 23601 D AHAL: AudioStream: out_update_source_metadata_v7: 1000: track count is 1 for usecase(0: deep-buffer-playback)
+12-22 17:06:24.574  1461 23601 D AHAL: AudioStream: out_update_source_metadata_v7: 1032: Source metadata usage:1 content_type:0
+12-22 17:06:24.574  1461 23601 D AHAL: AudioStream: SetAggregateSourceMetadata: 3602: Agreegated Source metadata usage:13 content_type:4
+12-22 17:06:24.574  1461 23601 D AHAL: AudioStream: SetAggregateSourceMetadata: 3602: Agreegated Source metadata usage:1 content_type:0
+12-22 17:06:24.574  1512  2053 D AGM: graph: graph_prepare: 903 exit, ret 0
+12-22 17:06:24.574  1512  1512 D AGM: graph: graph_start: 917 entry graph_handle 0x147534c
+12-22 17:06:24.575  2334  3748 E AppOps  : attributionTag  not declared in manifest of com.zvooq.openplay
+12-22 17:06:24.576  1461 22009 D AHAL: AudioStream: AutoPerfLock: 131: (Acquired) perf_lock_handle: 0x38d, count: 2
+12-22 17:06:24.576  1461 22009 I AHAL: AudioStream: Open: 2844: Enter: OutPrimary usecase(0: deep-buffer-playback)
+12-22 17:06:24.576  1461 22009 D AHAL: AudioStream: Open: 2850: no_of_devices 1
+12-22 17:06:24.576  1461 22009 D AHAL: AudioStream: Open: 2905: halInputFormat 6 halOutputFormat 6 palformat 21
+12-22 17:06:24.576  1461 22009 I PAL: ResourceManager: getParameter: 9027: get parameter for HIFI PCM Filter
+12-22 17:06:24.576  1461 22009 D AHAL: AudioStream: Open: 2965: channels 2 samplerate 48000 format id 21, stream type 2  stream bitwidth 24
+12-22 17:06:24.576  1461 22009 D AHAL: AudioStream: Open: 2966: msample_rate 0 mchannels 0 mNoOfOutDevices 1
+12-22 17:06:24.576  1461 22009 I PAL: API: pal_stream_open: 194: Enter, stream type:2
+12-22 17:06:24.576  1461 22009 I PAL: ResourceManager: isStreamSupported: 2611: config suppported
+12-22 17:06:24.576  1461 22009 I PAL: ResourceManager: compareSharedBEStreamDevAttr: 6832: switchStreams is 0
+12-22 17:06:24.576  1461 22009 I PAL: Device: setDeviceAttributes: 335: DeviceAttributes for Device Id 3 updated
+12-22 17:06:24.576  2334  3225 I MediaSessionStack: onPlaybackStateChanged - Pushing session to top | record: com.zvooq.openplay/ZvukCommonMediaSession/13 (userId=0)
+12-22 17:06:24.577  2334  3225 D MediaSessionService: onSessionPlaybackStateChanged: record=com.zvooq.openplay/ZvukCommonMediaSession/13 (userId=0) playbackState=PlaybackState {state=PLAYING(3), position=78062, buffered position=0, speed=1.0, updated=6454033, actions=819, custom actions=[Action:mName='Кнопка палец вниз, mIcon=2131234744, mExtras=Bundle[mParcelledData.dataSize=100], Action:mName='Кнопка like, mIcon=2131234747, mExtras=Bundle[mParcelledData.dataSize=100]], active item id=-1, error=null}
+12-22 17:06:24.578  1512  1512 D AGM: graph: graph_start: 929 exit, ret 0
+12-22 17:06:24.595  1512  1512 I [Awinic][5-0035]aw882xx_start_pa: enter
+12-22 17:06:24.595  1512  1512 D [Awinic][5-0035]aw882xx_device_start: enter
+12-22 17:06:24.587  3232  3232 W MediaPlayerWrapper: onMetadataChanged(): com.zvooq.openplay tried to update with no new data
+12-22 17:06:24.590  3891  3891 I Dtdi    : [OrchestrationController] MTDebug discovery preconditions are not met, stopping discovery [CONTEXT service_id=312 ]
+12-22 17:06:24.590  3891  3891 I Dtdi    : [RouteScanController] stopScan: stopping route scanning [CONTEXT service_id=312 ]
+12-22 17:06:24.591  3891  3891 I Dtdi    : [RouteScanController] stopScan: no active scanning sessions exist [CONTEXT service_id=312 ]
+12-22 17:06:24.591  3891  3891 I Dtdi    : [OrchestrationController] Stopping discovery [CONTEXT service_id=312 ]
+12-22 17:06:24.591  3891  3891 I Dtdi    : (REDACTED) [DiscoveryManager] Did not stop discovery for configuration: %s (still tracked or not found)
+12-22 17:06:24.591  3891  3891 I Dtdi    : [OrchestrationController] Stopping discovery succeeded. [CONTEXT service_id=312 ]
+12-22 17:06:24.591  3265  3265 W ConstraintSet: id unknown media_action_barrier_start
+12-22 17:06:24.594  3265  3265 W ConstraintSet: id unknown media_action_barrier_start
+12-22 17:06:24.613  1512  1512 I [Awinic][5-0035]aw882xx_monitor_start: enter
+12-22 17:06:24.597  2334  2334 I notification_enqueue: [10328,3861,com.zvooq.openplay,2748,NULL,0,Notification(channel=player shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|NO_DISMISS color=0x00000000 category=transport actions=5 vis=PUBLIC),1,1]
+12-22 17:06:24.614  1512  1512 D [Awinic]aw_qcom_write_msg_to_dsp: msg_id:0x10013d1b, write data[28] to dsp success
+12-22 17:06:24.614  1512  1512 D [Awinic][5-0035]aw882xx_dsp_write_cali_re: write cali re done
+12-22 17:06:24.614  1512  1512 I [Awinic][5-0035]aw882xx_device_start: done
+12-22 17:06:24.614  1512  1512 I [Awinic][5-0035]aw882xx_start_pa: start success
+12-22 17:06:24.597  1461  4992 I PAL: API: pal_stream_start: 331: Exit. status 0
+12-22 17:06:24.597  1461  4992 I AHAL: AudioStream: configurePalOutputStream: 3339: notify GEF client of device config
+12-22 17:06:24.597  1461  4992 D AHAL: AudioStream: ~AutoPerfLock: 141: (release) perf_lock_handle: 0x38d, count: 2
+12-22 17:06:24.597  1461 22009 I PAL: ResourceManager: allocateFrontEndIds: 6293: allocateFrontEndIds: front end 110
+12-22 17:06:24.614 22666 22666 D [Awinic][5-0035]aw_monitor_work_func: monitor_start:1, monitor_status:1, monitor_switch:1
+12-22 17:06:24.597  1461 22009 I PAL: PayloadBuilder: populateStreamKV: 2619: stream type 2
+12-22 17:06:24.597  1461 22009 I PAL: PayloadBuilder: getSelectorValues: 2446: Direction: 1
+12-22 17:06:24.597  1461 22009 I PAL: PayloadBuilder: getSelectorValues: 2462: Instance: 1
+12-22 17:06:24.597  1461 22009 I PAL: PayloadBuilder: findKVs: 2315: key: 0xa1000000 value: 0xa1000001
+12-22 17:06:24.597  1461 22009 I PAL: PayloadBuilder: findKVs: 2315: key: 0xab000000 value: 0x1
+12-22 17:06:24.598  1461 22009 I PAL: PayloadBuilder: populateDeviceKV: 2733: Enter device id:3
+12-22 17:06:24.598  1461 22009 I PAL: PayloadBuilder: findKVs: 2328: key: 0xa2000000 value: 0xa2000001
+12-22 17:06:24.598  1461 22009 I PAL: PayloadBuilder: populateDeviceKV: 2761: Exit device id:3, status 0
+12-22 17:06:24.598  1461 22009 I PAL: PayloadBuilder: populateDevicePPKV: 2874: Rx device id:3
+12-22 17:06:24.598  1461 22009 I PAL: PayloadBuilder: getSelectorValues: 2516: stream type: 2
+12-22 17:06:24.598  1461 22009 I PAL: PayloadBuilder: findKVs: 2315: key: 0xa2000000 value: 0xa2000001
+12-22 17:06:24.598  1461 22009 I PAL: PayloadBuilder: findKVs: 2315: key: 0xac000000 value: 0xac000002
+12-22 17:06:24.598  1461 22009 I PAL: PayloadBuilder: populateDevicePPCkv: 3071: SpeakerProt Status[0], RAS Status[0]
+12-22 17:06:24.601  1512  1512 I AGM: device: device_set_metadata: 744 Setting device metadata for MI2S-LPAIF-RX-PRIMARY
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 86 GKV size:1
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.601  1512  1512 D AGM: metadata: CKV count:0
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 101 property count:2
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.601  1512  1512 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.601  1512  1512 D AGM: metadata: 
+12-22 17:06:24.601  1512  1512 I AGM: session: session_obj_set_sess_aif_metadata: 1827 Setting metadata for sess aif id 15
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 86 GKV size:2
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 89 key:0xac000000, value:0xac000002 
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.602  1512  1512 D AGM: metadata: CKV count:2
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 96 key:0xd2000000, value:0x0 
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 96 key:0xa5000000, value:0xbb80 
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 101 property count:1
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.602  1512  1512 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.602  1512  1512 D AGM: metadata: 
+12-22 17:06:24.602  1512  1512 I AGM: session: session_obj_set_sess_aif_metadata: 1847 Exit
+12-22 17:06:24.602  1512 16032 D agm_server_wrapper: Aif id 15 already added to session list of 110
+12-22 17:06:24.602  1512 16032 I AGM: API: agm_session_aif_connect: 603 connecting aifid:15 with session id=110
+12-22 17:06:24.602  1461 22009 I PAL: Device: open: 457: Enter. deviceCount 1 for device id 3 (PAL_DEVICE_OUT_SPEAKER)
+12-22 17:06:24.602  1461 22009 I PAL: Device: open: 497: Exit. deviceCount 2 for device id 3 (PAL_DEVICE_OUT_SPEAKER), exit status: 0
+12-22 17:06:24.602  1461 22009 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 2 Tx conc 0, Rx conc 1, concurrency allowed
+12-22 17:06:24.602  1461 22009 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 2 Tx conc 0, Rx conc 1, concurrency allowed
+12-22 17:06:24.602  1461 22009 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 2 Tx conc 0, Rx conc 1, concurrency allowed
+12-22 17:06:24.602  1461 22009 I PAL: StreamSoundTrigger: GetCurrentCaptureProfile: 2916: cap_prof DUAL_MIC_16KHZ_16BIT_FFECNS: dev_id=0x16, chs=2, sr=16000, snd_name=va-mic-dmic, ec_ref=1
+12-22 17:06:24.602  1461 22009 I PAL: StreamSoundTrigger: HandleConcurrentStream: 560: Enter
+12-22 17:06:24.602  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3708: StActive: handle event 15 for stream instance 1
+12-22 17:06:24.602  1461 22009 I PAL: StreamSoundTrigger: GetCurrentCaptureProfile: 2916: cap_prof DUAL_MIC_16KHZ_16BIT_FFECNS: dev_id=0x16, chs=2, sr=16000, snd_name=va-mic-dmic, ec_ref=1
+12-22 17:06:24.602  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3944: current capture profile SINGLE_MIC_16KHZ_16BIT_RAW_LPI: dev_id=0x16, chs=1, sr=16000, ec_ref=0
+12-22 17:06:24.602  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3951: new capture profile DUAL_MIC_16KHZ_16BIT_FFECNS: dev_id=0x16, chs=2, sr=16000, ec_ref=1
+12-22 17:06:24.602  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3708: StActive: handle event 5 for stream instance 1
+12-22 17:06:24.602  1461 22009 E PAL: ResourceManager: updateECDeviceMap: 5257: Cannot reset as ec ref not present
+12-22 17:06:24.602  1461 22009 I PAL: StreamSoundTrigger: setECRef_l: 623: Enter, enable 0
+12-22 17:06:24.602  1461 22009 I PAL: StreamSoundTrigger: setECRef_l: 626: No need to set ec ref
+12-22 17:06:24.602  1461 22009 I PAL: StreamSoundTrigger: setECRef_l: 648: Exit, status 0
+12-22 17:06:24.602  1461 22009 I PAL: SoundTriggerEngineGsl: StopRecognition: 2199: Enter
+12-22 17:06:24.602  1461 22009 I PAL: SoundTriggerEngineGsl: ProcessStopRecognition: 2166: Enter
+12-22 17:06:24.602  1461 22009 I PAL: ResourceManager: acquireWakeLock: 1064: Acquiring wake lock audio_pal_wl
+12-22 17:06:24.602  1461 22009 I PAL: SoundTriggerEngineGsl: UpdateSessionPayload: 2848: Enter, param : 4
+12-22 17:06:24.602  1461 22009 I PAL: PayloadBuilder: payloadSVAConfig: 1497: PID 0x8001051, payload 0xb400007452844ab0K size 16
+12-22 17:06:24.602  1512 16032 D AGM: graph: graph_set_config: 1124 entry graph_handle 0x47534c
+12-22 17:06:24.603  1512 16032 D AGM: graph: graph_set_config: 1132 exit, graph handle 0x47534c, ret 0
+12-22 17:06:24.603  1512  1512 D AGM: graph: graph_stop: 945 entry graph_handle 0x47534c
+12-22 17:06:24.620 22666 22666 D [Awinic]aw_qcom_write_msg_to_dsp: msg_id:0x10013d17, write data[28] to dsp success
+12-22 17:06:24.620 22666 22666 D [Awinic][5-0035]aw882xx_dsp_write_vmax: write vmax done
+12-22 17:06:24.605  1512  1512 D AGM: graph: graph_stop: 990 exit, ret 0
+12-22 17:06:24.605  1461 22009 I PAL: ResourceManager: voteSleepMonitor: 1603: Enter for stream type 17
+12-22 17:06:24.605  1461 22009 I PAL: ResourceManager: voteSleepMonitor: 1655: Unvoting done for lpi use case, lpi votes 0, nlpi votes : 1
+12-22 17:06:24.605  1461 22009 I PAL: SoundTriggerEngineGsl: UpdateState: 1535: Engine state transitioned from 2 to 1
+12-22 17:06:24.605  1461 22009 I PAL: ResourceManager: releaseWakeLock: 1086: Releasing wake lock audio_pal_wl
+12-22 17:06:24.605  1461 22009 I PAL: SoundTriggerEngineGsl: ProcessStopRecognition: 2190: Exit, status = 0
+12-22 17:06:24.605  1461 22009 I PAL: SoundTriggerEngineGsl: StopRecognition: 2249: Exit, status = 0
+12-22 17:06:24.605  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3770: Stop device 36-PAL_DEVICE_IN_HANDSET_VA_MIC
+12-22 17:06:24.605  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3776: Close device 36-PAL_DEVICE_IN_HANDSET_VA_MIC
+12-22 17:06:24.605  1461 22009 I PAL: Device: close: 507: Enter. deviceCount 1 for device id 36 (PAL_DEVICE_IN_HANDSET_VA_MIC)
+12-22 17:06:24.612  1461 22009 I PAL: Device: close: 519: Exit. deviceCount 0 for device id 36 (PAL_DEVICE_IN_HANDSET_VA_MIC), exit status 0
+12-22 17:06:24.612  1461 22009 I PAL: StreamSoundTrigger: TransitTo: 2951: Stream instance 1: state transitioned from ST_STATE_ACTIVE to ST_STATE_LOADED
+12-22 17:06:24.612  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3269: StLoaded: handle event 15 for stream instance 1
+12-22 17:06:24.612  1461 22009 I PAL: StreamSoundTrigger: GetCurrentCaptureProfile: 2916: cap_prof DUAL_MIC_16KHZ_16BIT_FFECNS: dev_id=0x16, chs=2, sr=16000, snd_name=va-mic-dmic, ec_ref=1
+12-22 17:06:24.612  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3628: current capture profile SINGLE_MIC_16KHZ_16BIT_RAW_LPI: dev_id=0x16, chs=1, sr=16000, ec_ref=0
+12-22 17:06:24.612  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3635: new capture profile DUAL_MIC_16KHZ_16BIT_FFECNS: dev_id=0x16, chs=2, sr=16000, ec_ref=1
+12-22 17:06:24.612  1461 22009 I PAL: SoundTriggerEngineGsl: ReconfigureDetectionGraph: 2122: Enter
+12-22 17:06:24.612  1512  2053 I AGM: API: agm_session_aif_connect: 603 disconnecting aifid:8 with session id=115
+12-22 17:06:24.612  1512  2053 D AGM: graph: graph_stop: 945 entry graph_handle 0x47534c
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 86 GKV size:5
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 89 key:0xbc000000, value:0xbc000002 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 89 key:0xb1000000, value:0xb1000003 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 89 key:0xab000000, value:0x1 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 89 key:0xa3000000, value:0xa3000006 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 89 key:0xad000000, value:0xad00000c 
+12-22 17:06:24.630  2053  2053 I waipio-asoc-snd soc: spf_core_platform:sound: check_userspace_service_state: pcm_id 8 state 0
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: CKV count:2
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 96 key:0xd4000000, value:0x1 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 96 key:0xa9000000, value:0x1 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 101 property count:3
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.612  1512  2053 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.612  1512  2053 D AGM: metadata: 
+12-22 17:06:24.613  1512  2053 D AGM: graph: graph_stop: 990 exit, ret 0
+12-22 17:06:24.613  1512  2053 I AGM: session: session_obj_set_sess_aif_metadata: 1827 Setting metadata for sess aif id 8
+12-22 17:06:24.613  1512  2053 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.613  1512  2053 D AGM: metadata: metadata_print: 86 GKV size:0
+12-22 17:06:24.613  1512  2053 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.613  1512  2053 D AGM: metadata: CKV count:0
+12-22 17:06:24.613  1512  2053 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.613  1512  2053 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.613  1512  2053 D AGM: metadata: metadata_print: 101 property count:1
+12-22 17:06:24.613  1512  2053 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.613  1512  2053 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:24.613  1512  2053 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.613  1512  2053 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.613  1512  2053 D AGM: metadata: 
+12-22 17:06:24.613  1512  2053 I AGM: session: session_obj_set_sess_aif_metadata: 1847 Exit
+12-22 17:06:24.613  1512  2053 E AGM: session: session_stop: 1277 session not in STARTED state, current state:4
+12-22 17:06:24.613  1512  2053 D AGM: session: session_close: 1337 enter
+12-22 17:06:24.613  1512  2053 D AGM: graph: graph_close: 776 entry handle 0x47534c
+12-22 17:06:24.616  1512  2053 D AGM: graph: graph_close: 801 exit, ret 0
+12-22 17:06:24.616  1512  2053 D AGM: session: session_close: 1386 exit, ret 0
+12-22 17:06:24.616  1461 22009 I PAL: ResourceManager: freeFrontEndIds: 6499: stream type 17, freeing 115
+12-22 17:06:24.616  1461 22009 E PAL: ResourceManager: registerMixerEventCallback: 4424: No callback found for pcm id 115
+12-22 17:06:24.616  1461 22009 I PAL: SoundTriggerEngineGsl: UpdateState: 1535: Engine state transitioned from 1 to 0
+12-22 17:06:24.616  1461 22009 I PAL: SoundTriggerEngineGsl: DeleteSoundModel: 1379: No remaining models
+12-22 17:06:24.616  1461 22009 I PAL: SoundTriggerEngineGsl: UpdateEngineModel: 1462: Exit, status: 0
+12-22 17:06:24.616  1461 22009 I PAL: SoundTriggerEngineGsl: ReconfigureDetectionGraph: 2159: Exit, status = 0
+12-22 17:06:24.616  1461 22009 I PAL: StreamSoundTrigger: TransitTo: 2951: Stream instance 1: state transitioned from ST_STATE_LOADED to ST_STATE_IDLE
+12-22 17:06:24.616  1461 22009 I PAL: StreamSoundTrigger: HandleConcurrentStream: 581: Exit, status 0
+12-22 17:06:24.616  1461 22009 I PAL: StreamSoundTrigger: HandleConcurrentStream: 560: Enter
+12-22 17:06:24.616  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 2965: StIdle: handle event 15 for stream instance 1
+12-22 17:06:24.616  1461 22009 I PAL: StreamSoundTrigger: GetCurrentCaptureProfile: 2916: cap_prof DUAL_MIC_16KHZ_16BIT_FFECNS: dev_id=0x16, chs=2, sr=16000, snd_name=va-mic-dmic, ec_ref=1
+12-22 17:06:24.616  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3174: current capture profile SINGLE_MIC_16KHZ_16BIT_RAW_LPI: dev_id=0x16, chs=1, sr=16000, ec_ref=0
+12-22 17:06:24.616  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3181: new capture profile DUAL_MIC_16KHZ_16BIT_FFECNS: dev_id=0x16, chs=2, sr=16000, ec_ref=1
+12-22 17:06:24.616  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3189: Select available caputre device 36
+12-22 17:06:24.616  1461 22009 I PAL: StreamSoundTrigger: GetCurrentCaptureProfile: 2916: cap_prof DUAL_MIC_16KHZ_16BIT_FFECNS: dev_id=0x16, chs=2, sr=16000, snd_name=va-mic-dmic, ec_ref=1
+12-22 17:06:24.616  1461 22009 I PAL: Device: setDeviceAttributes: 335: DeviceAttributes for Device Id 36 updated
+12-22 17:06:24.616  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3204: devicepp selector: DUAL_MIC_16KHZ_16BIT_FFECNS
+12-22 17:06:24.616  1461 22009 I PAL: SoundTriggerEngineGsl: LoadSoundModel: 1778: Enter
+12-22 17:06:24.616  1461 22009 I PAL: ResourceManager: allocateFrontEndIds: 6263: allocateFrontEndIds: front end 115
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: populateStreamKV: 2619: stream type 17
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: getSelectorValues: 2491: VUI module type:HOTWORD
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: getSelectorValues: 2462: Instance: 1
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: findKVs: 2315: key: 0xbc000000 value: 0xbc000002
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: findKVs: 2315: key: 0xb1000000 value: 0xb1000003
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: findKVs: 2315: key: 0xab000000 value: 0x1
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: populateStreamCkv: 2932: stream channels 1
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: populateDeviceKV: 2733: Enter device id:36
+12-22 17:06:24.616  1461 22009 E PAL: Device: getDeviceAttributes: 299: empty device attr for device 36
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: findKVs: 2328: key: 0xa3000000 value: 0xa3000006
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: populateDeviceKV: 2761: Exit device id:36, status 0
+12-22 17:06:24.616  1461 22009 E PAL: Device: getDeviceAttributes: 299: empty device attr for device 36
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: populateDevicePPKV: 2893: Tx device id:36
+12-22 17:06:24.616  1461 22009 E PAL: Device: getDeviceAttributes: 299: empty device attr for device 36
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: getSelectorValues: 2516: stream type: 17
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: getSelectorValues: 2511: devicePP_type:DUAL_MIC_16KHZ_16BIT_FFECNS
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: findKVs: 2315: key: 0xa3000000 value: 0xa3000006
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: findKVs: 2315: key: 0xad000000 value: 0xad000001
+12-22 17:06:24.616  1461 22009 I PAL: PayloadBuilder: populateDevicePPCkv: 3053: channels 2, id 36
+12-22 17:06:24.616  1512  2053 I AGM: device: device_set_metadata: 744 Setting device metadata for CODEC_DMA-LPAIF_VA-TX-0
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 86 GKV size:1
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 89 key:0xa3000000, value:0xa3000006 
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.616  1512  2053 D AGM: metadata: CKV count:0
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 101 property count:2
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.616  1512  2053 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.616  1512  2053 D AGM: metadata: 
+12-22 17:06:24.617  1512  4994 I AGM: session: session_obj_set_sess_aif_metadata: 1827 Setting metadata for sess aif id 8
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 86 GKV size:2
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 89 key:0xa3000000, value:0xa3000006 
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 89 key:0xad000000, value:0xad000001 
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.617  1512  4994 D AGM: metadata: CKV count:1
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 96 key:0xa9000000, value:0x2 
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 101 property count:1
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.617  1512  4994 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.617  1512  4994 D AGM: metadata: 
+12-22 17:06:24.617  1512  4994 I AGM: session: session_obj_set_sess_aif_metadata: 1847 Exit
+12-22 17:06:24.617  1512  4994 D agm_server_wrapper: Aif id 8 already added to session list of 115
+12-22 17:06:24.617  1512  4994 I AGM: API: agm_session_aif_connect: 603 connecting aifid:8 with session id=115
+12-22 17:06:24.617  1461 22009 I PAL: SoundTriggerEngineGsl: UpdateEngineModel: 1462: Exit, status: 0
+12-22 17:06:24.617  1461 22009 I PAL: SoundTriggerEngineGsl: UpdateSessionPayload: 2848: Enter, param : 0
+12-22 17:06:24.617  1461 22009 I PAL: PayloadBuilder: payloadSVAConfig: 1497: PID 0x800104c, payload 0xb4000073e28c80b0K size 53112
+12-22 17:06:24.617  1461 22009 I PAL: SessionAlsaPcm: setParameters: 2262: customPayloadSize = 53112
+12-22 17:06:24.617  1461 22009 I PAL: SoundTriggerEngineGsl: UpdateState: 1535: Engine state transitioned from 0 to 1
+12-22 17:06:24.617  1461 22009 I PAL: SoundTriggerEngineGsl: LoadSoundModel: 1856: Exit, status = 0
+12-22 17:06:24.617  1461 22009 I PAL: SoundTriggerEngineGsl: UpdateConfLevels: 2403: Exit, status 0
+12-22 17:06:24.617  1461 22009 I PAL: StreamSoundTrigger: TransitTo: 2951: Stream instance 1: state transitioned from ST_STATE_IDLE to ST_STATE_LOADED
+12-22 17:06:24.617  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3269: StLoaded: handle event 3 for stream instance 1
+12-22 17:06:24.617  1461 22009 I PAL: Device: setDeviceAttributes: 335: DeviceAttributes for Device Id 36 updated
+12-22 17:06:24.617  1461 22009 I PAL: Device: open: 457: Enter. deviceCount 0 for device id 36 (PAL_DEVICE_IN_HANDSET_VA_MIC)
+12-22 17:06:24.617  1461 22009 I PAL: SessionAlsaUtils: setDeviceMediaConfig: 967: CODEC_DMA-LPAIF_VA-TX-0 rate ch fmt data_fmt 16000 2 2 1
+12-22 17:06:24.617  1461 22009 I PAL: Device: open: 497: Exit. deviceCount 1 for device id 36 (PAL_DEVICE_IN_HANDSET_VA_MIC), exit status: 0
+12-22 17:06:24.617  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3414: Start device 36-PAL_DEVICE_IN_HANDSET_VA_MIC
+12-22 17:06:24.617  1461 22009 I PAL: SessionAlsaUtils: setDeviceMediaConfig: 967: CODEC_DMA-LPAIF_VA-TX-0 rate ch fmt data_fmt 16000 2 2 1
+12-22 17:06:24.617  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3425: device started
+12-22 17:06:24.617  1461 22009 I PAL: SoundTriggerEngineGsl: StartRecognition: 2018: Enter
+12-22 17:06:24.617  1461 22009 I PAL: SoundTriggerEngineGsl: ProcessStartRecognition: 1940: Enter
+12-22 17:06:24.617  1461 22009 I PAL: ResourceManager: acquireWakeLock: 1064: Acquiring wake lock audio_pal_wl
+12-22 17:06:24.617  1461 22009 I PAL: SoundTriggerEngineGsl: UpdateSessionPayload: 2848: Enter, param : 3
+12-22 17:06:24.617  1461 22009 I PAL: PayloadBuilder: payloadSVAConfig: 1497: PID 0x8001044, payload 0xb400007492868920K size 24
+12-22 17:06:24.617  1461 22009 I PAL: SessionAlsaPcm: setParameters: 2262: customPayloadSize = 53136
+12-22 17:06:24.617  1461 22009 I PAL: SoundTriggerEngineGsl: UpdateConfigs: 1931: Exit, status 0
+12-22 17:06:24.618  1461 22009 D agm_client_wrapper: agm_session_open called with handle = 0x7230e59038 , *handle = 0
+12-22 17:06:24.619  1512  4994 D AGM: graph: graph_open: 565 entry
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 86 GKV size:5
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 89 key:0xbc000000, value:0xbc000002 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 89 key:0xb1000000, value:0xb1000003 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 89 key:0xab000000, value:0x1 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 89 key:0xa3000000, value:0xa3000006 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 89 key:0xad000000, value:0xad000001 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: CKV count:2
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 96 key:0xd4000000, value:0x1 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 96 key:0xa9000000, value:0x2 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 101 property count:4
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 106 0x1 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.619  1512  4994 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.619  1512  4994 D AGM: metadata: 
+12-22 17:06:24.619  1512  4994 D AGM: graph: print_graph_alias: 2248 gsl_get_graph_alias failed: ret = 19
+12-22 17:06:24.619  1512  4994 D AGM: graph: graph_open: 693 miid 43b0 mid 7001024 tag c0000005
+12-22 17:06:24.619  1512  4994 D AGM: graph: graph_open: 645 miid 4648 mid 7001004 tag c000000f
+12-22 17:06:24.627  1512  4994 D AGM: graph: graph_open: 724 graph_handle 0x47534c
+12-22 17:06:24.627  1512  4994 D AGM: graph: graph_open: 759 exit, ret 0
+12-22 17:06:24.627  1461 22009 D agm_client_wrapper: agm_session_open Received handle = 0x7230e59038 , *handle = b40000781a48d450
+12-22 17:06:24.627  1461 22009 D PLUGIN: pcm: agm_pcm_hw_params: 470 agm_pcm_hw_params: mode: 268435467
+12-22 17:06:24.627  1512  1512 D AGM: graph: configure_buffer_params: 199 Enter
+12-22 17:06:24.627  1512  1512 D AGM: graph: configure_buffer_params: 262 Capture sess buf_sz 160 num_bufs 1024
+12-22 17:06:24.628  1512  1512 D AGM: graph: configure_buffer_params: 315 exit, ret 0
+12-22 17:06:24.628  1512  1512 D AGM: graph: graph_fill_buf_info: 2012 metadata b4000079ea491510
+12-22 17:06:24.628  1512  1512 D AGM: graph: graph_fill_buf_info: 2013 shmem_buf_info size 163840 - addr 0x79fd980000
+12-22 17:06:24.628  1512  1512 D AGM: graph: graph_fill_buf_info: 2012 metadata b4000079ea48f230
+12-22 17:06:24.628  1512  1512 D AGM: graph: graph_fill_buf_info: 2013 shmem_buf_info size 16 - addr 0x79feff1000
+12-22 17:06:24.628  1461 22009 E PLUGIN: pcm: agm_pcm_mmap: 828 agm_pcm_mmap: boundary: 0x50000000, size_frames: 0x14000
+12-22 17:06:24.628  1512 16032 D AGM: graph: configure_buffer_params: 195 configure buf params already done
+12-22 17:06:24.628  1512 16032 D AGM: graph: graph_fill_buf_info: 2012 metadata b4000079ea491510
+12-22 17:06:24.628  1512 16032 D AGM: graph: graph_fill_buf_info: 2013 shmem_buf_info size 163840 - addr 0x79fd980000
+12-22 17:06:24.628  1461 22009 I PAL: SoundTriggerEngineGsl: ProcessStartRecognition: 1990: Resize mmap buffer size to 163840
+12-22 17:06:24.628  1461 22009 I PAL: ResourceManager: voteSleepMonitor: 1603: Enter for stream type 17
+12-22 17:06:24.628  1461 22009 I PAL: ResourceManager: voteSleepMonitor: 1655: Voting done for lpi use case, lpi votes 1, nlpi votes : 1
+12-22 17:06:24.628  1512 16032 D AGM: graph: graph_set_config: 1124 entry graph_handle 0x47534c
+12-22 17:06:24.631  1512 16032 D AGM: graph: graph_set_config: 1132 exit, graph handle 0x47534c, ret 0
+12-22 17:06:24.631  1512 16032 D AGM: graph: graph_prepare: 825 entry graph_handle 0x47534c
+12-22 17:06:24.631  1512 16032 D AGM: graph_module: configure_hw_ep_media_config: 664 entry mod tag c0000005 miid 43b0 mid 7001024
+12-22 17:06:24.631  1512 16032 D AGM: graph_module: configure_hw_ep_media_config: 694 rate 16000 bw 16 ch 2, data_fmt 1
+12-22 17:06:24.631  1512 16032 D AGM: graph_module: configure_hw_ep_media_config: 704 exit, ret 0
+12-22 17:06:24.631  1512 16032 D AGM: graph_module: configure_codec_dma_ep: 281 cdc_dma intf cfg lpaif 3 indx 1 ch_msk 3
+12-22 17:06:24.632  1512 16032 D AGM: graph_module: configure_codec_dma_ep: 296 exit, ret 0
+12-22 17:06:24.632  1512 16032 D AGM: graph_module: configure_output_media_format: 790 entry mod tag c000000f miid 4648 mid 7001004
+12-22 17:06:24.632  1512 16032 D AGM: graph_module: configure_output_media_format: 921 exit, ret 0
+12-22 17:06:24.632  1512 16032 D AGM: graph: configure_buffer_params: 195 configure buf params already done
+12-22 17:06:24.636  1512 16032 D AGM: graph: graph_prepare: 903 exit, ret 0
+12-22 17:06:24.636  1512 16032 D AGM: graph: graph_start: 917 entry graph_handle 0x47534c
+12-22 17:06:24.640  1512 16032 D AGM: graph: graph_start: 929 exit, ret 0
+12-22 17:06:24.666  1461 22009 D PLUGIN: pcm: agm_pcm_plugin_reset: 432 agm_pcm_plugin_reset: reset hw_ptr to 0 
+12-22 17:06:24.666  1461 22009 I PAL: SoundTriggerEngineGsl: UpdateState: 1535: Engine state transitioned from 1 to 2
+12-22 17:06:24.666  1461 22009 I PAL: ResourceManager: releaseWakeLock: 1086: Releasing wake lock audio_pal_wl
+12-22 17:06:24.666  1461 22009 I PAL: SoundTriggerEngineGsl: ProcessStartRecognition: 2011: Exit, status 0
+12-22 17:06:24.666  1461 22009 I PAL: StreamSoundTrigger: TransitTo: 2951: Stream instance 1: state transitioned from ST_STATE_LOADED to ST_STATE_ACTIVE
+12-22 17:06:24.666  1461 22009 I PAL: StreamSoundTrigger: HandleConcurrentStream: 576: LPI->NLPI switch takes 64ms
+12-22 17:06:24.666  1461 22009 I PAL: StreamSoundTrigger: HandleConcurrentStream: 581: Exit, status 0
+12-22 17:06:24.666  1461 22009 I PAL: API: pal_stream_open: 230: Exit. Value of stream_handle 0xb400007422829810K, status 0
+12-22 17:06:24.666  1461 22009 D AHAL: AudioStream: GetBufferSize: 2800: type 2
+12-22 17:06:24.666  1461 22009 D AHAL: AudioStream: Open: 3110: fragment_size_ 11520 fragments_ 2
+12-22 17:06:24.666  1461 22009 D AHAL: AudioStream: Open: 3140: Exit ret: 0
+12-22 17:06:24.666  1461 22009 D AHAL: AudioStream: ~AutoPerfLock: 141: (release) perf_lock_handle: 0x38d, count: 1
+12-22 17:06:24.666  1461 22009 D AHAL: AudioStream: ~AutoPerfLock: 145: Releasing perf_lock_handle: 0x38d
+12-22 17:06:24.667  1461 22009 D AHAL: AudioStream: AutoPerfLock: 131: (Acquired) perf_lock_handle: 0x38e, count: 1
+12-22 17:06:24.667  1461 22009 I PAL: API: pal_stream_start: 294: Enter. Stream handle 0xb400007422829810K
+12-22 17:06:24.667  1461 22009 I PAL: ResourceManager: voteSleepMonitor: 1603: Enter for stream type 2
+12-22 17:06:24.667  1461 22009 I PAL: ResourceManager: voteSleepMonitor: 1655: Voting done for nlpi use case, lpi votes 1, nlpi votes : 2
+12-22 17:06:24.667  1461 22009 D agm_client_wrapper: agm_session_open called with handle = 0x7230e59ad8 , *handle = 0
+12-22 17:06:24.667  1512 16032 I AGM: device: device_open: 379 PCM device 15 already opened
+12-22 17:06:24.667  1512 16032 D AGM: graph: graph_open: 565 entry
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 86 GKV size:4
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 89 key:0xa1000000, value:0xa1000001 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 89 key:0xab000000, value:0x1 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 89 key:0xac000000, value:0xac000002 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: CKV count:3
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 96 key:0xa4000000, value:0xf 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 96 key:0xd2000000, value:0x0 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 96 key:0xa5000000, value:0xbb80 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 101 property count:4
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 106 0x1 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.667  1512 16032 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.667  1512 16032 D AGM: metadata: 
+12-22 17:06:24.668  1512 16032 D AGM: graph: print_graph_alias: 2248 gsl_get_graph_alias failed: ret = 19
+12-22 17:06:24.668  1512 16032 D AGM: graph: graph_open: 645 miid 4001 mid 7001000 tag c0000002
+12-22 17:06:24.668  1512 16032 D AGM: graph: graph_open: 693 miid 42d7 mid 700100a tag c0000004
+12-22 17:06:24.668  1512 16032 D AGM: graph: graph_open: 645 miid 4019 mid 7001019 tag c0000006
+12-22 17:06:24.668  1512 16032 D AGM: graph: graph_open: 645 miid 4003 mid 7001005 tag c000000e
+12-22 17:06:24.668  1512 16032 D AGM: graph: graph_open: 645 miid 4004 mid 7001003 tag c0000010
+12-22 17:06:24.668  1512 16032 D AGM: graph: graph_open: 645 miid 4163 mid 7001032 tag c0000013
+12-22 17:06:24.674  1512 16032 D AGM: graph: graph_open: 724 graph_handle 0x247534c
+12-22 17:06:24.674  1512 16032 D AGM: graph: graph_open: 759 exit, ret 0
+12-22 17:06:24.674  1461 22009 D agm_client_wrapper: agm_session_open Received handle = 0x7230e59ad8 , *handle = b40000781a48ba10
+12-22 17:06:24.674  1461 22009 D PLUGIN: pcm: agm_pcm_hw_params: 470 agm_pcm_hw_params: mode: 0
+12-22 17:06:24.674  1461 22009 I PAL: Session: updateCustomPayload: 405: customPayloadSize = 32
+12-22 17:06:24.674  1512 16032 D AGM: graph: graph_set_config: 1124 entry graph_handle 0x247534c
+12-22 17:06:24.675  1512 16032 D AGM: graph: graph_set_config: 1132 exit, graph handle 0x247534c, ret 0
+12-22 17:06:24.676  1512 16032 D AGM: graph: graph_prepare: 825 entry graph_handle 0x247534c
+12-22 17:06:24.676  1512 16032 D AGM: graph_module: configure_pcm_shared_mem_ep: 1604 entry mod tag c0000002 miid 4001 mid 7001000
+12-22 17:06:24.676  1512 16032 D AGM: graph_module: configure_pcm_shared_mem_ep: 1680 exit, ret 0
+12-22 17:06:24.676  1512 16032 E AGM: graph: graph_prepare: 867 device obj:MI2S-LPAIF-RX-PRIMARY in started state, start ref_cnt:1 miid 42d7 mid 700100a tag c0000004
+12-22 17:06:24.676  1512 16032 D AGM: graph_module: configure_output_media_format: 790 entry mod tag c000000e miid 4003 mid 7001005
+12-22 17:06:24.676  1512 16032 D AGM: graph_module: configure_output_media_format: 921 exit, ret 0
+12-22 17:06:24.676  1512 16032 D AGM: graph_module: configure_output_media_format: 790 entry mod tag c0000010 miid 4004 mid 7001003
+12-22 17:06:24.676  1512 16032 D AGM: graph_module: configure_output_media_format: 921 exit, ret 0
+12-22 17:06:24.676  1512 16032 D AGM: graph_module: configure_spr: 1804 SPR module IID 4163
+12-22 17:06:24.676  1512 16032 D AGM: graph_module: configure_spr: 1827 HW EP module IID 42d7
+12-22 17:06:24.676  1512 16032 D AGM: graph: configure_buffer_params: 199 Enter
+12-22 17:06:24.676  1512 16032 D AGM: graph: configure_buffer_params: 262 Playback sess buf_sz 11520 num_bufs 2
+12-22 17:06:24.676  1512 16032 E AGM: graph: configure_buffer_params: 295 Unsupported buffer mode : 0, Default to Blocking
+12-22 17:06:24.676  1512 16032 D AGM: graph: configure_buffer_params: 315 exit, ret 0
+12-22 17:06:24.695  1512 16032 D AGM: graph: graph_prepare: 903 exit, ret 0
+12-22 17:06:24.698  1512  2053 D AGM: graph: graph_start: 917 entry graph_handle 0x247534c
+12-22 17:06:24.701  1512  2053 D AGM: graph: graph_start: 929 exit, ret 0
+12-22 17:06:24.701  1512  2053 D AGM: device: device_prepare: 451 PCM device 15 already in prepare state
+12-22 17:06:24.701  1512  2053 I AGM: device: device_start: 503 PCM device 15 already in start state
+12-22 17:06:24.702  1461 22009 I PAL: StreamSoundTrigger: setECRef_l: 623: Enter, enable 1
+12-22 17:06:24.702  1461 22009 I PAL: StreamSoundTrigger: ProcessEvent: 3708: StActive: handle event 16 for stream instance 1
+12-22 17:06:24.702  1461 22009 I PAL: SoundTriggerEngineGsl: setECRef: 2765: Enter, EC ref count : 0, enable : 1
+12-22 17:06:24.702  1461 22009 I PAL: SoundTriggerEngineGsl: setECRef: 2767: Rx device : PAL_DEVICE_OUT_SPEAKER, stream is setting EC for first time : 1
+12-22 17:06:24.702  1461 22009 E PAL: ResourceManager: getBackEndNames: 6848: device id 3
+12-22 17:06:24.702  1461 22009 E PAL: ResourceManager: getBackEndNames: 6858: getBackEndNames: going to return MI2S-LPAIF-RX-PRIMARY
+12-22 17:06:24.702  1512  2053 D AGM: graph: graph_add: 1450 entry graph_handle 0x47534c
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 86 GKV size:6
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 89 key:0xbc000000, value:0xbc000002 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 89 key:0xb1000000, value:0xb1000003 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 89 key:0xab000000, value:0x1 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 89 key:0xa3000000, value:0xa3000006 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 89 key:0xad000000, value:0xad000001 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 93 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: CKV count:2
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 96 key:0xd4000000, value:0x1 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 96 key:0xa9000000, value:0x2 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 98 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 101 property count:4
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 106 0x1 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 108 
+12-22 17:06:24.702  1512  2053 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:24.702  1512  2053 D AGM: metadata: 
+12-22 17:06:24.702  1512  2053 D AGM: graph: print_graph_alias: 2248 gsl_get_graph_alias failed: ret = 19
+12-22 17:06:24.702  1512  2053 E AGM: graph: graph_add: 1476 graph add failed with error -19
+12-22 17:06:24.702  1512  2053 D AGM: graph: graph_add: 1591 exit, ret -19
+12-22 17:06:24.702  1512  2053 E AGM: session: session_set_ec_ref: 505 Error:-19 graph add failed for session_id: 115
+12-22 17:06:24.702  1512  2053 E AGM: session: session_obj_set_ec_ref: 2587 Error:-19 setting ec_ref state:enable for session:115
+12-22 17:06:24.702  1512  2053 E AGM: API: agm_session_set_ec_ref: 880 Error:-19 setting ec_ref for session obj with                        session id=115
+12-22 17:06:24.702  1461 22009 E PLUGIN: mixer: amp_pcm_echoref_put: 1572 amp_pcm_echoref_put: set ecref failed err -19, pcm_idx 115 be_idx 15
+12-22 17:06:24.702  1461 22009 E PAL: SessionAlsaPcm: setECRef: 2770: Failed to enable EC Ref, status -19
+12-22 17:06:24.702  1461 22009 E PAL: SoundTriggerEngineGsl: setECRef: 2794: Failed to set EC Ref for rx device PAL_DEVICE_OUT_SPEAKER
+12-22 17:06:24.702  1461 22009 I PAL: SoundTriggerEngineGsl: setECRef: 2826: Exit, EC ref count : 0
+12-22 17:06:24.702  1461 22009 E PAL: StreamSoundTrigger: ProcessEvent: 3807: Failed to set EC Ref in gsl engine
+12-22 17:06:24.702  1461 22009 E PAL: StreamSoundTrigger: setECRef_l: 637: Failed to handle ec ref event
+12-22 17:06:24.702  1461 22009 I PAL: StreamSoundTrigger: setECRef_l: 648: Exit, status -19
+12-22 17:06:24.703  1461 22009 I PAL: API: pal_stream_start: 331: Exit. status 0
+12-22 17:06:24.703  1461 22009 I AHAL: AudioStream: configurePalOutputStream: 3339: notify GEF client of device config
+12-22 17:06:24.703  1461 22009 D AHAL: AudioStream: ~AutoPerfLock: 141: (release) perf_lock_handle: 0x38e, count: 1
+12-22 17:06:24.703  1461 22009 D AHAL: AudioStream: ~AutoPerfLock: 145: Releasing perf_lock_handle: 0x38e
+12-22 17:06:24.707  3891  3891 I MagicTether: (REDACTED) [TetherService] startNearbyClientRole: start: %s isInstantHotspotEnabled: %s isInstantWifiEnabled: %s
+12-22 17:06:24.708  4267  4392 D TopOnAdsLog: ----initCustomData---- hasHuawei=1, hasMtg=1 : {isRadical=0, hasShareitSplash=1, hasMtg=1, hasShareit=1, hasHuawei13468=1, hasHuawei=1, hasMTGBidding=1, hasBannerIAD=1, isPlugin=1, hasBigo=1, hasVungleNative=1, hasUnity=1, use_vpn=0, hasMax=1, hasPangleNew=1, hasOnline=1, hasInmobi=1, model=2210129SG, hasVungle=1, hasPubnative=1, hasTopOn=1, hasShareitBanner=1, hasYandex=1}
+12-22 17:06:24.708  3891  3891 I MagicTether: [TetherService] Stopping Nearby client role [CONTEXT service_id=276 ]
+12-22 17:06:24.708  3891  3891 I MagicTether: [ClientTetherRole] Client role already stopped [CONTEXT service_id=276 ]
+12-22 17:06:24.711  3891  3891 I MagicTether: (REDACTED) [TetherService] startNearbyHostRole: start: %s isInstantHotspotEnabled: %s isInstantWifiEnabled: %s
+12-22 17:06:24.711  3891  3891 I MagicTether: [HostTetherRole] Nearby host role already started [CONTEXT service_id=276 ]
+12-22 17:06:24.723  1461  4354 D AHAL: AudioStream: out_update_source_metadata_v7: 1000: track count is 0 for usecase(1: low-latency-playback)
+12-22 17:06:24.723  1461  4354 D AHAL: AudioStream: SetAggregateSourceMetadata: 3602: Agreegated Source metadata usage:1 content_type:0
+12-22 17:06:25.015  3265  3265 W ConstraintSet: id unknown media_action_barrier_start
+12-22 17:06:25.021  3265  3265 W ConstraintSet: id unknown media_action_barrier_start
+12-22 17:06:26.626  1461  4354 D AHAL: AudioStream: astream_out_standby: 660: enter: stream (0xb4000072e282ecf0), usecase(1: low-latency-playback)
+12-22 17:06:26.627  1461  4354 D AHAL: AudioStream: Standby: 2172: Enter
+12-22 17:06:26.627  1461  4354 I PAL: API: pal_stream_stop: 346: Enter. Stream handle :0xb400007422820f90K
+12-22 17:06:26.627  1512  1512 D AGM: graph: graph_stop: 945 entry graph_handle 0x147534c
+12-22 17:06:26.629  1512  1512 D AGM: graph: graph_stop: 990 exit, ret 0
+12-22 17:06:26.631  1461  4354 I PAL: ResourceManager: voteSleepMonitor: 1603: Enter for stream type 1
+12-22 17:06:26.631  1461  4354 I PAL: ResourceManager: voteSleepMonitor: 1655: Unvoting done for nlpi use case, lpi votes 1, nlpi votes : 1
+12-22 17:06:26.631  1461  4354 I PAL: API: pal_stream_stop: 382: Exit. status 0
+12-22 17:06:26.631  1461  4354 I PAL: API: pal_stream_close: 245: Enter. Stream handle :0xb400007422820f90K
+12-22 17:06:26.631  1512  4994 I AGM: API: agm_session_aif_connect: 603 disconnecting aifid:15 with session id=117
+12-22 17:06:26.632  1512  4994 D AGM: graph: graph_stop: 945 entry graph_handle 0x147534c
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 86 GKV size:4
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 89 key:0xa1000000, value:0xa100000e 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 89 key:0xab000000, value:0x1 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 89 key:0xa2000000, value:0xa2000001 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 89 key:0xac000000, value:0xac000002 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 93 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: CKV count:3
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 96 key:0xa4000000, value:0x0 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 96 key:0xd2000000, value:0x0 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 96 key:0xa5000000, value:0xbb80 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 98 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 101 property count:3
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 106 0x2 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 106 0x5 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 108 
+12-22 17:06:26.632  1512  4994 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:26.632  1512  4994 D AGM: metadata: 
+12-22 17:06:26.634  1512  4994 D AGM: graph: graph_stop: 990 exit, ret 0
+12-22 17:06:26.635  1461  4354 I PAL: SessionAlsaUtils: close: 639: No need to free device metadata as device is still active
+12-22 17:06:26.635  1512  4994 I AGM: session: session_obj_set_sess_aif_metadata: 1827 Setting metadata for sess aif id 15
+12-22 17:06:26.635  1512  4994 D AGM: metadata: metadata_print: 85 *************************Metadata*************************
+12-22 17:06:26.635  1512  4994 D AGM: metadata: metadata_print: 86 GKV size:0
+12-22 17:06:26.635  1512  4994 D AGM: metadata: metadata_print: 93 
+12-22 17:06:26.635  1512  4994 D AGM: metadata: CKV count:0
+12-22 17:06:26.635  1512  4994 D AGM: metadata: metadata_print: 98 
+12-22 17:06:26.635  1512  4994 D AGM: metadata: metadata_print: 100 Property ID:134217744
+12-22 17:06:26.635  1512  4994 D AGM: metadata: metadata_print: 101 property count:1
+12-22 17:06:26.635  1512  4994 D AGM: metadata: metadata_print: 104 Property Values: 
+12-22 17:06:26.635  1512  4994 D AGM: metadata: metadata_print: 106 0x3 
+12-22 17:06:26.635  1512  4994 D AGM: metadata: metadata_print: 108 
+12-22 17:06:26.635  1512  4994 D AGM: metadata: metadata_print: 109 ****************Metadata Done***************************
+12-22 17:06:26.635  1512  4994 D AGM: metadata: 
+12-22 17:06:26.635  1512  4994 I AGM: session: session_obj_set_sess_aif_metadata: 1847 Exit
+12-22 17:06:26.636  1512 16032 D AGM: session: session_close: 1337 enter
+12-22 17:06:26.636  1512 16032 D AGM: graph: graph_close: 776 entry handle 0x147534c
+12-22 17:06:26.637  1512 16032 D AGM: graph: graph_close: 801 exit, ret 0
+12-22 17:06:26.637  1512 16032 D AGM: session: session_close: 1386 exit, ret 0
+12-22 17:06:26.638  1461  4354 I PAL: ResourceManager: freeFrontEndIds: 6499: stream type 1, freeing 117
+12-22 17:06:26.638  1461  4354 I PAL: Device: close: 507: Enter. deviceCount 2 for device id 3 (PAL_DEVICE_OUT_SPEAKER)
+12-22 17:06:26.638  1461  4354 I PAL: Device: close: 519: Exit. deviceCount 1 for device id 3 (PAL_DEVICE_OUT_SPEAKER), exit status 0
+12-22 17:06:26.638  1461  4354 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:26.638  1461  4354 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:26.638  1461  4354 I PAL: ResourceManager: GetConcurrencyInfo: 4767: stream type 1 Tx conc 0, Rx conc 0, concurrency allowed
+12-22 17:06:26.638  1461  4354 I PAL: ResourceManager: deregisterStream: 2898: stream type 1
+12-22 17:06:26.638  1461  4354 I PAL: ResourceManager: compareSharedBEStreamDevAttr: 6832: switchStreams is 0
+12-22 17:06:26.638  1461  4354 I PAL: API: pal_stream_close: 280: Exit. status 0
+12-22 17:06:26.638  1461  4354 D AHAL: AudioStream: Standby: 2253: Exit ret: 0
+12-22 17:06:26.638  1461  4354 D AHAL: AudioStream: astream_out_standby: 668: Exit ret: 0
+12-22 17:06:27.137  3891 22792 I NearbySharing: Started scanning for FastInitiation with mode: SCAN_MODE_AMBIENT_DISCOVERY
+12-22 17:06:27.139  3232  3948 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:150 Scan: in shim layer stopped
+12-22 17:06:27.141  3232  3948 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:150 Scan: in shim layer started
+12-22 17:06:27.141  3232  3616 I bluetooth: system/gd/hci/le_scanning_manager_impl.cc:778 stop_scan: Scanning already stopped, return. caller=configure_scan
+12-22 17:06:27.725  4267  4392 D TopOnAdsLog: ----initCustomData---- hasHuawei=1, hasMtg=1 : {isRadical=0, hasShareitSplash=1, hasMtg=1, hasShareit=1, hasHuawei13468=1, hasHuawei=1, hasMTGBidding=1, hasBannerIAD=1, isPlugin=1, hasBigo=1, hasVungleNative=1, hasUnity=1, use_vpn=0, hasMax=1, hasPangleNew=1, hasOnline=1, hasInmobi=1, model=2210129SG, hasVungle=1, hasPubnative=1, hasTopOn=1, hasShareitBanner=1, hasYandex=1}
+12-22 17:06:27.729  3891  3891 I MagicTether: (REDACTED) [TetherService] startNearbyClientRole: start: %s isInstantHotspotEnabled: %s isInstantWifiEnabled: %s
+12-22 17:06:27.729  3891  3891 I MagicTether: [TetherService] Stopping Nearby client role [CONTEXT service_id=276 ]
+12-22 17:06:27.729  3891  3891 I MagicTether: [ClientTetherRole] Client role already stopped [CONTEXT service_id=276 ]
+12-22 17:06:27.730  3891  3891 I MagicTether: (REDACTED) [TetherService] startNearbyHostRole: start: %s isInstantHotspotEnabled: %s isInstantWifiEnabled: %s
+12-22 17:06:27.730  3891  3891 I MagicTether: [HostTetherRole] Nearby host role already started [CONTEXT service_id=276 ]
