@@ -1,0 +1,1956 @@
+
+========== dtbo_00.dtb ==========
+2457-		target = <&qupv3_se16_i2c>;
+2458-
+2459-		__overlay__ {
+2460-			#address-cells = <0x01>;
+2461-			#size-cells = <0x00>;
+2462-			status = "ok";
+2463-
+2464-			aw8697_haptic@5A {
+2465:				compatible = "awinic,aw8697_haptic";
+2466-				reg = <0x5a>;
+2467-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2468-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2469-				vib_mode = <0x00>;
+2470-				vib_f0_pre = <0x6a4>;
+2471-				vib_f0_cali_percen = <0x09>;
+2472-				vib_cont_drv_lev = <0x38>;
+2473-				vib_cont_drv_lvl_ov = <0x38>;
+
+========== dtbo_01.dtb ==========
+2457-		target = <&qupv3_se16_i2c>;
+2458-
+2459-		__overlay__ {
+2460-			#address-cells = <0x01>;
+2461-			#size-cells = <0x00>;
+2462-			status = "ok";
+2463-
+2464-			aw8697_haptic@5A {
+2465:				compatible = "awinic,aw8697_haptic";
+2466-				reg = <0x5a>;
+2467-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2468-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2469-				vib_mode = <0x00>;
+2470-				vib_f0_pre = <0x6a4>;
+2471-				vib_f0_cali_percen = <0x09>;
+2472-				vib_cont_drv_lev = <0x38>;
+2473-				vib_cont_drv_lvl_ov = <0x38>;
+
+========== dtbo_06.dtb ==========
+1286-		};
+1287-	};
+1288-
+1289-	__symbols__ {
+1290-		sbu_uart_en_active = "/fragment@113/__overlay__/sbu_uart_en_ctrl/uart_audio_en_active", "/fragment@126/__overlay__/sbu_uart_en_ctrl/uart_audio_en_active";
+1291-		sbu_uart_en_idle = "/fragment@113/__overlay__/sbu_uart_en_ctrl/uart_audio_en_idle", "/fragment@126/__overlay__/sbu_uart_en_ctrl/uart_audio_en_idle";
+1292-		fsa4480_typec_en_active = "/fragment@113/__overlay__/fsa4480_typec_en_ctrl/fsa4480_typec_en_active", "/fragment@126/__overlay__/fsa4480_typec_en_ctrl/fsa4480_typec_en_active";
+1293-		fsa4480_typec_en_idle = "/fragment@113/__overlay__/fsa4480_typec_en_ctrl/fsa4480_typec_en_idle", "/fragment@126/__overlay__/fsa4480_typec_en_ctrl/fsa4480_typec_en_idle";
+1294:		awinic_gpio_int = "/fragment@113/__overlay__/awinic_gpio_int", "/fragment@126/__overlay__/awinic_gpio_int";
+1295:		awinic_gpio_reset_output_high = "/fragment@113/__overlay__/awinic_gpio_reset_output_high", "/fragment@126/__overlay__/awinic_gpio_reset_output_high";
+1296:		awinic_gpio_reset = "/fragment@113/__overlay__/awinic_gpio_reset", "/fragment@126/__overlay__/awinic_gpio_reset";
+1297:		aw882xx_int_suspend = "/fragment@113/__overlay__/aw882xx_int_suspend", "/fragment@126/__overlay__/aw882xx_int_suspend";
+1298:		aw882xx_int_active = "/fragment@113/__overlay__/aw882xx_int_active", "/fragment@126/__overlay__/aw882xx_int_active";
+1299-		cdc_pri_mi2s_gpios = "/fragment@109/__overlay__/pri_mi2s_pinctrl", "/fragment@122/__overlay__/pri_mi2s_pinctrl";
+1300-		sbu_uart_en = "/fragment@108/__overlay__/msm_cdc_pinctrl@50", "/fragment@121/__overlay__/msm_cdc_pinctrl@50";
+1301-		clock_audio_rx_mclk2_2x_clk = "/fragment@105/__overlay__/rx_mclk2_2x_clk", "/fragment@118/__overlay__/rx_mclk2_2x_clk", "/fragment@131/__overlay__/rx_mclk2_2x_clk";
+1302-		clock_audio_wsa2_tx = "/fragment@105/__overlay__/wsa2_core_tx_clk", "/fragment@118/__overlay__/wsa2_core_tx_clk", "/fragment@131/__overlay__/wsa2_core_tx_clk";
+1303-		clock_audio_wsa_tx = "/fragment@105/__overlay__/wsa_core_tx_clk", "/fragment@118/__overlay__/wsa_core_tx_clk", "/fragment@131/__overlay__/wsa_core_tx_clk";
+1304-		clock_audio_tx_1 = "/fragment@105/__overlay__/tx_core_clk", "/fragment@118/__overlay__/tx_core_clk", "/fragment@131/__overlay__/tx_core_clk";
+1305-		clock_audio_rx_tx = "/fragment@105/__overlay__/rx_core_tx_clk", "/fragment@118/__overlay__/rx_core_tx_clk", "/fragment@131/__overlay__/rx_core_tx_clk";
+1306-		clock_audio_rx_1 = "/fragment@105/__overlay__/rx_core_clk", "/fragment@118/__overlay__/rx_core_clk", "/fragment@131/__overlay__/rx_core_clk";
+--
+1779-		cpu5_pause = "/fragment@10/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_cpu_5:cooling-device:0";
+1780-		msm_gpu = "/fragment@10/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_gpu0:cooling-device:0", "/fragment@10/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_gpu1:cooling-device:0", "/fragment@10/__overlay__/pm8350c-bcl-lvl2/cooling-maps/vph_gpu2:cooling-device:0", "/fragment@10/__overlay__/pm8350c_tz/cooling-maps/pm8350c_gpu:cooling-device:0";
+1781-		cpu_6_7_pause = "/fragment@10/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_cpu_6_7:cooling-device:0";
+1782-		CPU4 = "/fragment@10/__overlay__/pm7325_tz/cooling-maps/pm7325_cpu4_freq:cooling-device:0";
+1783-		CPU7 = "/fragment@10/__overlay__/pm7325_tz/cooling-maps/pm7325_cpu7_freq:cooling-device:0";
+1784-		APC1_pause = "/fragment@10/__overlay__/pm7325_tz/cooling-maps/pm7325_apc1:cooling-device:0";
+1785-		qupv3_se0_i2c = "/fragment@12:target:0", "/fragment@52:target:0";
+1786-		qupv3_se9_i2c = "/fragment@13:target:0";
+1787:		tlmm = "/fragment@13/__overlay__/nq@28:qcom,sn-irq:0", "/fragment@13/__overlay__/nq@28:qcom,sn-ven:0", "/fragment@13/__overlay__/nq@28:qcom,sn-firm:0", "/fragment@13/__overlay__/nq@28:qcom,sn-clkreq:0", "/fragment@13/__overlay__/nq@28:interrupt-parent:0", "/fragment@17/__overlay__/qcom,mdss_dsi_nt36672e_dsc_fhd_plus_60hz_video:qcom,platform-reset-gpio:0", "/fragment@24/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video:qcom,platform-reset-gpio:0", "/fragment@24/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video:qcom,platform-sec-reset-gpio:0", "/fragment@27/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_144_video:qcom,platform-reset-gpio:0", "/fragment@28/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_120_video:qcom,platform-reset-gpio:0", "/fragment@29/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_90hz_video:qcom,platform-reset-gpio:0", "/fragment@30/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_60_video:qcom,platform-reset-gpio:0", "/fragment@31/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_cphy_144hz_video:qcom,platform-reset-gpio:0", "/fragment@33/__overlay__/qcom,mdss_dsi_sim_video:qcom,platform-reset-gpio:0", "/fragment@35/__overlay__/qcom,mdss_dsi_dual_sim_video:qcom,platform-reset-gpio:0", "/fragment@39/__overlay__/qcom,mdss_dsi_sharp_qhd_plus_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@40/__overlay__/qcom,mdss_dsi_sharp_qhd_plus_dsc_video:qcom,platform-reset-gpio:0", "/fragment@41/__overlay__/qcom,mdss_dsi_sharp_qsync_wqhd_cmd:qcom,platform-reset-gpio:0", "/fragment@42/__overlay__/qcom,mdss_dsi_sharp_qsync_wqhd_video:qcom,platform-reset-gpio:0", "/fragment@43/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_cmd:qcom,platform-reset-gpio:0", "/fragment@43/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_cmd:qcom,platform-sec-reset-gpio:0", "/fragment@44/__overlay__/qcom,mdss_dsi_l9s_42_02_0a_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@45/__overlay__/qcom,mdss_dsi_l9s_36_02_0b_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@46/__overlay__/qcom,mdss_dsi_l9s_42_02_0c_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@47:target:0", "/fragment@48/__overlay__/qcom,dsi-display-primary:qcom,platform-te-gpio:0", "/fragment@48/__overlay__/qcom,dsi-display-primary:qcom,avdd-regulator-gpio:0", "/fragment@48/__overlay__/qcom,dsi-display-secondary:qcom,platform-te-gpio:0", "/fragment@48/__overlay__/qcom,dsi-display-secondary:qcom,avdd-regulator-gpio:0", "/fragment@49/__overlay__/display_gpio_regulator@1:gpio:0", "/fragment@49/__overlay__/display_gpio_regulator@2:gpio:0", "/fragment@53/__overlay__/qcom,mdss_dsi_nt36672e_dsc_fhd_plus_60hz_video:qcom,platform-reset-gpio:0", "/fragment@55/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_video:qcom,platform-te-gpio:0", "/fragment@55/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_video:qcom,platform-reset-gpio:0", "/fragment@60/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video:qcom,platform-reset-gpio:0", "/fragment@60/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video:qcom,platform-sec-reset-gpio:0", "/fragment@63/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_144_video:qcom,platform-reset-gpio:0", "/fragment@64/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_120_video:qcom,platform-reset-gpio:0", "/fragment@65/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_90hz_video:qcom,platform-reset-gpio:0", "/fragment@66/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_60_video:qcom,platform-reset-gpio:0", "/fragment@67/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_cphy_144hz_video:qcom,platform-reset-gpio:0", "/fragment@69/__overlay__/qcom,mdss_dsi_sim_video:qcom,platform-reset-gpio:0", "/fragment@71/__overlay__/qcom,mdss_dsi_dual_sim_video:qcom,platform-reset-gpio:0", "/fragment@75/__overlay__/qcom,mdss_dsi_sharp_qhd_plus_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@77/__overlay__/qcom,mdss_dsi_sharp_qsync_wqhd_cmd:qcom,platform-reset-gpio:0", "/fragment@78/__overlay__/qcom,mdss_dsi_sharp_qsync_wqhd_video:qcom,platform-reset-gpio:0", "/fragment@79/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_cmd:qcom,platform-reset-gpio:0", "/fragment@79/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_cmd:qcom,platform-sec-reset-gpio:0", "/fragment@80/__overlay__/qcom,mdss_dsi_l9s_42_02_0a_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@80/__overlay__/qcom,mdss_dsi_l9s_42_02_0a_mp_amoled_dsc_cmd:qcom,platform-te-gpio:0", "/fragment@80/__overlay__/qcom,mdss_dsi_l9s_42_02_0a_mp_amoled_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@81/__overlay__/qcom,mdss_dsi_l9s_36_02_0b_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@81/__overlay__/qcom,mdss_dsi_l9s_36_02_0b_mp_amoled_dsc_cmd:qcom,platform-te-gpio:0", "/fragment@81/__overlay__/qcom,mdss_dsi_l9s_36_02_0b_mp_amoled_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@82/__overlay__/qcom,mdss_dsi_l9s_42_02_0c_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@82/__overlay__/qcom,mdss_dsi_l9s_42_02_0c_mp_amoled_dsc_cmd:qcom,platform-te-gpio:0", "/fragment@82/__overlay__/qcom,mdss_dsi_l9s_42_02_0c_mp_amoled_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@83:target:0", "/fragment@84/__overlay__/qcom,dsi-display-primary:qcom,platform-te-gpio:0", "/fragment@84/__overlay__/qcom,dsi-display-secondary:qcom,platform-te-gpio:0", "/fragment@85/__overlay__/display_gpio_regulator@1:gpio:0", "/fragment@85/__overlay__/display_gpio_regulator@2:gpio:0", "/fragment@93/__overlay__/qcom,eeprom0:gpios:0", "/fragment@93/__overlay__/qcom,eeprom0:gpios:12", "/fragment@93/__overlay__/qcom,eeprom1:gpios:0", "/fragment@93/__overlay__/qcom,eeprom1:gpios:12", "/fragment@93/__overlay__/qcom,eeprom4:gpios:0", "/fragment@93/__overlay__/qcom,eeprom4:gpios:12", "/fragment@93/__overlay__/qcom,cam-sensor0:gpios:0", "/fragment@93/__overlay__/qcom,cam-sensor0:gpios:12", "/fragment@93/__overlay__/qcom,cam-sensor1:gpios:0", "/fragment@93/__overlay__/qcom,cam-sensor1:gpios:12", "/fragment@93/__overlay__/qcom,cam-sensor4:gpios:0", "/fragment@93/__overlay__/qcom,cam-sensor4:gpios:12", "/fragment@94/__overlay__/qcom,eeprom2:gpios:0", "/fragment@94/__overlay__/qcom,eeprom2:gpios:12", "/fragment@94/__overlay__/qcom,eeprom3:gpios:0", "/fragment@94/__overlay__/qcom,eeprom3:gpios:12", "/fragment@94/__overlay__/qcom,cam-sensor2:gpios:0", "/fragment@94/__overlay__/qcom,cam-sensor2:gpios:12", "/fragment@94/__overlay__/qcom,cam-sensor3:gpios:0", "/fragment@94/__overlay__/qcom,cam-sensor3:gpios:12", "/fragment@95:target:0", "/fragment@96/__overlay__/gpio-regulator@0:gpio:0", "/fragment@96/__overlay__/gpio-regulator@1:gpio:0", "/fragment@96/__overlay__/gpio-regulator@2:gpio:0", "/fragment@96/__overlay__/gpio-regulator@3:gpio:0", "/fragment@96/__overlay__/gpio-regulator@4:gpio:0", "/fragment@97/__overlay__/qcom,camera-flash@6:gpios:0", "/fragment@98/__overlay__/qcom,camera-flash@7:gpios:0", "/fragment@99/__overlay__/qcom,eeprom0:gpios:0", "/fragment@99/__overlay__/qcom,eeprom0:gpios:12", "/fragment@99/__overlay__/qcom,eeprom1:gpios:0", "/fragment@99/__overlay__/qcom,eeprom1:gpios:12", "/fragment@99/__overlay__/qcom,cam-sensor0:gpios:0", "/fragment@99/__overlay__/qcom,cam-sensor0:gpios:12", "/fragment@99/__overlay__/qcom,cam-sensor1:gpios:0", "/fragment@99/__overlay__/qcom,cam-sensor1:gpios:12", "/fragment@100/__overlay__/qcom,eeprom2:gpios:0", "/fragment@100/__overlay__/qcom,eeprom2:gpios:12", "/fragment@100/__overlay__/qcom,eeprom3:gpios:0", "/fragment@100/__overlay__/qcom,eeprom3:gpios:12", "/fragment@100/__overlay__/qcom,eeprom4:gpios:0", "/fragment@100/__overlay__/qcom,eeprom4:gpios:12", "/fragment@100/__overlay__/qcom,cam-sensor2:gpios:0", "/fragment@100/__overlay__/qcom,cam-sensor2:gpios:12", "/fragment@100/__overlay__/qcom,cam-sensor3:gpios:0", "/fragment@100/__overlay__/qcom,cam-sensor3:gpios:12", "/fragment@100/__overlay__/qcom,cam-sensor4:gpios:0", "/fragment@100/__overlay__/qcom,cam-sensor4:gpios:12", "/fragment@110/__overlay__/aw882xx_smartpa@35:irq-gpio:0", "/fragment@111/__overlay__/awinic_haptic@58:reset-gpio:0", "/fragment@111/__overlay__/awinic_haptic@58:irq-gpio:0", "/fragment@112/__overlay__:fsatypec-gpios:0", "/fragment@113:target:0", "/fragment@123/__overlay__/aw882xx_smartpa@35:irq-gpio:0", "/fragment@124/__overlay__/awinic_haptic@58:reset-gpio:0", "/fragment@124/__overlay__/awinic_haptic@58:irq-gpio:0", "/fragment@125/__overlay__:fsatypec-gpios:0", "/fragment@126:target:0";
+1788-		L18B = "/fragment@13/__overlay__/nq@28:qcom,sn-vdd-1p8-supply:0", "/fragment@97/__overlay__/qcom,camera-flash@6:cam_vio-supply:0", "/fragment@98/__overlay__/qcom,camera-flash@7:cam_vio-supply:0", "/fragment@102/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@102/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@102/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@102/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@102/__overlay__/wcd937x-codec:cdc-vdd-rxtx-supply:0", "/fragment@102/__overlay__/wcd937x-codec:cdc-vddpx-supply:0", "/fragment@102/__overlay__/wcd938x-codec:cdc-vdd-rxtx-supply:0", "/fragment@102/__overlay__/wcd938x-codec:cdc-vddio-supply:0", "/fragment@115/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@115/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@115/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@115/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@115/__overlay__/wcd937x-codec:cdc-vdd-rxtx-supply:0", "/fragment@115/__overlay__/wcd937x-codec:cdc-vddpx-supply:0", "/fragment@115/__overlay__/wcd938x-codec:cdc-vdd-rxtx-supply:0", "/fragment@115/__overlay__/wcd938x-codec:cdc-vddio-supply:0", "/fragment@128/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@128/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@128/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@128/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@128/__overlay__/wcd937x-codec:cdc-vdd-rxtx-supply:0", "/fragment@128/__overlay__/wcd937x-codec:cdc-vddpx-supply:0", "/fragment@128/__overlay__/wcd938x-codec:cdc-vdd-rxtx-supply:0", "/fragment@128/__overlay__/wcd938x-codec:cdc-vddio-supply:0";
+1789-		nfc_int_active = "/fragment@13/__overlay__/nq@28:pinctrl-0:0";
+1790-		nfc_enable_active = "/fragment@13/__overlay__/nq@28:pinctrl-0:4";
+1791-		nfc_int_suspend = "/fragment@13/__overlay__/nq@28:pinctrl-1:0";
+1792-		nfc_enable_suspend = "/fragment@13/__overlay__/nq@28:pinctrl-1:4";
+1793-		sdhc_2 = "/fragment@14:target:0";
+1794-		ufsphy_mem = "/fragment@15:target:0";
+1795-		L10C = "/fragment@15/__overlay__:vdda-phy-supply:0";
+--
+3117-				};
+3118-			};
+3119-		};
+3120-
+3121-		fragment@110 {
+3122-
+3123-			__overlay__ {
+3124-
+3125:				aw882xx_smartpa@35 {
+3126-					pinctrl-1 = <0x00>;
+3127-					pinctrl-0 = <0x00>;
+3128-				};
+3129-			};
+3130-		};
+3131-
+3132-		fragment@111 {
+3133-
+3134-			__overlay__ {
+3135-
+3136:				awinic_haptic@58 {
+3137-					pinctrl-2 = <0x00>;
+3138-					pinctrl-1 = <0x00>;
+3139-					pinctrl-0 = <0x00>;
+3140-				};
+3141-			};
+3142-		};
+3143-
+3144-		fragment@112 {
+--
+3275-				};
+3276-			};
+3277-		};
+3278-
+3279-		fragment@123 {
+3280-
+3281-			__overlay__ {
+3282-
+3283:				aw882xx_smartpa@35 {
+3284-					pinctrl-1 = <0x00>;
+3285-					pinctrl-0 = <0x00>;
+3286-				};
+3287-			};
+3288-		};
+3289-
+3290-		fragment@124 {
+3291-
+3292-			__overlay__ {
+3293-
+3294:				awinic_haptic@58 {
+3295-					pinctrl-2 = <0x00>;
+3296-					pinctrl-1 = <0x00>;
+3297-					pinctrl-0 = <0x00>;
+3298-				};
+3299-			};
+3300-		};
+3301-
+3302-		fragment@125 {
+--
+17808-	};
+17809-
+17810-	fragment@110 {
+17811-		target = <&qupv3_se13_i2c>;
+17812-
+17813-		__overlay__ {
+17814-			status = "ok";
+17815-
+17816:			aw882xx_smartpa@35 {
+17817-				status = "ok";
+17818-				aw-cali-mode = "aw_none";
+17819-				sound-channel = <0x00>;
+17820-				dc-flag = <0x00>;
+17821:				pinctrl-1 = <&aw882xx_int_suspend>;
+17822:				pinctrl-0 = <&aw882xx_int_active>;
+17823-				pinctrl-names = "default", "sleep";
+17824-				irq-gpio = <&tlmm>, <0x99 0x2008>;
+17825-				reg = <0x35>;
+17826:				compatible = "awinic,aw882xx_smartpa";
+17827-			};
+17828-		};
+17829-	};
+17830-
+17831-	fragment@111 {
+17832-		target = <&qupv3_se1_i2c>;
+17833-
+17834-		__overlay__ {
+17835-			status = "ok";
+17836-
+17837:			awinic_haptic@58 {
+17838-				status = "okay";
+17839-				vib_rtp_time = <0x14 0x14 0x14 0x14 0x28 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x5dfa 0x2d00 0x39b2 0x9d95 0x562c 0x4169 0x3b3e 0x295e 0x436c 0x421b 0x3e80 0x26c0 0x3854 0x2ee0 0x4650 0x1eb4 0x4bc8 0x3138 0x7cf8 0x4895 0x758d 0x9b9c 0x4c2c 0x2152 0x25dc 0x7d0 0x41b4 0x495e 0x378f 0x40a 0x489 0x830 0x36a 0x646 0x31b 0x6fc 0x35b 0x4ec 0x684 0x8ce 0x73c 0x1406 0x78b 0x4b4 0x37a 0x70b 0x71e 0x52d 0xa2f 0x3f7 0x37a 0xd0 0x2a4 0x2a7 0x352 0x165 0x17c 0x474 0x1c9 0x498 0x578 0x148 0x5dc 0x64 0x96 0x64 0x155 0x64 0xf9 0x2c0 0x64 0x3e8 0x1df 0x64 0x01 0x441 0x01 0x837 0x5a8d 0x01 0x26c 0x64 0x1d2 0xb2 0x01 0x64 0x311 0x7c 0x8c 0x19e 0x61 0x27 0x1ce 0xa5 0x98 0x127 0x01 0x40 0xff8 0x3c5 0x3a3 0x134 0xe00 0x11e7 0x10c1 0x64 0x46 0x01 0x678 0x59 0x38 0x4c 0x38 0x33 0x2a9 0x01 0x24 0x01 0x01 0x53 0x81 0xd8 0x57 0x80 0xd7 0xe3 0x216 0x138 0x5a 0x12b 0x455 0x2ae 0x18b 0x2904 0x1610 0x1a34 0x26a 0x2ed 0x2bd 0x32e 0xa32 0xc8 0xc8 0x12c 0xc8 0xc8 0x12c 0xc8 0xc8 0x12c 0x204 0x11e 0xc8 0xc8 0xc8 0x190 0x4b0 0xc8 0x190 0xc8 0xc8 0x15e 0xc8 0x190 0xfa 0x12c 0xc8 0xfa 0xc8 0x12c 0x258 0x5aa0 0x01 0x01 0x01 0x01 0x01 0x01 0x01>;
+17840-				vib_effect_max = <0xc1>;
+17841-				vib_effect_id_boundary = <0x0a>;
+17842-				aw8622x_vib_prctmode = <0x2d 0x3e 0x3f>;
+17843-				aw8622x_vib_d2s_gain = <0x05>;
+17844-				aw8622x_vib_sine_array = <0x05 0xb2 0xff 0xef>;
+17845-				aw8622x_vib_cont_track_margin = <0x12>;
+--
+17873-				aw8624_vib_f0_coeff = <0x104>;
+17874-				aw8624_vib_cont_num_brk = <0x03>;
+17875-				aw8624_vib_cont_zc_thr = <0x8f8>;
+17876-				aw8624_vib_cont_td = <0xf06c>;
+17877-				aw8624_vib_cont_drv_lvl_ov = <0x9b>;
+17878-				aw8624_vib_cont_drv_lev = <0x6a>;
+17879-				aw8624_vib_f0_cali_percen = <0x07>;
+17880-				aw8624_vib_f0_pre = <0x802>;
+17881:				pinctrl-2 = <&awinic_gpio_int>;
+17882:				pinctrl-1 = <&awinic_gpio_reset_output_high>;
+17883:				pinctrl-0 = <&awinic_gpio_reset>;
+17884:				pinctrl-names = "awinic_reset_reset", "awinic_reset_active", "awinic_interrupt_active";
+17885-				irq-gpio = <&tlmm>, <0x0a 0x00>;
+17886-				reset-gpio = <&tlmm>, <0x92 0x00>;
+17887-				aw8622x_i2c_addr = <0x58>;
+17888-				reg = <0x5a>;
+17889:				compatible = "awinic,awinic_haptic";
+17890-
+17891-				wf_0 {
+17892-					qcom,wf-play-rate-us = <0x4e20>;
+17893-					qcom,wf-brake-pattern = <0x2010000>;
+17894-					qcom,wf-pattern = [3e 3e];
+17895-					qcom,wf-vmax-mv = <0xe10>;
+17896-					qcom,effect-id = <0x00>;
+17897-				};
+--
+17982-		};
+17983-	};
+17984-
+17985-	fragment@113 {
+17986-		target = <&tlmm>;
+17987-
+17988-		__overlay__ {
+17989-
+17990:			aw882xx_int_active: aw882xx_int_active {
+17991-				phandle = <0x140>;
+17992-
+17993-				mux {
+17994-					function = "gpio";
+17995-					pins = "gpio153";
+17996-				};
+17997-
+17998-				config {
+17999-					input-enable;
+18000-					bias-pull-up;
+18001-					drive-strength = <0x02>;
+18002-					pins = "gpio153";
+18003-				};
+18004-			};
+18005-
+18006:			aw882xx_int_suspend: aw882xx_int_suspend {
+18007-				phandle = <0x141>;
+18008-
+18009-				mux {
+18010-					function = "gpio";
+18011-					pins = "gpio153";
+18012-				};
+18013-
+18014-				config {
+18015-					input-enable;
+18016-					bias-pull-up;
+18017-					drive-strength = <0x02>;
+18018-					pins = "gpio153";
+18019-				};
+18020-			};
+18021-
+18022:			awinic_gpio_reset: awinic_gpio_reset {
+18023-				phandle = <0x142>;
+18024-
+18025-				mux {
+18026-					function = "gpio";
+18027-					pins = "gpio146";
+18028-				};
+18029-
+18030-				config {
+18031-					output-low;
+18032-					bias-disable;
+18033-					drive-strength = <0x02>;
+18034-					pins = "gpio146";
+18035-				};
+18036-			};
+18037-
+18038:			awinic_gpio_reset_output_high: awinic_gpio_reset_output_high {
+18039-				phandle = <0x143>;
+18040-
+18041-				mux {
+18042-					function = "gpio";
+18043-					pins = "gpio146";
+18044-				};
+18045-
+18046-				config {
+18047-					output-high;
+18048-					bias-disable;
+18049-					drive-strength = <0x02>;
+18050-					pins = "gpio146";
+18051-				};
+18052-			};
+18053-
+18054:			awinic_gpio_int: awinic_gpio_int {
+18055-				phandle = <0x144>;
+18056-
+18057-				mux {
+18058-					function = "gpio";
+18059-					pins = "gpio10";
+18060-				};
+18061-
+18062-				config {
+--
+21267-	};
+21268-
+21269-	fragment@123 {
+21270-		target = <&qupv3_se13_i2c>;
+21271-
+21272-		__overlay__ {
+21273-			status = "ok";
+21274-
+21275:			aw882xx_smartpa@35 {
+21276-				status = "ok";
+21277-				aw-cali-mode = "aw_none";
+21278-				sound-channel = <0x00>;
+21279-				dc-flag = <0x00>;
+21280:				pinctrl-1 = <&{/fragment@126/__overlay__/aw882xx_int_suspend}>;
+21281:				pinctrl-0 = <&{/fragment@126/__overlay__/aw882xx_int_active}>;
+21282-				pinctrl-names = "default", "sleep";
+21283-				irq-gpio = <&tlmm>, <0x99 0x2008>;
+21284-				reg = <0x35>;
+21285:				compatible = "awinic,aw882xx_smartpa";
+21286-			};
+21287-		};
+21288-	};
+21289-
+21290-	fragment@124 {
+21291-		target = <&qupv3_se1_i2c>;
+21292-
+21293-		__overlay__ {
+21294-			status = "ok";
+21295-
+21296:			awinic_haptic@58 {
+21297-				status = "okay";
+21298-				vib_rtp_time = <0x14 0x14 0x14 0x14 0x28 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x5dfa 0x2d00 0x39b2 0x9d95 0x562c 0x4169 0x3b3e 0x295e 0x436c 0x421b 0x3e80 0x26c0 0x3854 0x2ee0 0x4650 0x1eb4 0x4bc8 0x3138 0x7cf8 0x4895 0x758d 0x9b9c 0x4c2c 0x2152 0x25dc 0x7d0 0x41b4 0x495e 0x378f 0x40a 0x489 0x830 0x36a 0x646 0x31b 0x6fc 0x35b 0x4ec 0x684 0x8ce 0x73c 0x1406 0x78b 0x4b4 0x37a 0x70b 0x71e 0x52d 0xa2f 0x3f7 0x37a 0xd0 0x2a4 0x2a7 0x352 0x165 0x17c 0x474 0x1c9 0x498 0x578 0x148 0x5dc 0x64 0x96 0x64 0x155 0x64 0xf9 0x2c0 0x64 0x3e8 0x1df 0x64 0x01 0x441 0x01 0x837 0x01 0x01 0x26c 0x64 0x1d2 0xb2 0x01 0x64 0x311 0x7c 0x8c 0x19e 0x61 0x27 0x1ce 0xa5 0x98 0x127 0x01 0x40 0xff8 0x3c5 0x3a3 0x134 0xe00 0x11e7 0x10c1 0x64 0x46 0x01 0x678 0x59 0x38 0x4c 0x38 0x33 0x2a9 0x01 0x24 0x01 0x01 0x53 0x81 0xd8 0x57 0x80 0xd7 0xe3 0x216 0x138 0x5a 0x12b 0x455 0x2ae 0x18b 0x2904 0x1610 0x1a34 0x26a 0x2ed 0x2bd 0x32e 0xa32 0xc8 0xc8 0x12c 0xc8 0xc8 0x12c 0xc8 0xc8 0x12c 0x204 0x11e 0xc8 0xc8 0xc8 0x190 0x4b0 0xc8 0x190 0xc8 0xc8 0x15e 0xc8 0x190 0xfa 0x12c 0xc8 0xfa 0xc8 0x12c 0x258 0x5aa0 0x01 0x01 0x01 0x01 0x01 0x01 0x01>;
+21299-				vib_effect_max = <0xaa>;
+21300-				vib_effect_id_boundary = <0x0a>;
+21301-				aw8622x_vib_prctmode = <0x2d 0x3e 0x3f>;
+21302-				aw8622x_vib_d2s_gain = <0x05>;
+21303-				aw8622x_vib_sine_array = <0x05 0xb2 0xff 0xef>;
+21304-				aw8622x_vib_cont_track_margin = <0x12>;
+--
+21332-				aw8624_vib_f0_coeff = <0x104>;
+21333-				aw8624_vib_cont_num_brk = <0x03>;
+21334-				aw8624_vib_cont_zc_thr = <0x8f8>;
+21335-				aw8624_vib_cont_td = <0xf06c>;
+21336-				aw8624_vib_cont_drv_lvl_ov = <0x9b>;
+21337-				aw8624_vib_cont_drv_lev = <0x6a>;
+21338-				aw8624_vib_f0_cali_percen = <0x07>;
+21339-				aw8624_vib_f0_pre = <0x802>;
+21340:				pinctrl-2 = <&{/fragment@126/__overlay__/awinic_gpio_int}>;
+21341:				pinctrl-1 = <&{/fragment@126/__overlay__/awinic_gpio_reset_output_high}>;
+21342:				pinctrl-0 = <&{/fragment@126/__overlay__/awinic_gpio_reset}>;
+21343:				pinctrl-names = "awinic_reset_reset", "awinic_reset_active", "awinic_interrupt_active";
+21344-				irq-gpio = <&tlmm>, <0x0a 0x00>;
+21345-				reset-gpio = <&tlmm>, <0x92 0x00>;
+21346-				aw8622x_i2c_addr = <0x58>;
+21347-				reg = <0x5a>;
+21348:				compatible = "awinic,awinic_haptic";
+21349-
+21350-				wf_0 {
+21351-					qcom,wf-play-rate-us = <0x4e20>;
+21352-					qcom,wf-brake-pattern = <0x2010000>;
+21353-					qcom,wf-pattern = [3e 3e];
+21354-					qcom,wf-vmax-mv = <0xe10>;
+21355-					qcom,effect-id = <0x00>;
+21356-				};
+--
+21441-		};
+21442-	};
+21443-
+21444-	fragment@126 {
+21445-		target = <&tlmm>;
+21446-
+21447-		__overlay__ {
+21448-
+21449:			aw882xx_int_active {
+21450-				phandle = <0x208>;
+21451-
+21452-				mux {
+21453-					function = "gpio";
+21454-					pins = "gpio153";
+21455-				};
+21456-
+21457-				config {
+21458-					input-enable;
+21459-					bias-pull-up;
+21460-					drive-strength = <0x02>;
+21461-					pins = "gpio153";
+21462-				};
+21463-			};
+21464-
+21465:			aw882xx_int_suspend {
+21466-				phandle = <0x209>;
+21467-
+21468-				mux {
+21469-					function = "gpio";
+21470-					pins = "gpio153";
+21471-				};
+21472-
+21473-				config {
+21474-					input-enable;
+21475-					bias-pull-up;
+21476-					drive-strength = <0x02>;
+21477-					pins = "gpio153";
+21478-				};
+21479-			};
+21480-
+21481:			awinic_gpio_reset {
+21482-				phandle = <0x20a>;
+21483-
+21484-				mux {
+21485-					function = "gpio";
+21486-					pins = "gpio146";
+21487-				};
+21488-
+21489-				config {
+21490-					output-low;
+21491-					bias-disable;
+21492-					drive-strength = <0x02>;
+21493-					pins = "gpio146";
+21494-				};
+21495-			};
+21496-
+21497:			awinic_gpio_reset_output_high {
+21498-				phandle = <0x20b>;
+21499-
+21500-				mux {
+21501-					function = "gpio";
+21502-					pins = "gpio146";
+21503-				};
+21504-
+21505-				config {
+21506-					output-high;
+21507-					bias-disable;
+21508-					drive-strength = <0x02>;
+21509-					pins = "gpio146";
+21510-				};
+21511-			};
+21512-
+21513:			awinic_gpio_int {
+21514-				phandle = <0x20c>;
+21515-
+21516-				mux {
+21517-					function = "gpio";
+21518-					pins = "gpio10";
+21519-				};
+21520-
+21521-				config {
+
+========== dtbo_08.dtb ==========
+2174-		};
+2175-	};
+2176-
+2177-	__symbols__ {
+2178-		sbu_uart_en_active = "/fragment@126/__overlay__/sbu_uart_en_ctrl/uart_audio_en_active", "/fragment@139/__overlay__/sbu_uart_en_ctrl/uart_audio_en_active";
+2179-		sbu_uart_en_idle = "/fragment@126/__overlay__/sbu_uart_en_ctrl/uart_audio_en_idle", "/fragment@139/__overlay__/sbu_uart_en_ctrl/uart_audio_en_idle";
+2180-		fsa4480_typec_en_active = "/fragment@126/__overlay__/fsa4480_typec_en_ctrl/fsa4480_typec_en_active", "/fragment@139/__overlay__/fsa4480_typec_en_ctrl/fsa4480_typec_en_active";
+2181-		fsa4480_typec_en_idle = "/fragment@126/__overlay__/fsa4480_typec_en_ctrl/fsa4480_typec_en_idle", "/fragment@139/__overlay__/fsa4480_typec_en_ctrl/fsa4480_typec_en_idle";
+2182:		awinic_gpio_int = "/fragment@126/__overlay__/awinic_gpio_int", "/fragment@139/__overlay__/awinic_gpio_int";
+2183:		awinic_gpio_reset_output_high = "/fragment@126/__overlay__/awinic_gpio_reset_output_high", "/fragment@139/__overlay__/awinic_gpio_reset_output_high";
+2184:		awinic_gpio_reset = "/fragment@126/__overlay__/awinic_gpio_reset", "/fragment@139/__overlay__/awinic_gpio_reset";
+2185:		aw882xx_int_suspend = "/fragment@126/__overlay__/aw882xx_int_suspend", "/fragment@139/__overlay__/aw882xx_int_suspend";
+2186:		aw882xx_int_active = "/fragment@126/__overlay__/aw882xx_int_active", "/fragment@139/__overlay__/aw882xx_int_active";
+2187-		cdc_pri_mi2s_gpios = "/fragment@122/__overlay__/pri_mi2s_pinctrl", "/fragment@135/__overlay__/pri_mi2s_pinctrl";
+2188-		sbu_uart_en = "/fragment@121/__overlay__/msm_cdc_pinctrl@50", "/fragment@134/__overlay__/msm_cdc_pinctrl@50";
+2189-		clock_audio_rx_mclk2_2x_clk = "/fragment@118/__overlay__/rx_mclk2_2x_clk", "/fragment@131/__overlay__/rx_mclk2_2x_clk", "/fragment@144/__overlay__/rx_mclk2_2x_clk";
+2190-		clock_audio_wsa2_tx = "/fragment@118/__overlay__/wsa2_core_tx_clk", "/fragment@131/__overlay__/wsa2_core_tx_clk", "/fragment@144/__overlay__/wsa2_core_tx_clk";
+2191-		clock_audio_wsa_tx = "/fragment@118/__overlay__/wsa_core_tx_clk", "/fragment@131/__overlay__/wsa_core_tx_clk", "/fragment@144/__overlay__/wsa_core_tx_clk";
+2192-		clock_audio_tx_1 = "/fragment@118/__overlay__/tx_core_clk", "/fragment@131/__overlay__/tx_core_clk", "/fragment@144/__overlay__/tx_core_clk";
+2193-		clock_audio_rx_tx = "/fragment@118/__overlay__/rx_core_tx_clk", "/fragment@131/__overlay__/rx_core_tx_clk", "/fragment@144/__overlay__/rx_core_tx_clk";
+2194-		clock_audio_rx_1 = "/fragment@118/__overlay__/rx_core_clk", "/fragment@131/__overlay__/rx_core_clk", "/fragment@144/__overlay__/rx_core_clk";
+--
+2694-		cpu5_pause = "/fragment@10/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_cpu_5:cooling-device:0", "/fragment@22/__overlay__/pm7250b-bcl-lvl0/cooling-maps/vbat_cpu_5:cooling-device:0";
+2695-		msm_gpu = "/fragment@10/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_gpu0:cooling-device:0", "/fragment@10/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_gpu1:cooling-device:0", "/fragment@10/__overlay__/pm8350c-bcl-lvl2/cooling-maps/vph_gpu2:cooling-device:0", "/fragment@10/__overlay__/pm8350c_tz/cooling-maps/pm8350c_gpu:cooling-device:0", "/fragment@22/__overlay__/socd/cooling-maps/socd_gpu0:cooling-device:0", "/fragment@22/__overlay__/pm7250b-bcl-lvl0/cooling-maps/vbat_gpu0:cooling-device:0", "/fragment@22/__overlay__/pm7250b-bcl-lvl1/cooling-maps/vbat_gpu1:cooling-device:0", "/fragment@22/__overlay__/pm7250b-bcl-lvl2/cooling-maps/vbat_gpu2:cooling-device:0";
+2696-		cpu_6_7_pause = "/fragment@10/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_cpu_6_7:cooling-device:0", "/fragment@22/__overlay__/pm7250b-bcl-lvl1/cooling-maps/vbat_cpu_6_7:cooling-device:0";
+2697-		CPU4 = "/fragment@10/__overlay__/pm7325_tz/cooling-maps/pm7325_cpu4_freq:cooling-device:0";
+2698-		CPU7 = "/fragment@10/__overlay__/pm7325_tz/cooling-maps/pm7325_cpu7_freq:cooling-device:0";
+2699-		APC1_pause = "/fragment@10/__overlay__/pm7325_tz/cooling-maps/pm7325_apc1:cooling-device:0", "/fragment@22/__overlay__/socd/cooling-maps/socd_apc1:cooling-device:0";
+2700-		qupv3_se0_i2c = "/fragment@12:target:0", "/fragment@65:target:0";
+2701-		qupv3_se9_i2c = "/fragment@13:target:0";
+2702:		tlmm = "/fragment@13/__overlay__/nq@28:qcom,sn-irq:0", "/fragment@13/__overlay__/nq@28:qcom,sn-ven:0", "/fragment@13/__overlay__/nq@28:qcom,sn-firm:0", "/fragment@13/__overlay__/nq@28:qcom,sn-clkreq:0", "/fragment@13/__overlay__/nq@28:interrupt-parent:0", "/fragment@30/__overlay__/qcom,mdss_dsi_nt36672e_dsc_fhd_plus_60hz_video:qcom,platform-reset-gpio:0", "/fragment@37/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video:qcom,platform-reset-gpio:0", "/fragment@37/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video:qcom,platform-sec-reset-gpio:0", "/fragment@40/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_144_video:qcom,platform-reset-gpio:0", "/fragment@41/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_120_video:qcom,platform-reset-gpio:0", "/fragment@42/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_90hz_video:qcom,platform-reset-gpio:0", "/fragment@43/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_60_video:qcom,platform-reset-gpio:0", "/fragment@44/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_cphy_144hz_video:qcom,platform-reset-gpio:0", "/fragment@46/__overlay__/qcom,mdss_dsi_sim_video:qcom,platform-reset-gpio:0", "/fragment@48/__overlay__/qcom,mdss_dsi_dual_sim_video:qcom,platform-reset-gpio:0", "/fragment@52/__overlay__/qcom,mdss_dsi_sharp_qhd_plus_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@53/__overlay__/qcom,mdss_dsi_sharp_qhd_plus_dsc_video:qcom,platform-reset-gpio:0", "/fragment@54/__overlay__/qcom,mdss_dsi_sharp_qsync_wqhd_cmd:qcom,platform-reset-gpio:0", "/fragment@55/__overlay__/qcom,mdss_dsi_sharp_qsync_wqhd_video:qcom,platform-reset-gpio:0", "/fragment@56/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_cmd:qcom,platform-reset-gpio:0", "/fragment@56/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_cmd:qcom,platform-sec-reset-gpio:0", "/fragment@57/__overlay__/qcom,mdss_dsi_l9s_42_02_0a_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@58/__overlay__/qcom,mdss_dsi_l9s_36_02_0b_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@59/__overlay__/qcom,mdss_dsi_l9s_42_02_0c_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@60:target:0", "/fragment@61/__overlay__/qcom,dsi-display-primary:qcom,platform-te-gpio:0", "/fragment@61/__overlay__/qcom,dsi-display-primary:qcom,avdd-regulator-gpio:0", "/fragment@61/__overlay__/qcom,dsi-display-secondary:qcom,platform-te-gpio:0", "/fragment@61/__overlay__/qcom,dsi-display-secondary:qcom,avdd-regulator-gpio:0", "/fragment@62/__overlay__/display_gpio_regulator@1:gpio:0", "/fragment@62/__overlay__/display_gpio_regulator@2:gpio:0", "/fragment@66/__overlay__/qcom,mdss_dsi_nt36672e_dsc_fhd_plus_60hz_video:qcom,platform-reset-gpio:0", "/fragment@68/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_video:qcom,platform-te-gpio:0", "/fragment@68/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_video:qcom,platform-reset-gpio:0", "/fragment@73/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video:qcom,platform-reset-gpio:0", "/fragment@73/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video:qcom,platform-sec-reset-gpio:0", "/fragment@76/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_144_video:qcom,platform-reset-gpio:0", "/fragment@77/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_120_video:qcom,platform-reset-gpio:0", "/fragment@78/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_90hz_video:qcom,platform-reset-gpio:0", "/fragment@79/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_60_video:qcom,platform-reset-gpio:0", "/fragment@80/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_cphy_144hz_video:qcom,platform-reset-gpio:0", "/fragment@82/__overlay__/qcom,mdss_dsi_sim_video:qcom,platform-reset-gpio:0", "/fragment@84/__overlay__/qcom,mdss_dsi_dual_sim_video:qcom,platform-reset-gpio:0", "/fragment@88/__overlay__/qcom,mdss_dsi_sharp_qhd_plus_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@90/__overlay__/qcom,mdss_dsi_sharp_qsync_wqhd_cmd:qcom,platform-reset-gpio:0", "/fragment@91/__overlay__/qcom,mdss_dsi_sharp_qsync_wqhd_video:qcom,platform-reset-gpio:0", "/fragment@92/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_cmd:qcom,platform-reset-gpio:0", "/fragment@92/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_cmd:qcom,platform-sec-reset-gpio:0", "/fragment@93/__overlay__/qcom,mdss_dsi_l9s_42_02_0a_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@93/__overlay__/qcom,mdss_dsi_l9s_42_02_0a_mp_amoled_dsc_cmd:qcom,platform-te-gpio:0", "/fragment@93/__overlay__/qcom,mdss_dsi_l9s_42_02_0a_mp_amoled_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@94/__overlay__/qcom,mdss_dsi_l9s_36_02_0b_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@94/__overlay__/qcom,mdss_dsi_l9s_36_02_0b_mp_amoled_dsc_cmd:qcom,platform-te-gpio:0", "/fragment@94/__overlay__/qcom,mdss_dsi_l9s_36_02_0b_mp_amoled_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@95/__overlay__/qcom,mdss_dsi_l9s_42_02_0c_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@95/__overlay__/qcom,mdss_dsi_l9s_42_02_0c_mp_amoled_dsc_cmd:qcom,platform-te-gpio:0", "/fragment@95/__overlay__/qcom,mdss_dsi_l9s_42_02_0c_mp_amoled_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@96:target:0", "/fragment@97/__overlay__/qcom,dsi-display-primary:qcom,platform-te-gpio:0", "/fragment@97/__overlay__/qcom,dsi-display-secondary:qcom,platform-te-gpio:0", "/fragment@98/__overlay__/display_gpio_regulator@1:gpio:0", "/fragment@98/__overlay__/display_gpio_regulator@2:gpio:0", "/fragment@106/__overlay__/qcom,eeprom0:gpios:0", "/fragment@106/__overlay__/qcom,eeprom0:gpios:12", "/fragment@106/__overlay__/qcom,eeprom1:gpios:0", "/fragment@106/__overlay__/qcom,eeprom1:gpios:12", "/fragment@106/__overlay__/qcom,eeprom4:gpios:0", "/fragment@106/__overlay__/qcom,eeprom4:gpios:12", "/fragment@106/__overlay__/qcom,cam-sensor0:gpios:0", "/fragment@106/__overlay__/qcom,cam-sensor0:gpios:12", "/fragment@106/__overlay__/qcom,cam-sensor1:gpios:0", "/fragment@106/__overlay__/qcom,cam-sensor1:gpios:12", "/fragment@106/__overlay__/qcom,cam-sensor4:gpios:0", "/fragment@106/__overlay__/qcom,cam-sensor4:gpios:12", "/fragment@107/__overlay__/qcom,eeprom2:gpios:0", "/fragment@107/__overlay__/qcom,eeprom2:gpios:12", "/fragment@107/__overlay__/qcom,eeprom3:gpios:0", "/fragment@107/__overlay__/qcom,eeprom3:gpios:12", "/fragment@107/__overlay__/qcom,cam-sensor2:gpios:0", "/fragment@107/__overlay__/qcom,cam-sensor2:gpios:12", "/fragment@107/__overlay__/qcom,cam-sensor3:gpios:0", "/fragment@107/__overlay__/qcom,cam-sensor3:gpios:12", "/fragment@108:target:0", "/fragment@109/__overlay__/gpio-regulator@0:gpio:0", "/fragment@109/__overlay__/gpio-regulator@1:gpio:0", "/fragment@109/__overlay__/gpio-regulator@2:gpio:0", "/fragment@109/__overlay__/gpio-regulator@3:gpio:0", "/fragment@109/__overlay__/gpio-regulator@4:gpio:0", "/fragment@110/__overlay__/qcom,camera-flash@6:gpios:0", "/fragment@111/__overlay__/qcom,camera-flash@7:gpios:0", "/fragment@112/__overlay__/qcom,eeprom0:gpios:0", "/fragment@112/__overlay__/qcom,eeprom0:gpios:12", "/fragment@112/__overlay__/qcom,eeprom1:gpios:0", "/fragment@112/__overlay__/qcom,eeprom1:gpios:12", "/fragment@112/__overlay__/qcom,cam-sensor0:gpios:0", "/fragment@112/__overlay__/qcom,cam-sensor0:gpios:12", "/fragment@112/__overlay__/qcom,cam-sensor1:gpios:0", "/fragment@112/__overlay__/qcom,cam-sensor1:gpios:12", "/fragment@113/__overlay__/qcom,eeprom2:gpios:0", "/fragment@113/__overlay__/qcom,eeprom2:gpios:12", "/fragment@113/__overlay__/qcom,eeprom3:gpios:0", "/fragment@113/__overlay__/qcom,eeprom3:gpios:12", "/fragment@113/__overlay__/qcom,eeprom4:gpios:0", "/fragment@113/__overlay__/qcom,eeprom4:gpios:12", "/fragment@113/__overlay__/qcom,cam-sensor2:gpios:0", "/fragment@113/__overlay__/qcom,cam-sensor2:gpios:12", "/fragment@113/__overlay__/qcom,cam-sensor3:gpios:0", "/fragment@113/__overlay__/qcom,cam-sensor3:gpios:12", "/fragment@113/__overlay__/qcom,cam-sensor4:gpios:0", "/fragment@113/__overlay__/qcom,cam-sensor4:gpios:12", "/fragment@123/__overlay__/aw882xx_smartpa@35:irq-gpio:0", "/fragment@124/__overlay__/awinic_haptic@58:reset-gpio:0", "/fragment@124/__overlay__/awinic_haptic@58:irq-gpio:0", "/fragment@125/__overlay__:fsatypec-gpios:0", "/fragment@126:target:0", "/fragment@136/__overlay__/aw882xx_smartpa@35:irq-gpio:0", "/fragment@137/__overlay__/awinic_haptic@58:reset-gpio:0", "/fragment@137/__overlay__/awinic_haptic@58:irq-gpio:0", "/fragment@138/__overlay__:fsatypec-gpios:0", "/fragment@139:target:0";
+2703-		L18B = "/fragment@13/__overlay__/nq@28:qcom,sn-vdd-1p8-supply:0", "/fragment@110/__overlay__/qcom,camera-flash@6:cam_vio-supply:0", "/fragment@111/__overlay__/qcom,camera-flash@7:cam_vio-supply:0", "/fragment@115/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@115/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@115/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@115/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@115/__overlay__/wcd937x-codec:cdc-vdd-rxtx-supply:0", "/fragment@115/__overlay__/wcd937x-codec:cdc-vddpx-supply:0", "/fragment@115/__overlay__/wcd938x-codec:cdc-vdd-rxtx-supply:0", "/fragment@115/__overlay__/wcd938x-codec:cdc-vddio-supply:0", "/fragment@128/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@128/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@128/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@128/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@128/__overlay__/wcd937x-codec:cdc-vdd-rxtx-supply:0", "/fragment@128/__overlay__/wcd937x-codec:cdc-vddpx-supply:0", "/fragment@128/__overlay__/wcd938x-codec:cdc-vdd-rxtx-supply:0", "/fragment@128/__overlay__/wcd938x-codec:cdc-vddio-supply:0", "/fragment@141/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@141/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@141/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@141/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@141/__overlay__/wcd937x-codec:cdc-vdd-rxtx-supply:0", "/fragment@141/__overlay__/wcd937x-codec:cdc-vddpx-supply:0", "/fragment@141/__overlay__/wcd938x-codec:cdc-vdd-rxtx-supply:0", "/fragment@141/__overlay__/wcd938x-codec:cdc-vddio-supply:0";
+2704-		nfc_int_active = "/fragment@13/__overlay__/nq@28:pinctrl-0:0";
+2705-		nfc_enable_active = "/fragment@13/__overlay__/nq@28:pinctrl-0:4";
+2706-		nfc_int_suspend = "/fragment@13/__overlay__/nq@28:pinctrl-1:0";
+2707-		nfc_enable_suspend = "/fragment@13/__overlay__/nq@28:pinctrl-1:4";
+2708-		sdhc_2 = "/fragment@14:target:0";
+2709-		ufsphy_mem = "/fragment@15:target:0";
+2710-		L10C = "/fragment@15/__overlay__:vdda-phy-supply:0";
+--
+4238-				};
+4239-			};
+4240-		};
+4241-
+4242-		fragment@123 {
+4243-
+4244-			__overlay__ {
+4245-
+4246:				aw882xx_smartpa@35 {
+4247-					pinctrl-1 = <0x00>;
+4248-					pinctrl-0 = <0x00>;
+4249-				};
+4250-			};
+4251-		};
+4252-
+4253-		fragment@124 {
+4254-
+4255-			__overlay__ {
+4256-
+4257:				awinic_haptic@58 {
+4258-					pinctrl-2 = <0x00>;
+4259-					pinctrl-1 = <0x00>;
+4260-					pinctrl-0 = <0x00>;
+4261-				};
+4262-			};
+4263-		};
+4264-
+4265-		fragment@125 {
+--
+4396-				};
+4397-			};
+4398-		};
+4399-
+4400-		fragment@136 {
+4401-
+4402-			__overlay__ {
+4403-
+4404:				aw882xx_smartpa@35 {
+4405-					pinctrl-1 = <0x00>;
+4406-					pinctrl-0 = <0x00>;
+4407-				};
+4408-			};
+4409-		};
+4410-
+4411-		fragment@137 {
+4412-
+4413-			__overlay__ {
+4414-
+4415:				awinic_haptic@58 {
+4416-					pinctrl-2 = <0x00>;
+4417-					pinctrl-1 = <0x00>;
+4418-					pinctrl-0 = <0x00>;
+4419-				};
+4420-			};
+4421-		};
+4422-
+4423-		fragment@138 {
+--
+18929-	};
+18930-
+18931-	fragment@123 {
+18932-		target = <&qupv3_se13_i2c>;
+18933-
+18934-		__overlay__ {
+18935-			status = "ok";
+18936-
+18937:			aw882xx_smartpa@35 {
+18938-				status = "ok";
+18939-				aw-cali-mode = "aw_none";
+18940-				sound-channel = <0x00>;
+18941-				dc-flag = <0x00>;
+18942:				pinctrl-1 = <&aw882xx_int_suspend>;
+18943:				pinctrl-0 = <&aw882xx_int_active>;
+18944-				pinctrl-names = "default", "sleep";
+18945-				irq-gpio = <&tlmm>, <0x99 0x2008>;
+18946-				reg = <0x35>;
+18947:				compatible = "awinic,aw882xx_smartpa";
+18948-			};
+18949-		};
+18950-	};
+18951-
+18952-	fragment@124 {
+18953-		target = <&qupv3_se1_i2c>;
+18954-
+18955-		__overlay__ {
+18956-			status = "ok";
+18957-
+18958:			awinic_haptic@58 {
+18959-				status = "okay";
+18960-				vib_rtp_time = <0x14 0x14 0x14 0x14 0x28 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x5dfa 0x2d00 0x39b2 0x9d95 0x562c 0x4169 0x3b3e 0x295e 0x436c 0x421b 0x3e80 0x26c0 0x3854 0x2ee0 0x4650 0x1eb4 0x4bc8 0x3138 0x7cf8 0x4895 0x758d 0x9b9c 0x4c2c 0x2152 0x25dc 0x7d0 0x41b4 0x495e 0x378f 0x40a 0x489 0x830 0x36a 0x646 0x31b 0x6fc 0x35b 0x4ec 0x684 0x8ce 0x73c 0x1406 0x78b 0x4b4 0x37a 0x70b 0x71e 0x52d 0xa2f 0x3f7 0x37a 0xd0 0x2a4 0x2a7 0x352 0x165 0x17c 0x474 0x1c9 0x498 0x578 0x148 0x5dc 0x64 0x96 0x64 0x155 0x64 0xf9 0x2c0 0x64 0x3e8 0x1df 0x64 0x01 0x441 0x01 0x837 0x5a8d 0x01 0x26c 0x64 0x1d2 0xb2 0x01 0x64 0x311 0x7c 0x8c 0x19e 0x61 0x27 0x1ce 0xa5 0x98 0x127 0x01 0x40 0xff8 0x3c5 0x3a3 0x134 0xe00 0x11e7 0x10c1 0x64 0x46 0x01 0x678 0x59 0x38 0x4c 0x38 0x33 0x2a9 0x01 0x24 0x01 0x01 0x53 0x81 0xd8 0x57 0x80 0xd7 0xe3 0x216 0x138 0x5a 0x12b 0x455 0x2ae 0x18b 0x2904 0x1610 0x1a34 0x26a 0x2ed 0x2bd 0x32e 0xa32 0xc8 0xc8 0x12c 0xc8 0xc8 0x12c 0xc8 0xc8 0x12c 0x204 0x11e 0xc8 0xc8 0xc8 0x190 0x4b0 0xc8 0x190 0xc8 0xc8 0x15e 0xc8 0x190 0xfa 0x12c 0xc8 0xfa 0xc8 0x12c 0x258 0x5aa0 0x01 0x01 0x01 0x01 0x01 0x01 0x01>;
+18961-				vib_effect_max = <0xc1>;
+18962-				vib_effect_id_boundary = <0x0a>;
+18963-				aw8622x_vib_prctmode = <0x2d 0x3e 0x3f>;
+18964-				aw8622x_vib_d2s_gain = <0x05>;
+18965-				aw8622x_vib_sine_array = <0x05 0xb2 0xff 0xef>;
+18966-				aw8622x_vib_cont_track_margin = <0x12>;
+--
+18994-				aw8624_vib_f0_coeff = <0x104>;
+18995-				aw8624_vib_cont_num_brk = <0x03>;
+18996-				aw8624_vib_cont_zc_thr = <0x8f8>;
+18997-				aw8624_vib_cont_td = <0xf06c>;
+18998-				aw8624_vib_cont_drv_lvl_ov = <0x9b>;
+18999-				aw8624_vib_cont_drv_lev = <0x6a>;
+19000-				aw8624_vib_f0_cali_percen = <0x07>;
+19001-				aw8624_vib_f0_pre = <0x802>;
+19002:				pinctrl-2 = <&awinic_gpio_int>;
+19003:				pinctrl-1 = <&awinic_gpio_reset_output_high>;
+19004:				pinctrl-0 = <&awinic_gpio_reset>;
+19005:				pinctrl-names = "awinic_reset_reset", "awinic_reset_active", "awinic_interrupt_active";
+19006-				irq-gpio = <&tlmm>, <0x0a 0x00>;
+19007-				reset-gpio = <&tlmm>, <0x92 0x00>;
+19008-				aw8622x_i2c_addr = <0x58>;
+19009-				reg = <0x5a>;
+19010:				compatible = "awinic,awinic_haptic";
+19011-
+19012-				wf_0 {
+19013-					qcom,wf-play-rate-us = <0x4e20>;
+19014-					qcom,wf-brake-pattern = <0x2010000>;
+19015-					qcom,wf-pattern = [3e 3e];
+19016-					qcom,wf-vmax-mv = <0xe10>;
+19017-					qcom,effect-id = <0x00>;
+19018-				};
+--
+19103-		};
+19104-	};
+19105-
+19106-	fragment@126 {
+19107-		target = <&tlmm>;
+19108-
+19109-		__overlay__ {
+19110-
+19111:			aw882xx_int_active: aw882xx_int_active {
+19112-				phandle = <0x15b>;
+19113-
+19114-				mux {
+19115-					function = "gpio";
+19116-					pins = "gpio153";
+19117-				};
+19118-
+19119-				config {
+19120-					input-enable;
+19121-					bias-pull-up;
+19122-					drive-strength = <0x02>;
+19123-					pins = "gpio153";
+19124-				};
+19125-			};
+19126-
+19127:			aw882xx_int_suspend: aw882xx_int_suspend {
+19128-				phandle = <0x15c>;
+19129-
+19130-				mux {
+19131-					function = "gpio";
+19132-					pins = "gpio153";
+19133-				};
+19134-
+19135-				config {
+19136-					input-enable;
+19137-					bias-pull-up;
+19138-					drive-strength = <0x02>;
+19139-					pins = "gpio153";
+19140-				};
+19141-			};
+19142-
+19143:			awinic_gpio_reset: awinic_gpio_reset {
+19144-				phandle = <0x15d>;
+19145-
+19146-				mux {
+19147-					function = "gpio";
+19148-					pins = "gpio146";
+19149-				};
+19150-
+19151-				config {
+19152-					output-low;
+19153-					bias-disable;
+19154-					drive-strength = <0x02>;
+19155-					pins = "gpio146";
+19156-				};
+19157-			};
+19158-
+19159:			awinic_gpio_reset_output_high: awinic_gpio_reset_output_high {
+19160-				phandle = <0x15e>;
+19161-
+19162-				mux {
+19163-					function = "gpio";
+19164-					pins = "gpio146";
+19165-				};
+19166-
+19167-				config {
+19168-					output-high;
+19169-					bias-disable;
+19170-					drive-strength = <0x02>;
+19171-					pins = "gpio146";
+19172-				};
+19173-			};
+19174-
+19175:			awinic_gpio_int: awinic_gpio_int {
+19176-				phandle = <0x15f>;
+19177-
+19178-				mux {
+19179-					function = "gpio";
+19180-					pins = "gpio10";
+19181-				};
+19182-
+19183-				config {
+--
+22388-	};
+22389-
+22390-	fragment@136 {
+22391-		target = <&qupv3_se13_i2c>;
+22392-
+22393-		__overlay__ {
+22394-			status = "ok";
+22395-
+22396:			aw882xx_smartpa@35 {
+22397-				status = "ok";
+22398-				aw-cali-mode = "aw_none";
+22399-				sound-channel = <0x00>;
+22400-				dc-flag = <0x00>;
+22401:				pinctrl-1 = <&{/fragment@139/__overlay__/aw882xx_int_suspend}>;
+22402:				pinctrl-0 = <&{/fragment@139/__overlay__/aw882xx_int_active}>;
+22403-				pinctrl-names = "default", "sleep";
+22404-				irq-gpio = <&tlmm>, <0x99 0x2008>;
+22405-				reg = <0x35>;
+22406:				compatible = "awinic,aw882xx_smartpa";
+22407-			};
+22408-		};
+22409-	};
+22410-
+22411-	fragment@137 {
+22412-		target = <&qupv3_se1_i2c>;
+22413-
+22414-		__overlay__ {
+22415-			status = "ok";
+22416-
+22417:			awinic_haptic@58 {
+22418-				status = "okay";
+22419-				vib_rtp_time = <0x14 0x14 0x14 0x14 0x28 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x5dfa 0x2d00 0x39b2 0x9d95 0x562c 0x4169 0x3b3e 0x295e 0x436c 0x421b 0x3e80 0x26c0 0x3854 0x2ee0 0x4650 0x1eb4 0x4bc8 0x3138 0x7cf8 0x4895 0x758d 0x9b9c 0x4c2c 0x2152 0x25dc 0x7d0 0x41b4 0x495e 0x378f 0x40a 0x489 0x830 0x36a 0x646 0x31b 0x6fc 0x35b 0x4ec 0x684 0x8ce 0x73c 0x1406 0x78b 0x4b4 0x37a 0x70b 0x71e 0x52d 0xa2f 0x3f7 0x37a 0xd0 0x2a4 0x2a7 0x352 0x165 0x17c 0x474 0x1c9 0x498 0x578 0x148 0x5dc 0x64 0x96 0x64 0x155 0x64 0xf9 0x2c0 0x64 0x3e8 0x1df 0x64 0x01 0x441 0x01 0x837 0x01 0x01 0x26c 0x64 0x1d2 0xb2 0x01 0x64 0x311 0x7c 0x8c 0x19e 0x61 0x27 0x1ce 0xa5 0x98 0x127 0x01 0x40 0xff8 0x3c5 0x3a3 0x134 0xe00 0x11e7 0x10c1 0x64 0x46 0x01 0x678 0x59 0x38 0x4c 0x38 0x33 0x2a9 0x01 0x24 0x01 0x01 0x53 0x81 0xd8 0x57 0x80 0xd7 0xe3 0x216 0x138 0x5a 0x12b 0x455 0x2ae 0x18b 0x2904 0x1610 0x1a34 0x26a 0x2ed 0x2bd 0x32e 0xa32 0xc8 0xc8 0x12c 0xc8 0xc8 0x12c 0xc8 0xc8 0x12c 0x204 0x11e 0xc8 0xc8 0xc8 0x190 0x4b0 0xc8 0x190 0xc8 0xc8 0x15e 0xc8 0x190 0xfa 0x12c 0xc8 0xfa 0xc8 0x12c 0x258 0x5aa0 0x01 0x01 0x01 0x01 0x01 0x01 0x01>;
+22420-				vib_effect_max = <0xaa>;
+22421-				vib_effect_id_boundary = <0x0a>;
+22422-				aw8622x_vib_prctmode = <0x2d 0x3e 0x3f>;
+22423-				aw8622x_vib_d2s_gain = <0x05>;
+22424-				aw8622x_vib_sine_array = <0x05 0xb2 0xff 0xef>;
+22425-				aw8622x_vib_cont_track_margin = <0x12>;
+--
+22453-				aw8624_vib_f0_coeff = <0x104>;
+22454-				aw8624_vib_cont_num_brk = <0x03>;
+22455-				aw8624_vib_cont_zc_thr = <0x8f8>;
+22456-				aw8624_vib_cont_td = <0xf06c>;
+22457-				aw8624_vib_cont_drv_lvl_ov = <0x9b>;
+22458-				aw8624_vib_cont_drv_lev = <0x6a>;
+22459-				aw8624_vib_f0_cali_percen = <0x07>;
+22460-				aw8624_vib_f0_pre = <0x802>;
+22461:				pinctrl-2 = <&{/fragment@139/__overlay__/awinic_gpio_int}>;
+22462:				pinctrl-1 = <&{/fragment@139/__overlay__/awinic_gpio_reset_output_high}>;
+22463:				pinctrl-0 = <&{/fragment@139/__overlay__/awinic_gpio_reset}>;
+22464:				pinctrl-names = "awinic_reset_reset", "awinic_reset_active", "awinic_interrupt_active";
+22465-				irq-gpio = <&tlmm>, <0x0a 0x00>;
+22466-				reset-gpio = <&tlmm>, <0x92 0x00>;
+22467-				aw8622x_i2c_addr = <0x58>;
+22468-				reg = <0x5a>;
+22469:				compatible = "awinic,awinic_haptic";
+22470-
+22471-				wf_0 {
+22472-					qcom,wf-play-rate-us = <0x4e20>;
+22473-					qcom,wf-brake-pattern = <0x2010000>;
+22474-					qcom,wf-pattern = [3e 3e];
+22475-					qcom,wf-vmax-mv = <0xe10>;
+22476-					qcom,effect-id = <0x00>;
+22477-				};
+--
+22562-		};
+22563-	};
+22564-
+22565-	fragment@139 {
+22566-		target = <&tlmm>;
+22567-
+22568-		__overlay__ {
+22569-
+22570:			aw882xx_int_active {
+22571-				phandle = <0x223>;
+22572-
+22573-				mux {
+22574-					function = "gpio";
+22575-					pins = "gpio153";
+22576-				};
+22577-
+22578-				config {
+22579-					input-enable;
+22580-					bias-pull-up;
+22581-					drive-strength = <0x02>;
+22582-					pins = "gpio153";
+22583-				};
+22584-			};
+22585-
+22586:			aw882xx_int_suspend {
+22587-				phandle = <0x224>;
+22588-
+22589-				mux {
+22590-					function = "gpio";
+22591-					pins = "gpio153";
+22592-				};
+22593-
+22594-				config {
+22595-					input-enable;
+22596-					bias-pull-up;
+22597-					drive-strength = <0x02>;
+22598-					pins = "gpio153";
+22599-				};
+22600-			};
+22601-
+22602:			awinic_gpio_reset {
+22603-				phandle = <0x225>;
+22604-
+22605-				mux {
+22606-					function = "gpio";
+22607-					pins = "gpio146";
+22608-				};
+22609-
+22610-				config {
+22611-					output-low;
+22612-					bias-disable;
+22613-					drive-strength = <0x02>;
+22614-					pins = "gpio146";
+22615-				};
+22616-			};
+22617-
+22618:			awinic_gpio_reset_output_high {
+22619-				phandle = <0x226>;
+22620-
+22621-				mux {
+22622-					function = "gpio";
+22623-					pins = "gpio146";
+22624-				};
+22625-
+22626-				config {
+22627-					output-high;
+22628-					bias-disable;
+22629-					drive-strength = <0x02>;
+22630-					pins = "gpio146";
+22631-				};
+22632-			};
+22633-
+22634:			awinic_gpio_int {
+22635-				phandle = <0x227>;
+22636-
+22637-				mux {
+22638-					function = "gpio";
+22639-					pins = "gpio10";
+22640-				};
+22641-
+22642-				config {
+
+========== dtbo_12.dtb ==========
+2217-
+2218-		__overlay__ {
+2219-			#address-cells = <0x01>;
+2220-			#size-cells = <0x00>;
+2221-			clock-frequency = <0x61a80>;
+2222-			status = "ok";
+2223-
+2224-			aw8697_haptic@5A {
+2225:				compatible = "awinic,awinic_haptic";
+2226-				reg = <0x5a>;
+2227-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2228-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2229:				pinctrl-names = "awinic_reset_reset", "awinic_reset_active", "awinic_interrupt_active";
+2230:				pinctrl-0 = <&awinic_gpio_reset>;
+2231:				pinctrl-1 = <&awinic_gpio_reset_output_high>;
+2232:				pinctrl-2 = <&awinic_gpio_int>;
+2233-				aw8697_vib_mode = <0x00>;
+2234-				aw8697_vib_f0_pre = <0x514>;
+2235-				aw8697_vib_f0_cali_percen = <0x07>;
+2236-				aw8697_vib_cont_drv_lev = <0x3c>;
+2237-				aw8697_vib_cont_drv_lvl_ov = <0x3c>;
+2238-				aw8697_vib_cont_td = <0xef>;
+2239-				aw8697_vib_cont_zc_thr = <0x8f8>;
+2240-				aw8697_vib_cont_num_brk = <0x03>;
+--
+2467-
+2468-	fragment@28 {
+2469-		target = <&qupv3_se19_i2c>;
+2470-
+2471-		__overlay__ {
+2472-			status = "ok";
+2473-
+2474-			aw22xxx_led@6a {
+2475:				compatible = "awinic,aw22xxx_led";
+2476-				reg = <0x6a>;
+2477-				reset-gpio = <&tlmm>, <0x61 0x00>;
+2478-				status = "okay";
+2479-
+2480-				aw22xxx,led {
+2481-					aw22xxx,name = "aw22xxx_led";
+2482-					aw22xxx,imax = <0x02>;
+2483-					aw22xxx,brightness = <0x80>;
+--
+2539-
+2540-				config {
+2541-					pins = "gpio21", "gpio20";
+2542-					drive-strength = <0x08>;
+2543-					bias-pull-up;
+2544-				};
+2545-			};
+2546-
+2547:			awinic_gpio_reset: awinic_gpio_reset {
+2548-				phandle = <0x23>;
+2549-
+2550-				mux {
+2551-					pins = "gpio89";
+2552-					unction = "gpio";
+2553-				};
+2554-
+2555-				config {
+2556-					pins = "gpio89";
+2557-					drive-strength = <0x02>;
+2558-					bias-disable;
+2559-					output-low;
+2560-				};
+2561-			};
+2562-
+2563:			awinic_gpio_reset_output_high: awinic_gpio_reset_output_high {
+2564-				phandle = <0x24>;
+2565-
+2566-				mux {
+2567-					pins = "gpio89";
+2568-					function = "gpio";
+2569-				};
+2570-
+2571-				config {
+2572-					pins = "gpio89";
+2573-					drive-strength = <0x02>;
+2574-					bias-disable;
+2575-					output-high;
+2576-				};
+2577-			};
+2578-
+2579:			awinic_gpio_int: awinic_gpio_int {
+2580-				phandle = <0x25>;
+2581-
+2582-				mux {
+2583-					pins = "gpio90";
+2584-					function = "gpio";
+2585-				};
+2586-
+2587-				config {
+--
+3513-		usb_port0_connector = "/fragment@24/__overlay__/connector/port/endpoint";
+3514-		cs35l41_0 = "/fragment@27/__overlay__/cs35l41@40";
+3515-		cs35l41_1 = "/fragment@27/__overlay__/cs35l41@41";
+3516-		cs35l41_2 = "/fragment@27/__overlay__/cs35l41@42";
+3517-		cs35l41_3 = "/fragment@27/__overlay__/cs35l41@43";
+3518-		thermal_message = "/fragment@29/__overlay__/thermal-message";
+3519-		gamekey = "/fragment@29/__overlay__/gamekey";
+3520-		mi_ts_active = "/fragment@30/__overlay__/mi_ts_active";
+3521:		awinic_gpio_reset = "/fragment@30/__overlay__/awinic_gpio_reset";
+3522:		awinic_gpio_reset_output_high = "/fragment@30/__overlay__/awinic_gpio_reset_output_high";
+3523:		awinic_gpio_int = "/fragment@30/__overlay__/awinic_gpio_int";
+3524-		gk_hall_act_left = "/fragment@30/__overlay__/gk_hall_act_left";
+3525-		gk_hall_act_right = "/fragment@30/__overlay__/gk_hall_act_right";
+3526-		gk_hall_sup = "/fragment@30/__overlay__/gk_hall_sup";
+3527-		gk_key_act_left = "/fragment@30/__overlay__/gk_key_act_left";
+3528-		gk_key_act_right = "/fragment@30/__overlay__/gk_key_act_right";
+3529-		gk_key_sup_left = "/fragment@30/__overlay__/gk_key_sup_left";
+3530-		gk_key_sup_right = "/fragment@30/__overlay__/gk_key_sup_right";
+3531-		msm_gpio_reset = "/fragment@39/__overlay__/msm_gpio_reset";
+
+========== dtbo_13.dtb ==========
+2217-
+2218-		__overlay__ {
+2219-			#address-cells = <0x01>;
+2220-			#size-cells = <0x00>;
+2221-			clock-frequency = <0x61a80>;
+2222-			status = "ok";
+2223-
+2224-			aw8697_haptic@5A {
+2225:				compatible = "awinic,awinic_haptic";
+2226-				reg = <0x5a>;
+2227-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2228-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2229:				pinctrl-names = "awinic_reset_reset", "awinic_reset_active", "awinic_interrupt_active";
+2230:				pinctrl-0 = <&awinic_gpio_reset>;
+2231:				pinctrl-1 = <&awinic_gpio_reset_output_high>;
+2232:				pinctrl-2 = <&awinic_gpio_int>;
+2233-				aw8697_vib_mode = <0x00>;
+2234-				aw8697_vib_f0_pre = <0x514>;
+2235-				aw8697_vib_f0_cali_percen = <0x07>;
+2236-				aw8697_vib_cont_drv_lev = <0x3c>;
+2237-				aw8697_vib_cont_drv_lvl_ov = <0x3c>;
+2238-				aw8697_vib_cont_td = <0xef>;
+2239-				aw8697_vib_cont_zc_thr = <0x8f8>;
+2240-				aw8697_vib_cont_num_brk = <0x03>;
+--
+2467-
+2468-	fragment@28 {
+2469-		target = <&qupv3_se19_i2c>;
+2470-
+2471-		__overlay__ {
+2472-			status = "ok";
+2473-
+2474-			aw22xxx_led@6a {
+2475:				compatible = "awinic,aw22xxx_led";
+2476-				reg = <0x6a>;
+2477-				reset-gpio = <&tlmm>, <0x61 0x00>;
+2478-				status = "okay";
+2479-
+2480-				aw22xxx,led {
+2481-					aw22xxx,name = "aw22xxx_led";
+2482-					aw22xxx,imax = <0x02>;
+2483-					aw22xxx,brightness = <0x80>;
+--
+2539-
+2540-				config {
+2541-					pins = "gpio21", "gpio20";
+2542-					drive-strength = <0x08>;
+2543-					bias-pull-up;
+2544-				};
+2545-			};
+2546-
+2547:			awinic_gpio_reset: awinic_gpio_reset {
+2548-				phandle = <0x23>;
+2549-
+2550-				mux {
+2551-					pins = "gpio89";
+2552-					unction = "gpio";
+2553-				};
+2554-
+2555-				config {
+2556-					pins = "gpio89";
+2557-					drive-strength = <0x02>;
+2558-					bias-disable;
+2559-					output-low;
+2560-				};
+2561-			};
+2562-
+2563:			awinic_gpio_reset_output_high: awinic_gpio_reset_output_high {
+2564-				phandle = <0x24>;
+2565-
+2566-				mux {
+2567-					pins = "gpio89";
+2568-					function = "gpio";
+2569-				};
+2570-
+2571-				config {
+2572-					pins = "gpio89";
+2573-					drive-strength = <0x02>;
+2574-					bias-disable;
+2575-					output-high;
+2576-				};
+2577-			};
+2578-
+2579:			awinic_gpio_int: awinic_gpio_int {
+2580-				phandle = <0x25>;
+2581-
+2582-				mux {
+2583-					pins = "gpio90";
+2584-					function = "gpio";
+2585-				};
+2586-
+2587-				config {
+--
+3286-		usb_port0_connector = "/fragment@24/__overlay__/connector/port/endpoint";
+3287-		cs35l41_0 = "/fragment@27/__overlay__/cs35l41@40";
+3288-		cs35l41_1 = "/fragment@27/__overlay__/cs35l41@41";
+3289-		cs35l41_2 = "/fragment@27/__overlay__/cs35l41@42";
+3290-		cs35l41_3 = "/fragment@27/__overlay__/cs35l41@43";
+3291-		thermal_message = "/fragment@29/__overlay__/thermal-message";
+3292-		gamekey = "/fragment@29/__overlay__/gamekey";
+3293-		mi_ts_active = "/fragment@30/__overlay__/mi_ts_active";
+3294:		awinic_gpio_reset = "/fragment@30/__overlay__/awinic_gpio_reset";
+3295:		awinic_gpio_reset_output_high = "/fragment@30/__overlay__/awinic_gpio_reset_output_high";
+3296:		awinic_gpio_int = "/fragment@30/__overlay__/awinic_gpio_int";
+3297-		gk_hall_act_left = "/fragment@30/__overlay__/gk_hall_act_left";
+3298-		gk_hall_act_right = "/fragment@30/__overlay__/gk_hall_act_right";
+3299-		gk_hall_sup = "/fragment@30/__overlay__/gk_hall_sup";
+3300-		gk_key_act_left = "/fragment@30/__overlay__/gk_key_act_left";
+3301-		gk_key_act_right = "/fragment@30/__overlay__/gk_key_act_right";
+3302-		gk_key_sup_left = "/fragment@30/__overlay__/gk_key_sup_left";
+3303-		gk_key_sup_right = "/fragment@30/__overlay__/gk_key_sup_right";
+3304-		msm_gpio_reset = "/fragment@39/__overlay__/msm_gpio_reset";
+
+========== dtbo_14.dtb ==========
+2217-
+2218-		__overlay__ {
+2219-			#address-cells = <0x01>;
+2220-			#size-cells = <0x00>;
+2221-			clock-frequency = <0x61a80>;
+2222-			status = "ok";
+2223-
+2224-			aw8697_haptic@5A {
+2225:				compatible = "awinic,awinic_haptic";
+2226-				reg = <0x5a>;
+2227-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2228-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2229:				pinctrl-names = "awinic_reset_reset", "awinic_reset_active", "awinic_interrupt_active";
+2230:				pinctrl-0 = <&awinic_gpio_reset>;
+2231:				pinctrl-1 = <&awinic_gpio_reset_output_high>;
+2232:				pinctrl-2 = <&awinic_gpio_int>;
+2233-				aw8697_vib_mode = <0x00>;
+2234-				aw8697_vib_f0_pre = <0x514>;
+2235-				aw8697_vib_f0_cali_percen = <0x07>;
+2236-				aw8697_vib_cont_drv_lev = <0x3c>;
+2237-				aw8697_vib_cont_drv_lvl_ov = <0x3c>;
+2238-				aw8697_vib_cont_td = <0xef>;
+2239-				aw8697_vib_cont_zc_thr = <0x8f8>;
+2240-				aw8697_vib_cont_num_brk = <0x03>;
+--
+2467-
+2468-	fragment@28 {
+2469-		target = <&qupv3_se19_i2c>;
+2470-
+2471-		__overlay__ {
+2472-			status = "ok";
+2473-
+2474-			aw22xxx_led@6a {
+2475:				compatible = "awinic,aw22xxx_led";
+2476-				reg = <0x6a>;
+2477-				reset-gpio = <&tlmm>, <0x61 0x00>;
+2478-				status = "okay";
+2479-
+2480-				aw22xxx,led {
+2481-					aw22xxx,name = "aw22xxx_led";
+2482-					aw22xxx,imax = <0x02>;
+2483-					aw22xxx,brightness = <0x80>;
+--
+2539-
+2540-				config {
+2541-					pins = "gpio21", "gpio20";
+2542-					drive-strength = <0x08>;
+2543-					bias-pull-up;
+2544-				};
+2545-			};
+2546-
+2547:			awinic_gpio_reset: awinic_gpio_reset {
+2548-				phandle = <0x23>;
+2549-
+2550-				mux {
+2551-					pins = "gpio89";
+2552-					unction = "gpio";
+2553-				};
+2554-
+2555-				config {
+2556-					pins = "gpio89";
+2557-					drive-strength = <0x02>;
+2558-					bias-disable;
+2559-					output-low;
+2560-				};
+2561-			};
+2562-
+2563:			awinic_gpio_reset_output_high: awinic_gpio_reset_output_high {
+2564-				phandle = <0x24>;
+2565-
+2566-				mux {
+2567-					pins = "gpio89";
+2568-					function = "gpio";
+2569-				};
+2570-
+2571-				config {
+2572-					pins = "gpio89";
+2573-					drive-strength = <0x02>;
+2574-					bias-disable;
+2575-					output-high;
+2576-				};
+2577-			};
+2578-
+2579:			awinic_gpio_int: awinic_gpio_int {
+2580-				phandle = <0x25>;
+2581-
+2582-				mux {
+2583-					pins = "gpio90";
+2584-					function = "gpio";
+2585-				};
+2586-
+2587-				config {
+--
+3197-		usb_port0_connector = "/fragment@24/__overlay__/connector/port/endpoint";
+3198-		cs35l41_0 = "/fragment@27/__overlay__/cs35l41@40";
+3199-		cs35l41_1 = "/fragment@27/__overlay__/cs35l41@41";
+3200-		cs35l41_2 = "/fragment@27/__overlay__/cs35l41@42";
+3201-		cs35l41_3 = "/fragment@27/__overlay__/cs35l41@43";
+3202-		thermal_message = "/fragment@29/__overlay__/thermal-message";
+3203-		gamekey = "/fragment@29/__overlay__/gamekey";
+3204-		mi_ts_active = "/fragment@30/__overlay__/mi_ts_active";
+3205:		awinic_gpio_reset = "/fragment@30/__overlay__/awinic_gpio_reset";
+3206:		awinic_gpio_reset_output_high = "/fragment@30/__overlay__/awinic_gpio_reset_output_high";
+3207:		awinic_gpio_int = "/fragment@30/__overlay__/awinic_gpio_int";
+3208-		gk_hall_act_left = "/fragment@30/__overlay__/gk_hall_act_left";
+3209-		gk_hall_act_right = "/fragment@30/__overlay__/gk_hall_act_right";
+3210-		gk_hall_sup = "/fragment@30/__overlay__/gk_hall_sup";
+3211-		gk_key_act_left = "/fragment@30/__overlay__/gk_key_act_left";
+3212-		gk_key_act_right = "/fragment@30/__overlay__/gk_key_act_right";
+3213-		gk_key_sup_left = "/fragment@30/__overlay__/gk_key_sup_left";
+3214-		gk_key_sup_right = "/fragment@30/__overlay__/gk_key_sup_right";
+3215-		msm_gpio_reset = "/fragment@39/__overlay__/msm_gpio_reset";
+
+========== dtbo_16.dtb ==========
+2459-		target = <&qupv3_se16_i2c>;
+2460-
+2461-		__overlay__ {
+2462-			#address-cells = <0x01>;
+2463-			#size-cells = <0x00>;
+2464-			status = "ok";
+2465-
+2466-			aw8697_haptic@5A {
+2467:				compatible = "awinic,aw8697_haptic";
+2468-				reg = <0x5a>;
+2469-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2470-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2471-				vib_mode = <0x00>;
+2472-				vib_f0_pre = <0x6a4>;
+2473-				vib_f0_cali_percen = <0x07>;
+2474-				vib_cont_drv_lev = <0x45>;
+2475-				vib_cont_drv_lvl_ov = <0x45>;
+
+========== dtbo_17.dtb ==========
+10-	qcom,board-id = <0x10008 0x00>;
+11-	xiaomi,miboard-id = <0x0f 0x00>;
+12-
+13-	fragment@0 {
+14-		target = <&tlmm>;
+15-
+16-		__overlay__ {
+17-
+18:			aw882xx_reset_active_top: aw882xx_reset_active_top {
+19-				phandle = <0x26>;
+20-
+21-				mux {
+22-					pins = "gpio1";
+23-					function = "gpio";
+24-				};
+25-
+26-				config {
+27-					pins = "gpio1";
+28-					drive-strength = <0x02>;
+29-					bias-pull-down;
+30-					output-high;
+31-				};
+32-			};
+33-
+34:			aw882xx_reset_suspend_top: aw882xx_reset_suspend_top {
+35-				phandle = <0x28>;
+36-
+37-				mux {
+38-					pins = "gpio1";
+39-					function = "gpio";
+40-				};
+41-
+42-				config {
+43-					pins = "gpio1";
+44-					drive-strength = <0x02>;
+45-					bias-pull-down;
+46-					output-low;
+47-				};
+48-			};
+49-
+50:			aw882xx_irq_active_top: aw882xx_irq_active_top {
+51-				phandle = <0x27>;
+52-
+53-				mux {
+54-					pins = "gpio88";
+55-					function = "gpio";
+56-				};
+57-
+58-				config {
+59-					pins = "gpio88";
+60-					drive-strength = <0x02>;
+61-					bias-disable;
+62-					input-enable;
+63-				};
+64-			};
+65-
+66:			aw882xx_reset_active_bot: aw882xx_reset_active_bot {
+67-				phandle = <0x29>;
+68-
+69-				mux {
+70-					pins = "gpio120";
+71-					function = "gpio";
+72-				};
+73-
+74-				config {
+75-					pins = "gpio120";
+76-					drive-strength = <0x02>;
+77-					bias-pull-down;
+78-					output-high;
+79-				};
+80-			};
+81-
+82:			aw882xx_reset_suspend_bot: aw882xx_reset_suspend_bot {
+83-				phandle = <0x2a>;
+84-
+85-				mux {
+86-					pins = "gpio120";
+87-					function = "gpio";
+88-				};
+89-
+90-				config {
+--
+2194-	};
+2195-
+2196-	fragment@31 {
+2197-		target = <&qupv3_se15_i2c>;
+2198-
+2199-		__overlay__ {
+2200-			status = "ok";
+2201-
+2202:			aw882xx_smartpa@34 {
+2203:				compatible = "awinic,aw882xx_smartpa";
+2204-				reg = <0x34>;
+2205-				irq-gpio = <&tlmm>, <0x58 0x2008>;
+2206-				reset-gpio = <&tlmm>, <0x01 0x2008>;
+2207-				pinctrl-names = "default", "sleep";
+2208:				pinctrl-0 = <&aw882xx_reset_active_top>, <&aw882xx_irq_active_top>;
+2209:				pinctrl-1 = <&aw882xx_reset_suspend_top>;
+2210-				dc-flag = <0x00>;
+2211-				sync-flag = <0x01>;
+2212-				sound-channel = <0x00>;
+2213-				aw-cali-mode = "aw_none ";
+2214-				spksw-gpio = <&tlmm>, <0x34 0x00>;
+2215-				status = "ok";
+2216-			};
+2217-
+2218:			aw882xx_smartpa@35 {
+2219:				compatible = "awinic,aw882xx_smartpa";
+2220-				reg = <0x35>;
+2221-				irq-gpio = <&tlmm>, <0x3f 0x2008>;
+2222-				reset-gpio = <&tlmm>, <0x78 0x2008>;
+2223-				pinctrl-names = "default", "sleep";
+2224:				pinctrl-0 = <&aw882xx_reset_active_bot>;
+2225:				pinctrl-1 = <&aw882xx_reset_suspend_bot>;
+2226-				dc-flag = <0x00>;
+2227-				sync-flag = <0x01>;
+2228-				sound-channel = <0x01>;
+2229-				aw-cali-mode = "aw_none ";
+2230-				status = "ok";
+2231-			};
+2232-		};
+2233-	};
+--
+3176-		dsi_r66451_amoled_144hz_cmd = "/fragment@51/__overlay__/qcom,mdss_dsi_r66451_fhd_plus_144hz_cmd";
+3177-		dsi_r66451_amoled_cmd = "/fragment@50/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_cmd";
+3178-		dsi_r66451_amoled_video = "/fragment@49/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_video";
+3179-		dsi_r66451_amoled_144hz_cmd_cphy = "/fragment@48/__overlay__/qcom,mdss_dsi_r66451_fhd_plus_144hz_cphy_cmd";
+3180-		dsi_r66451_amoled_cmd_cphy = "/fragment@47/__overlay__/qcom,mdss_dsi_r66451_fhd_plus_cphy_cmd";
+3181-		dsi_r66451_amoled_video_cphy = "/fragment@46/__overlay__/qcom,mdss_dsi_r66451_fhd_plus_cphy_vid";
+3182-		dsi_r66451_amoled_60hz_video = "/fragment@45/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video";
+3183-		dsi_sharp_qhd_plus_dsc_cmd = "/fragment@44/__overlay__/qcom,mdss_dsi_sharp_qhd_plus_dsc_cmd";
+3184:		aw882xx_reset_active_top = "/fragment@0/__overlay__/aw882xx_reset_active_top";
+3185:		aw882xx_reset_suspend_top = "/fragment@0/__overlay__/aw882xx_reset_suspend_top";
+3186:		aw882xx_irq_active_top = "/fragment@0/__overlay__/aw882xx_irq_active_top";
+3187:		aw882xx_reset_active_bot = "/fragment@0/__overlay__/aw882xx_reset_active_bot";
+3188:		aw882xx_reset_suspend_bot = "/fragment@0/__overlay__/aw882xx_reset_suspend_bot";
+3189-		pmk8350 = "/fragment@1/__overlay__/qcom,pmk8350@0";
+3190-		pmk8350_vadc = "/fragment@1/__overlay__/qcom,pmk8350@0/vadc@3100";
+3191-		pmk8350_adc_tm = "/fragment@1/__overlay__/qcom,pmk8350@0/adc_tm@3400";
+3192-		pmk8350_sdam_1 = "/fragment@1/__overlay__/qcom,pmk8350@0/sdam@7000";
+3193-		pmk8350_sdam_2 = "/fragment@1/__overlay__/qcom,pmk8350@0/sdam@7100";
+3194-		restart_reason = "/fragment@1/__overlay__/qcom,pmk8350@0/sdam@7100/restart@48";
+3195-		hap_cl_brake = "/fragment@1/__overlay__/qcom,pmk8350@0/sdam@7100/cl_brake@7c";
+3196-		pmk8350_sdam_5 = "/fragment@1/__overlay__/qcom,pmk8350@0/sdam@7400";
+--
+3370-		L13C = "/fragment@74/__overlay__/qcom,dsi-display-primary:vci-supply:0", "/fragment@74/__overlay__/qcom,dsi-display-secondary:vci-supply:0";
+3371-		L12C = "/fragment@74/__overlay__/qcom,dsi-display-primary:vddio-supply:0", "/fragment@74/__overlay__/qcom,dsi-display-secondary:vddio-supply:0";
+3372-		clock_dispcc = "/fragment@74/__overlay__/qcom,dsi-display-primary:clocks:32", "/fragment@74/__overlay__/qcom,dsi-display-secondary:clocks:32";
+3373-		mdss_dsi_phy1 = "/fragment@74/__overlay__/qcom,dsi-display-primary:qcom,dsi-phy:4", "/fragment@74/__overlay__/qcom,dsi-display-primary:clocks:16", "/fragment@74/__overlay__/qcom,dsi-display-primary:clocks:24", "/fragment@74/__overlay__/qcom,dsi-display-secondary:qcom,dsi-phy:4", "/fragment@74/__overlay__/qcom,dsi-display-secondary:clocks:16", "/fragment@74/__overlay__/qcom,dsi-display-secondary:clocks:24";
+3374-		mdss_dsi_phy0 = "/fragment@74/__overlay__/qcom,dsi-display-primary:qcom,dsi-phy:0", "/fragment@74/__overlay__/qcom,dsi-display-primary:clocks:0", "/fragment@74/__overlay__/qcom,dsi-display-primary:clocks:8", "/fragment@74/__overlay__/qcom,dsi-display-secondary:qcom,dsi-phy:0", "/fragment@74/__overlay__/qcom,dsi-display-secondary:clocks:0", "/fragment@74/__overlay__/qcom,dsi-display-secondary:clocks:8";
+3375-		mdss_dsi1 = "/fragment@74/__overlay__/qcom,dsi-display-primary:qcom,dsi-ctrl:4", "/fragment@74/__overlay__/qcom,dsi-display-secondary:qcom,dsi-ctrl:4";
+3376-		mdss_dsi0 = "/fragment@74/__overlay__/qcom,dsi-display-primary:qcom,dsi-ctrl:0", "/fragment@74/__overlay__/qcom,dsi-display-secondary:qcom,dsi-ctrl:0", "/fragment@79:target:0";
+3377-		mdss_mdp = "/fragment@44:target:0", "/fragment@45:target:0", "/fragment@46:target:0", "/fragment@47:target:0", "/fragment@48:target:0", "/fragment@49:target:0", "/fragment@50:target:0", "/fragment@51:target:0", "/fragment@52:target:0", "/fragment@53:target:0", "/fragment@54:target:0", "/fragment@55:target:0", "/fragment@56:target:0", "/fragment@57:target:0", "/fragment@58:target:0", "/fragment@59:target:0", "/fragment@60:target:0", "/fragment@61:target:0", "/fragment@62:target:0", "/fragment@63:target:0", "/fragment@64:target:0", "/fragment@65:target:0", "/fragment@66:target:0", "/fragment@67:target:0", "/fragment@68:target:0", "/fragment@69:target:0", "/fragment@70:target:0", "/fragment@71:target:0", "/fragment@72:target:0", "/fragment@74/__overlay__/qcom,dsi-display-primary:qcom,mdp:0", "/fragment@74/__overlay__/qcom,dsi-display-secondary:qcom,mdp:0", "/fragment@77:target:0", "/fragment@83:target:0";
+3378:		tlmm = "/fragment@0:target:0", "/fragment@18/__overlay__:cd-gpios:0", "/fragment@22/__overlay__/nq@28:qcom,sn-irq:0", "/fragment@22/__overlay__/nq@28:qcom,sn-ven:0", "/fragment@22/__overlay__/nq@28:qcom,sn-firm:0", "/fragment@22/__overlay__/nq@28:qcom,sn-clkreq:0", "/fragment@22/__overlay__/nq@28:interrupt-parent:0", "/fragment@31/__overlay__/aw882xx_smartpa@34:irq-gpio:0", "/fragment@31/__overlay__/aw882xx_smartpa@34:reset-gpio:0", "/fragment@31/__overlay__/aw882xx_smartpa@34:spksw-gpio:0", "/fragment@31/__overlay__/aw882xx_smartpa@35:irq-gpio:0", "/fragment@31/__overlay__/aw882xx_smartpa@35:reset-gpio:0", "/fragment@32/__overlay__/fingerprint_fpc:interrupt-parent:0", "/fragment@32/__overlay__/fingerprint_fpc:fpc,gpio_rst:0", "/fragment@32/__overlay__/fingerprint_fpc:fpc,gpio_irq:0", "/fragment@32/__overlay__/fingerprint_goodix:goodix,gpio-reset:0", "/fragment@32/__overlay__/fingerprint_goodix:goodix,gpio-irq:0", "/fragment@33:target:0", "/fragment@38/__overlay__/m16t-touch@0:interrupt-parent:0", "/fragment@38/__overlay__/m16t-touch@0:goodix,irq-gpio:0", "/fragment@38/__overlay__/m16t-touch@0:goodix,reset-gpio:0", "/fragment@49/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_video:qcom,platform-reset-gpio:0", "/fragment@64/__overlay__/qcom,mdss_dsi_l1_38_0c_0a_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@65/__overlay__/qcom,mdss_dsi_l2s_38_0c_0a_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@66/__overlay__/qcom,mdss_dsi_l2s_42_02_0b_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@67/__overlay__/qcom,mdss_dsi_l18_38_0c_0a_prim_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@68/__overlay__/qcom,mdss_dsi_l18_38_0c_0a_sec_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@69/__overlay__/qcom,mdss_dsi_l3s_42_02_0a_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@71/__overlay__/qcom,mdss_dsi_m16t_36_02_0a_dsc_vid:mi,esd-err-irq-gpio:0", "/fragment@71/__overlay__/qcom,mdss_dsi_m16t_36_02_0a_dsc_vid:qcom,platform-reset-gpio:0", "/fragment@72/__overlay__/qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid:mi,esd-err-irq-gpio:0", "/fragment@72/__overlay__/qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid:qcom,platform-reset-gpio:0", "/fragment@73:target:0", "/fragment@74/__overlay__/qcom,dsi-display-primary:qcom,platform-te-gpio:0", "/fragment@74/__overlay__/qcom,dsi-display-secondary:qcom,platform-te-gpio:0", "/fragment@75/__overlay__/display_gpio_regulator@1:gpio:0";
+3379-		spmi_bus = "/fragment@1:target:0", "/fragment@2:target:0", "/fragment@4:target:0", "/fragment@6:target:0", "/fragment@8:target:0", "/fragment@10:target:0", "/fragment@12:target:0", "/fragment@82:target:0";
+3380-		thermal_zones = "/fragment@3:target:0", "/fragment@5:target:0", "/fragment@7:target:0", "/fragment@9:target:0", "/fragment@11:target:0", "/fragment@13:target:0", "/fragment@15:target:0", "/fragment@28:target:0", "/fragment@39:target:0";
+3381-		soc = "/fragment@14:target:0", "/fragment@16:target:0", "/fragment@29:target:0", "/fragment@32:target:0", "/fragment@74:target:0", "/fragment@75:target:0", "/fragment@81:target:0", "/fragment@88:target:0";
+3382-		modem_lte_dsc = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_lte0:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_lte1:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_lte0:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_lte1:cooling-device:0", "/fragment@15/__overlay__/pm8350c_tz/cooling-maps/pm8350c_lte:cooling-device:0";
+3383-		modem_nr_scg_dsc = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_nr0_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_nr1_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_nr0_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_nr1_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350c_tz/cooling-maps/pm8350c_nr:cooling-device:0";
+3384-		modem_nr_dsc = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_nr0:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_nr1:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_nr0:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_nr1:cooling-device:0";
+3385-		cdsp_sw = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_cdsp0:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_cdsp1:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl2/cooling-maps/vbat_cdsp2:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_cdsp0:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_cdsp1:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl2/cooling-maps/vph_cdsp2:cooling-device:0", "/fragment@15/__overlay__/pm8350c_tz/cooling-maps/pm8350c_nsp:cooling-device:0";
+3386-		cpu5_pause = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_cpu_5:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_cpu_5:cooling-device:0";
+--
+3929-				};
+3930-			};
+3931-		};
+3932-
+3933-		fragment@31 {
+3934-
+3935-			__overlay__ {
+3936-
+3937:				aw882xx_smartpa@34 {
+3938-					pinctrl-0 = <0x00 0x04>;
+3939-					pinctrl-1 = <0x00>;
+3940-				};
+3941-
+3942:				aw882xx_smartpa@35 {
+3943-					pinctrl-0 = <0x00>;
+3944-					pinctrl-1 = <0x00>;
+3945-				};
+3946-			};
+3947-		};
+3948-
+3949-		fragment@32 {
+3950-
+
+========== dtbo_18.dtb ==========
+2295-	};
+2296-
+2297-	fragment@33 {
+2298-		target = <&qupv3_se15_i2c>;
+2299-
+2300-		__overlay__ {
+2301-			status = "ok";
+2302-
+2303:			aw882xx_smartpa@34 {
+2304:				compatible = "awinic,aw882xx_smartpa";
+2305-				reg = <0x34>;
+2306-				irq-gpio = <&tlmm>, <0x3f 0x2008>;
+2307-				dc-flag = <0x00>;
+2308-				sync-flag = <0x01>;
+2309-				sound-channel = <0x00>;
+2310-				aw-cali-mode = "aw_none ";
+2311-				spksw-gpio = <&tlmm>, <0x34 0x00>;
+2312-				status = "ok";
+2313-			};
+2314-
+2315:			aw882xx_smartpa@35 {
+2316:				compatible = "awinic,aw882xx_smartpa";
+2317-				reg = <0x35>;
+2318-				irq-gpio = <&tlmm>, <0x76 0x2008>;
+2319-				dc-flag = <0x00>;
+2320-				sync-flag = <0x01>;
+2321-				sound-channel = <0x01>;
+2322-				aw-cali-mode = "aw_none ";
+2323-				status = "ok";
+2324-			};
+--
+3267-		L13C = "/fragment@72/__overlay__/qcom,dsi-display-primary:vci-supply:0", "/fragment@72/__overlay__/qcom,dsi-display-secondary:vci-supply:0";
+3268-		L12C = "/fragment@72/__overlay__/qcom,dsi-display-primary:vddio-supply:0", "/fragment@72/__overlay__/qcom,dsi-display-secondary:vddio-supply:0";
+3269-		clock_dispcc = "/fragment@72/__overlay__/qcom,dsi-display-primary:clocks:32", "/fragment@72/__overlay__/qcom,dsi-display-secondary:clocks:32";
+3270-		mdss_dsi_phy1 = "/fragment@72/__overlay__/qcom,dsi-display-primary:qcom,dsi-phy:4", "/fragment@72/__overlay__/qcom,dsi-display-primary:clocks:16", "/fragment@72/__overlay__/qcom,dsi-display-primary:clocks:24", "/fragment@72/__overlay__/qcom,dsi-display-secondary:qcom,dsi-phy:4", "/fragment@72/__overlay__/qcom,dsi-display-secondary:clocks:16", "/fragment@72/__overlay__/qcom,dsi-display-secondary:clocks:24";
+3271-		mdss_dsi_phy0 = "/fragment@72/__overlay__/qcom,dsi-display-primary:qcom,dsi-phy:0", "/fragment@72/__overlay__/qcom,dsi-display-primary:clocks:0", "/fragment@72/__overlay__/qcom,dsi-display-primary:clocks:8", "/fragment@72/__overlay__/qcom,dsi-display-secondary:qcom,dsi-phy:0", "/fragment@72/__overlay__/qcom,dsi-display-secondary:clocks:0", "/fragment@72/__overlay__/qcom,dsi-display-secondary:clocks:8";
+3272-		mdss_dsi1 = "/fragment@72/__overlay__/qcom,dsi-display-primary:qcom,dsi-ctrl:4", "/fragment@72/__overlay__/qcom,dsi-display-secondary:qcom,dsi-ctrl:4";
+3273-		mdss_dsi0 = "/fragment@72/__overlay__/qcom,dsi-display-primary:qcom,dsi-ctrl:0", "/fragment@72/__overlay__/qcom,dsi-display-secondary:qcom,dsi-ctrl:0";
+3274-		mdss_mdp = "/fragment@42:target:0", "/fragment@43:target:0", "/fragment@44:target:0", "/fragment@45:target:0", "/fragment@46:target:0", "/fragment@47:target:0", "/fragment@48:target:0", "/fragment@49:target:0", "/fragment@50:target:0", "/fragment@51:target:0", "/fragment@52:target:0", "/fragment@53:target:0", "/fragment@54:target:0", "/fragment@55:target:0", "/fragment@56:target:0", "/fragment@57:target:0", "/fragment@58:target:0", "/fragment@59:target:0", "/fragment@60:target:0", "/fragment@61:target:0", "/fragment@62:target:0", "/fragment@63:target:0", "/fragment@64:target:0", "/fragment@65:target:0", "/fragment@66:target:0", "/fragment@67:target:0", "/fragment@68:target:0", "/fragment@69:target:0", "/fragment@70:target:0", "/fragment@72/__overlay__/qcom,dsi-display-primary:qcom,mdp:0", "/fragment@72/__overlay__/qcom,dsi-display-secondary:qcom,mdp:0", "/fragment@75:target:0", "/fragment@82:target:0";
+3275:		tlmm = "/fragment@0:target:0", "/fragment@18/__overlay__:cd-gpios:0", "/fragment@22/__overlay__/nq@28:qcom,sn-irq:0", "/fragment@22/__overlay__/nq@28:qcom,sn-ven:0", "/fragment@22/__overlay__/nq@28:qcom,sn-firm:0", "/fragment@22/__overlay__/nq@28:qcom,sn-clkreq:0", "/fragment@22/__overlay__/nq@28:interrupt-parent:0", "/fragment@30:target:0", "/fragment@32/__overlay__/fts@0:interrupt-parent:0", "/fragment@32/__overlay__/fts@0:fts,irq-gpio:0", "/fragment@32/__overlay__/fts@0:fts,reset-gpio:0", "/fragment@33/__overlay__/aw882xx_smartpa@34:irq-gpio:0", "/fragment@33/__overlay__/aw882xx_smartpa@34:spksw-gpio:0", "/fragment@33/__overlay__/aw882xx_smartpa@35:irq-gpio:0", "/fragment@35/__overlay__/fingerprint_goodix:goodix,gpio-reset:0", "/fragment@35/__overlay__/fingerprint_goodix:goodix,gpio-irq:0", "/fragment@47/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_video:qcom,platform-reset-gpio:0", "/fragment@62/__overlay__/qcom,mdss_dsi_l1_38_0c_0a_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@63/__overlay__/qcom,mdss_dsi_l2s_38_0c_0a_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@64/__overlay__/qcom,mdss_dsi_l2s_42_02_0b_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@65/__overlay__/qcom,mdss_dsi_l18_38_0c_0a_prim_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@66/__overlay__/qcom,mdss_dsi_l18_38_0c_0a_sec_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@67/__overlay__/qcom,mdss_dsi_l3s_42_02_0a_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@67/__overlay__/qcom,mdss_dsi_l3s_42_02_0a_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@69/__overlay__/qcom,mdss_dsi_m16t_36_02_0a_dsc_vid:mi,esd-err-irq-gpio:0", "/fragment@70/__overlay__/qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid:mi,esd-err-irq-gpio:0", "/fragment@71:target:0", "/fragment@72/__overlay__/qcom,dsi-display-primary:qcom,platform-te-gpio:0", "/fragment@72/__overlay__/qcom,dsi-display-secondary:qcom,platform-te-gpio:0", "/fragment@73/__overlay__/display_gpio_regulator@1:gpio:0", "/fragment@76/__overlay__/display_panel_vddd:gpio:0", "/fragment@83:target:0", "/fragment@86/__overlay__/gpio-regulator@0:gpio:0", "/fragment@86/__overlay__/gpio-regulator@1:gpio:0", "/fragment@86/__overlay__/gpio-regulator@2:gpio:0", "/fragment@86/__overlay__/gpio-regulator@3:gpio:0", "/fragment@86/__overlay__/gpio-regulator@4:gpio:0", "/fragment@87/__overlay__/qcom,ois0:gpios:0", "/fragment@87/__overlay__/qcom,ois0:gpios:12", "/fragment@87/__overlay__/qcom,eeprom0:gpios:0", "/fragment@87/__overlay__/qcom,eeprom0:gpios:12", "/fragment@87/__overlay__/qcom,eeprom1:gpios:0", "/fragment@87/__overlay__/qcom,eeprom1:gpios:12", "/fragment@87/__overlay__/qcom,eeprom2:gpios:0", "/fragment@87/__overlay__/qcom,eeprom2:gpios:12", "/fragment@87/__overlay__/qcom,cam-sensor0:gpios:0", "/fragment@87/__overlay__/qcom,cam-sensor0:gpios:12", "/fragment@87/__overlay__/qcom,cam-sensor1:gpios:0", "/fragment@87/__overlay__/qcom,cam-sensor1:gpios:12", "/fragment@87/__overlay__/qcom,cam-sensor2:gpios:0", "/fragment@87/__overlay__/qcom,cam-sensor2:gpios:12", "/fragment@88/__overlay__/qcom,eeprom3:gpios:0", "/fragment@88/__overlay__/qcom,eeprom3:gpios:12", "/fragment@88/__overlay__/qcom,cam-sensor3:gpios:0", "/fragment@88/__overlay__/qcom,cam-sensor3:gpios:12", "/fragment@95:target:0";
+3276-		spmi_bus = "/fragment@1:target:0", "/fragment@2:target:0", "/fragment@4:target:0", "/fragment@6:target:0", "/fragment@8:target:0", "/fragment@10:target:0", "/fragment@12:target:0", "/fragment@79:target:0";
+3277-		thermal_zones = "/fragment@3:target:0", "/fragment@5:target:0", "/fragment@7:target:0", "/fragment@9:target:0", "/fragment@11:target:0", "/fragment@13:target:0", "/fragment@15:target:0", "/fragment@28:target:0", "/fragment@34:target:0";
+3278-		soc = "/fragment@14:target:0", "/fragment@16:target:0", "/fragment@29:target:0", "/fragment@35:target:0", "/fragment@72:target:0", "/fragment@73:target:0", "/fragment@76:target:0", "/fragment@78:target:0", "/fragment@86:target:0", "/fragment@93:target:0", "/fragment@96:target:0";
+3279-		modem_lte_dsc = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_lte0:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_lte1:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_lte0:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_lte1:cooling-device:0", "/fragment@15/__overlay__/pm8350c_tz/cooling-maps/pm8350c_lte:cooling-device:0";
+3280-		modem_nr_scg_dsc = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_nr0_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_nr1_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_nr0_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_nr1_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350c_tz/cooling-maps/pm8350c_nr:cooling-device:0";
+3281-		modem_nr_dsc = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_nr0:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_nr1:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_nr0:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_nr1:cooling-device:0";
+3282-		cdsp_sw = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_cdsp0:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_cdsp1:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl2/cooling-maps/vbat_cdsp2:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_cdsp0:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_cdsp1:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl2/cooling-maps/vph_cdsp2:cooling-device:0", "/fragment@15/__overlay__/pm8350c_tz/cooling-maps/pm8350c_nsp:cooling-device:0";
+3283-		cpu5_pause = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_cpu_5:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_cpu_5:cooling-device:0";
+
+========== dtbo_19.dtb ==========
+2397-	};
+2398-
+2399-	fragment@32 {
+2400-		target = <&qupv3_se15_i2c>;
+2401-
+2402-		__overlay__ {
+2403-			status = "ok";
+2404-
+2405:			aw882xx_smartpa@34 {
+2406:				compatible = "awinic,aw882xx_smartpa";
+2407-				reg = <0x34>;
+2408-				irq-gpio = <&tlmm>, <0x58 0x2008>;
+2409-				reset-gpio = <&tlmm>, <0x01 0x00>;
+2410-				dc-flag = <0x00>;
+2411-				sync-flag = <0x01>;
+2412-				sound-channel = <0x00>;
+2413-				aw-cali-mode = "aw_none ";
+2414-				spksw-gpio = <&tlmm>, <0x34 0x00>;
+2415-				status = "ok";
+2416-			};
+2417-
+2418:			aw882xx_smartpa@35 {
+2419:				compatible = "awinic,aw882xx_smartpa";
+2420-				reg = <0x35>;
+2421-				irq-gpio = <&tlmm>, <0x3f 0x2008>;
+2422-				reset-gpio = <&tlmm>, <0x03 0x00>;
+2423-				dc-flag = <0x00>;
+2424-				sync-flag = <0x01>;
+2425-				sound-channel = <0x01>;
+2426-				aw-cali-mode = "aw_none ";
+2427-				status = "ok";
+--
+3082-		L13C = "/fragment@71/__overlay__/qcom,dsi-display-primary:vci-supply:0", "/fragment@71/__overlay__/qcom,dsi-display-secondary:vci-supply:0";
+3083-		L12C = "/fragment@71/__overlay__/qcom,dsi-display-primary:vddio-supply:0", "/fragment@71/__overlay__/qcom,dsi-display-secondary:vddio-supply:0";
+3084-		clock_dispcc = "/fragment@71/__overlay__/qcom,dsi-display-primary:clocks:32", "/fragment@71/__overlay__/qcom,dsi-display-secondary:clocks:32";
+3085-		mdss_dsi_phy1 = "/fragment@71/__overlay__/qcom,dsi-display-primary:qcom,dsi-phy:4", "/fragment@71/__overlay__/qcom,dsi-display-primary:clocks:16", "/fragment@71/__overlay__/qcom,dsi-display-primary:clocks:24", "/fragment@71/__overlay__/qcom,dsi-display-secondary:qcom,dsi-phy:4", "/fragment@71/__overlay__/qcom,dsi-display-secondary:clocks:16", "/fragment@71/__overlay__/qcom,dsi-display-secondary:clocks:24";
+3086-		mdss_dsi_phy0 = "/fragment@71/__overlay__/qcom,dsi-display-primary:qcom,dsi-phy:0", "/fragment@71/__overlay__/qcom,dsi-display-primary:clocks:0", "/fragment@71/__overlay__/qcom,dsi-display-primary:clocks:8", "/fragment@71/__overlay__/qcom,dsi-display-secondary:qcom,dsi-phy:0", "/fragment@71/__overlay__/qcom,dsi-display-secondary:clocks:0", "/fragment@71/__overlay__/qcom,dsi-display-secondary:clocks:8";
+3087-		mdss_dsi1 = "/fragment@71/__overlay__/qcom,dsi-display-primary:qcom,dsi-ctrl:4", "/fragment@71/__overlay__/qcom,dsi-display-secondary:qcom,dsi-ctrl:4";
+3088-		mdss_dsi0 = "/fragment@71/__overlay__/qcom,dsi-display-primary:qcom,dsi-ctrl:0", "/fragment@71/__overlay__/qcom,dsi-display-secondary:qcom,dsi-ctrl:0";
+3089-		mdss_mdp = "/fragment@41:target:0", "/fragment@42:target:0", "/fragment@43:target:0", "/fragment@44:target:0", "/fragment@45:target:0", "/fragment@46:target:0", "/fragment@47:target:0", "/fragment@48:target:0", "/fragment@49:target:0", "/fragment@50:target:0", "/fragment@51:target:0", "/fragment@52:target:0", "/fragment@53:target:0", "/fragment@54:target:0", "/fragment@55:target:0", "/fragment@56:target:0", "/fragment@57:target:0", "/fragment@58:target:0", "/fragment@59:target:0", "/fragment@60:target:0", "/fragment@61:target:0", "/fragment@62:target:0", "/fragment@63:target:0", "/fragment@64:target:0", "/fragment@65:target:0", "/fragment@66:target:0", "/fragment@67:target:0", "/fragment@68:target:0", "/fragment@69:target:0", "/fragment@71/__overlay__/qcom,dsi-display-primary:qcom,mdp:0", "/fragment@71/__overlay__/qcom,dsi-display-secondary:qcom,mdp:0", "/fragment@74:target:0", "/fragment@75:target:0", "/fragment@78:target:0";
+3090:		tlmm = "/fragment@0:target:0", "/fragment@18/__overlay__:cd-gpios:0", "/fragment@22/__overlay__/nq@28:qcom,sn-irq:0", "/fragment@22/__overlay__/nq@28:qcom,sn-ven:0", "/fragment@22/__overlay__/nq@28:qcom,sn-firm:0", "/fragment@22/__overlay__/nq@28:qcom,sn-clkreq:0", "/fragment@22/__overlay__/nq@28:interrupt-parent:0", "/fragment@30/__overlay__/xiaomi_touch@0:interrupt-parent:0", "/fragment@30/__overlay__/xiaomi_touch@0:goodix,avdd-gpio:0", "/fragment@30/__overlay__/xiaomi_touch@0:goodix,irq-gpio:0", "/fragment@30/__overlay__/xiaomi_touch@0:goodix,reset-gpio:0", "/fragment@31:target:0", "/fragment@32/__overlay__/aw882xx_smartpa@34:irq-gpio:0", "/fragment@32/__overlay__/aw882xx_smartpa@34:reset-gpio:0", "/fragment@32/__overlay__/aw882xx_smartpa@34:spksw-gpio:0", "/fragment@32/__overlay__/aw882xx_smartpa@35:irq-gpio:0", "/fragment@32/__overlay__/aw882xx_smartpa@35:reset-gpio:0", "/fragment@34/__overlay__/fingerprint_goodix:goodix,gpio-reset:0", "/fragment@34/__overlay__/fingerprint_goodix:goodix,gpio-irq:0", "/fragment@40/__overlay__/wl2866d@28:en-gpio:0", "/fragment@46/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_video:qcom,platform-reset-gpio:0", "/fragment@61/__overlay__/qcom,mdss_dsi_l1_38_0c_0a_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@62/__overlay__/qcom,mdss_dsi_l2s_38_0c_0a_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@63/__overlay__/qcom,mdss_dsi_l2s_42_02_0b_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@64/__overlay__/qcom,mdss_dsi_l18_38_0c_0a_prim_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@65/__overlay__/qcom,mdss_dsi_l18_38_0c_0a_sec_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@66/__overlay__/qcom,mdss_dsi_l3s_42_02_0a_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@68/__overlay__/qcom,mdss_dsi_m16t_36_02_0a_dsc_vid:mi,esd-err-irq-gpio:0", "/fragment@69/__overlay__/qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid:mi,esd-err-irq-gpio:0", "/fragment@70:target:0", "/fragment@71/__overlay__/qcom,dsi-display-primary:qcom,platform-te-gpio:0", "/fragment@71/__overlay__/qcom,dsi-display-secondary:qcom,platform-te-gpio:0", "/fragment@72/__overlay__/display_gpio_regulator@1:gpio:0", "/fragment@75/__overlay__/qcom,mdss_dsi_m11a_42_02_0a_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@75/__overlay__/qcom,mdss_dsi_m11a_42_02_0a_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@77/__overlay__/display_panel_vddd:gpio:0", "/fragment@87:target:0";
+3091-		spmi_bus = "/fragment@1:target:0", "/fragment@2:target:0", "/fragment@4:target:0", "/fragment@6:target:0", "/fragment@8:target:0", "/fragment@10:target:0", "/fragment@12:target:0";
+3092-		thermal_zones = "/fragment@3:target:0", "/fragment@5:target:0", "/fragment@7:target:0", "/fragment@9:target:0", "/fragment@11:target:0", "/fragment@13:target:0", "/fragment@15:target:0", "/fragment@28:target:0", "/fragment@38:target:0";
+3093-		soc = "/fragment@14:target:0", "/fragment@16:target:0", "/fragment@29:target:0", "/fragment@34:target:0", "/fragment@71:target:0", "/fragment@72:target:0", "/fragment@76:target:0", "/fragment@77:target:0", "/fragment@80:target:0", "/fragment@85:target:0", "/fragment@88:target:0";
+3094-		modem_lte_dsc = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_lte0:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_lte1:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_lte0:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_lte1:cooling-device:0", "/fragment@15/__overlay__/pm8350c_tz/cooling-maps/pm8350c_lte:cooling-device:0";
+3095-		modem_nr_scg_dsc = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_nr0_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_nr1_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_nr0_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_nr1_scg:cooling-device:0", "/fragment@15/__overlay__/pm8350c_tz/cooling-maps/pm8350c_nr:cooling-device:0";
+3096-		modem_nr_dsc = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_nr0:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_nr1:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_nr0:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_nr1:cooling-device:0";
+3097-		cdsp_sw = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_cdsp0:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl1/cooling-maps/vbat_cdsp1:cooling-device:0", "/fragment@15/__overlay__/pm8350b-bcl-lvl2/cooling-maps/vbat_cdsp2:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_cdsp0:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_cdsp1:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl2/cooling-maps/vph_cdsp2:cooling-device:0", "/fragment@15/__overlay__/pm8350c_tz/cooling-maps/pm8350c_nsp:cooling-device:0";
+3098-		cpu5_pause = "/fragment@15/__overlay__/pm8350b-bcl-lvl0/cooling-maps/vbat_cpu_5:cooling-device:0", "/fragment@15/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_cpu_5:cooling-device:0";
+
+========== dtbo_20.dtb ==========
+2634-		target = <&qupv3_se16_i2c>;
+2635-
+2636-		__overlay__ {
+2637-			#address-cells = <0x01>;
+2638-			#size-cells = <0x00>;
+2639-			status = "ok";
+2640-
+2641-			aw8697_haptic@5A {
+2642:				compatible = "awinic,aw8697_haptic";
+2643-				reg = <0x5a>;
+2644-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2645-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2646-				vib_mode = <0x00>;
+2647-				vib_f0_pre = <0x6a4>;
+2648-				vib_f0_cali_percen = <0x07>;
+2649-				vib_cont_drv_lev = <0x45>;
+2650-				vib_cont_drv_lvl_ov = <0x45>;
+
+========== dtbo_21.dtb ==========
+2634-		target = <&qupv3_se16_i2c>;
+2635-
+2636-		__overlay__ {
+2637-			#address-cells = <0x01>;
+2638-			#size-cells = <0x00>;
+2639-			status = "ok";
+2640-
+2641-			aw8697_haptic@5A {
+2642:				compatible = "awinic,aw8697_haptic";
+2643-				reg = <0x5a>;
+2644-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2645-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2646-				vib_mode = <0x00>;
+2647-				vib_f0_pre = <0x6a4>;
+2648-				vib_f0_cali_percen = <0x07>;
+2649-				vib_cont_drv_lev = <0x45>;
+2650-				vib_cont_drv_lvl_ov = <0x45>;
+
+========== dtbo_22.dtb ==========
+2633-		target = <&qupv3_se16_i2c>;
+2634-
+2635-		__overlay__ {
+2636-			#address-cells = <0x01>;
+2637-			#size-cells = <0x00>;
+2638-			status = "ok";
+2639-
+2640-			aw8697_haptic@5A {
+2641:				compatible = "awinic,aw8697_haptic";
+2642-				reg = <0x5a>;
+2643-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2644-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2645-				vib_mode = <0x00>;
+2646-				vib_f0_pre = <0x6a4>;
+2647-				vib_f0_cali_percen = <0x07>;
+2648-				vib_cont_drv_lev = <0x45>;
+2649-				vib_cont_drv_lvl_ov = <0x45>;
+
+========== dtbo_23.dtb ==========
+2517-		target = <&qupv3_se2_i2c>;
+2518-
+2519-		__overlay__ {
+2520-			#address-cells = <0x01>;
+2521-			#size-cells = <0x00>;
+2522-			status = "ok";
+2523-
+2524-			aw8697_haptic@5A {
+2525:				compatible = "awinic,aw8697_haptic";
+2526-				reg = <0x5a>;
+2527-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2528-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2529-				vib_mode = <0x00>;
+2530-				vib_f0_pre = <0x6a4>;
+2531-				vib_f0_cali_percen = <0x07>;
+2532-				vib_cont_drv_lev = <0x3e>;
+2533-				vib_cont_drv_lvl_ov = <0x3e>;
+
+========== dtbo_28.dtb ==========
+77-						pins = "gpio88";
+78-						drive-strength = <0x02>;
+79-						input-enable;
+80-						bias-pull-up;
+81-					};
+82-				};
+83-			};
+84-
+85:			awinic_gpio_reset: awinic_gpio_reset {
+86-				phandle = <0x2a>;
+87-
+88-				mux {
+89-					pins = "gpio89";
+90-					unction = "gpio";
+91-				};
+92-
+93-				config {
+94-					pins = "gpio89";
+95-					drive-strength = <0x02>;
+96-					bias-disable;
+97-					output-low;
+98-				};
+99-			};
+100-
+101:			awinic_gpio_reset_output_high: awinic_gpio_reset_output_high {
+102-				phandle = <0x2b>;
+103-
+104-				mux {
+105-					pins = "gpio89";
+106-					function = "gpio";
+107-				};
+108-
+109-				config {
+110-					pins = "gpio89";
+111-					drive-strength = <0x02>;
+112-					bias-disable;
+113-					output-high;
+114-				};
+115-			};
+116-
+117:			awinic_gpio_int: awinic_gpio_int {
+118-				phandle = <0x2c>;
+119-
+120-				mux {
+121-					pins = "gpio90";
+122-					function = "gpio";
+123-				};
+124-
+125-				config {
+--
+2279-
+2280-		__overlay__ {
+2281-			#address-cells = <0x01>;
+2282-			#size-cells = <0x00>;
+2283-			clock-frequency = <0x61a80>;
+2284-			status = "ok";
+2285-
+2286-			aw8697_haptic@5A {
+2287:				compatible = "awinic,awinic_haptic";
+2288-				reg = <0x5a>;
+2289-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2290-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2291:				pinctrl-names = "awinic_reset_reset", "awinic_reset_active", "awinic_interrupt_active";
+2292:				pinctrl-0 = <&awinic_gpio_reset>;
+2293:				pinctrl-1 = <&awinic_gpio_reset_output_high>;
+2294:				pinctrl-2 = <&awinic_gpio_int>;
+2295-				aw8697_vib_mode = <0x00>;
+2296-				aw8697_vib_f0_pre = <0x514>;
+2297-				aw8697_vib_f0_cali_percen = <0x07>;
+2298-				aw8697_vib_cont_drv_lev = <0x3c>;
+2299-				aw8697_vib_cont_drv_lvl_ov = <0x3c>;
+2300-				aw8697_vib_cont_td = <0xef>;
+2301-				aw8697_vib_cont_zc_thr = <0x8f8>;
+2302-				aw8697_vib_cont_num_brk = <0x03>;
+--
+3161-		dsi_r66451_amoled_cmd_cphy = "/fragment@48/__overlay__/qcom,mdss_dsi_r66451_fhd_plus_cphy_cmd";
+3162-		dsi_r66451_amoled_video_cphy = "/fragment@47/__overlay__/qcom,mdss_dsi_r66451_fhd_plus_cphy_vid";
+3163-		dsi_r66451_amoled_60hz_video = "/fragment@46/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video";
+3164-		dsi_sharp_qhd_plus_dsc_cmd = "/fragment@45/__overlay__/qcom,mdss_dsi_sharp_qhd_plus_dsc_cmd";
+3165-		cirrus_reset_default_0 = "/fragment@0/__overlay__/cirrus_reset_default_0";
+3166-		cirrus_reset_default_3 = "/fragment@0/__overlay__/cirrus_reset_default_3";
+3167-		cirrus_irq_default_0 = "/fragment@0/__overlay__/cirrus_irq_default/cirrus_irq_default_0";
+3168-		cirrus_irq_default_3 = "/fragment@0/__overlay__/cirrus_irq_default/cirrus_irq_default_3";
+3169:		awinic_gpio_reset = "/fragment@0/__overlay__/awinic_gpio_reset";
+3170:		awinic_gpio_reset_output_high = "/fragment@0/__overlay__/awinic_gpio_reset_output_high";
+3171:		awinic_gpio_int = "/fragment@0/__overlay__/awinic_gpio_int";
+3172-		pmk8350 = "/fragment@1/__overlay__/qcom,pmk8350@0";
+3173-		pmk8350_vadc = "/fragment@1/__overlay__/qcom,pmk8350@0/vadc@3100";
+3174-		pmk8350_adc_tm = "/fragment@1/__overlay__/qcom,pmk8350@0/adc_tm@3400";
+3175-		pmk8350_sdam_1 = "/fragment@1/__overlay__/qcom,pmk8350@0/sdam@7000";
+3176-		pmk8350_sdam_2 = "/fragment@1/__overlay__/qcom,pmk8350@0/sdam@7100";
+3177-		restart_reason = "/fragment@1/__overlay__/qcom,pmk8350@0/sdam@7100/restart@48";
+3178-		hap_cl_brake = "/fragment@1/__overlay__/qcom,pmk8350@0/sdam@7100/cl_brake@7c";
+3179-		pmk8350_sdam_5 = "/fragment@1/__overlay__/qcom,pmk8350@0/sdam@7400";
+
+========== dtbo_35.dtb ==========
+2491-		target = <&qupv3_se16_i2c>;
+2492-
+2493-		__overlay__ {
+2494-			#address-cells = <0x01>;
+2495-			#size-cells = <0x00>;
+2496-			status = "ok";
+2497-
+2498-			aw8697_haptic@5A {
+2499:				compatible = "awinic,aw8697_haptic";
+2500-				reg = <0x5a>;
+2501-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2502-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2503-				vib_mode = <0x00>;
+2504-				vib_f0_pre = <0x6a4>;
+2505-				vib_f0_cali_percen = <0x09>;
+2506-				vib_cont_drv_lev = <0x3f>;
+2507-				vib_cont_drv_lvl_ov = <0x3f>;
+
+========== dtbo_36.dtb ==========
+2491-		target = <&qupv3_se16_i2c>;
+2492-
+2493-		__overlay__ {
+2494-			#address-cells = <0x01>;
+2495-			#size-cells = <0x00>;
+2496-			status = "ok";
+2497-
+2498-			aw8697_haptic@5A {
+2499:				compatible = "awinic,aw8697_haptic";
+2500-				reg = <0x5a>;
+2501-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2502-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2503-				vib_mode = <0x00>;
+2504-				vib_f0_pre = <0x6a4>;
+2505-				vib_f0_cali_percen = <0x09>;
+2506-				vib_cont_drv_lev = <0x3f>;
+2507-				vib_cont_drv_lvl_ov = <0x3f>;
+
+========== dtbo_37.dtb ==========
+2490-		target = <&qupv3_se16_i2c>;
+2491-
+2492-		__overlay__ {
+2493-			#address-cells = <0x01>;
+2494-			#size-cells = <0x00>;
+2495-			status = "ok";
+2496-
+2497-			aw8697_haptic@5A {
+2498:				compatible = "awinic,aw8697_haptic";
+2499-				reg = <0x5a>;
+2500-				reset-gpio = <&tlmm>, <0x59 0x00>;
+2501-				irq-gpio = <&tlmm>, <0x5a 0x00>;
+2502-				vib_mode = <0x00>;
+2503-				vib_f0_pre = <0x6a4>;
+2504-				vib_f0_cali_percen = <0x09>;
+2505-				vib_cont_drv_lev = <0x3f>;
+2506-				vib_cont_drv_lvl_ov = <0x3f>;
+
+========== dtbo_38.dtb ==========
+1839-
+1840-	fragment@25 {
+1841-		target = <&qupv3_se3_i2c>;
+1842-
+1843-		__overlay__ {
+1844-			status = "ok";
+1845-
+1846-			aw2033@45 {
+1847:				compatible = "awinic,aw2033_led";
+1848-				reg = <0x45>;
+1849-				status = "okay";
+1850-
+1851-				aw2033,red {
+1852-					aw2033,name = "red";
+1853-					aw2033,id = <0x00>;
+1854-					aw2033,imax = <0x02>;
+1855-					aw2033,led-current = <0x03>;
+--
+2350-		};
+2351-	};
+2352-
+2353-	__symbols__ {
+2354-		sbu_uart_en_active = "/fragment@99/__overlay__/sbu_uart_en_ctrl/uart_audio_en_active";
+2355-		sbu_uart_en_idle = "/fragment@99/__overlay__/sbu_uart_en_ctrl/uart_audio_en_idle";
+2356-		fsa4480_typec_en_active = "/fragment@99/__overlay__/fsa4480_typec_en_ctrl/fsa4480_typec_en_active";
+2357-		fsa4480_typec_en_idle = "/fragment@99/__overlay__/fsa4480_typec_en_ctrl/fsa4480_typec_en_idle";
+2358:		awinic_gpio_int = "/fragment@99/__overlay__/awinic_gpio_int";
+2359:		awinic_gpio_reset_output_high = "/fragment@99/__overlay__/awinic_gpio_reset_output_high";
+2360:		awinic_gpio_reset = "/fragment@99/__overlay__/awinic_gpio_reset";
+2361:		aw882xx_int_suspend = "/fragment@99/__overlay__/aw882xx_int_suspend";
+2362:		aw882xx_int_active = "/fragment@99/__overlay__/aw882xx_int_active";
+2363-		cdc_pri_mi2s_gpios = "/fragment@95/__overlay__/pri_mi2s_pinctrl";
+2364-		sbu_uart_en = "/fragment@94/__overlay__/msm_cdc_pinctrl@50";
+2365-		clock_audio_rx_mclk2_2x_clk = "/fragment@91/__overlay__/rx_mclk2_2x_clk";
+2366-		clock_audio_wsa2_tx = "/fragment@91/__overlay__/wsa2_core_tx_clk";
+2367-		clock_audio_wsa_tx = "/fragment@91/__overlay__/wsa_core_tx_clk";
+2368-		clock_audio_tx_1 = "/fragment@91/__overlay__/tx_core_clk";
+2369-		clock_audio_rx_tx = "/fragment@91/__overlay__/rx_core_tx_clk";
+2370-		clock_audio_rx_1 = "/fragment@91/__overlay__/rx_core_clk";
+--
+2842-		cpu5_pause = "/fragment@10/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_cpu_5:cooling-device:0";
+2843-		msm_gpu = "/fragment@10/__overlay__/pm8350c-bcl-lvl0/cooling-maps/vph_gpu0:cooling-device:0", "/fragment@10/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_gpu1:cooling-device:0", "/fragment@10/__overlay__/pm8350c-bcl-lvl2/cooling-maps/vph_gpu2:cooling-device:0", "/fragment@10/__overlay__/pm8350c_tz/cooling-maps/pm8350c_gpu:cooling-device:0";
+2844-		cpu_6_7_pause = "/fragment@10/__overlay__/pm8350c-bcl-lvl1/cooling-maps/vph_cpu_6_7:cooling-device:0";
+2845-		CPU4 = "/fragment@10/__overlay__/pm7325_tz/cooling-maps/pm7325_cpu4_freq:cooling-device:0";
+2846-		CPU7 = "/fragment@10/__overlay__/pm7325_tz/cooling-maps/pm7325_cpu7_freq:cooling-device:0";
+2847-		APC1_pause = "/fragment@10/__overlay__/pm7325_tz/cooling-maps/pm7325_apc1:cooling-device:0";
+2848-		qupv3_se0_i2c = "/fragment@12:target:0";
+2849-		qupv3_se9_i2c = "/fragment@13:target:0";
+2850:		tlmm = "/fragment@13/__overlay__/nq@28:qcom,sn-irq:0", "/fragment@13/__overlay__/nq@28:qcom,sn-ven:0", "/fragment@13/__overlay__/nq@28:qcom,sn-firm:0", "/fragment@13/__overlay__/nq@28:qcom,sn-clkreq:0", "/fragment@13/__overlay__/nq@28:interrupt-parent:0", "/fragment@22/__overlay__/synaptics_tcm@0:interrupt-parent:0", "/fragment@22/__overlay__/synaptics_tcm@0:synaptics,irq-gpio:0", "/fragment@22/__overlay__/synaptics_tcm@0:synaptics,reset-gpio:0", "/fragment@23:target:0", "/fragment@26/__overlay__/fingerprint_goodix:goodix,gpio-reset:0", "/fragment@26/__overlay__/fingerprint_goodix:goodix,gpio-irq:0", "/fragment@30:target:0", "/fragment@31/__overlay__/ln8000-charger@51:interrupt-parent:0", "/fragment@32/__overlay__/ln8000-charger@51:interrupt-parent:0", "/fragment@33:target:0", "/fragment@34/__overlay__/rt1711h@4e:rt1711pd,intr_gpio:0", "/fragment@37:target:0", "/fragment@39/__overlay__/bq25890@6A:interrupt-parent:0", "/fragment@39/__overlay__/bq25890@6A:intr-gpio:0", "/fragment@39/__overlay__/bq25890@6A:otg-gpio:0", "/fragment@41/__overlay__/xm_battmngr:vbus_ctrl_gpio:0", "/fragment@42/__overlay__/qcom,mdss_dsi_nt36672e_dsc_fhd_plus_60hz_video:qcom,platform-reset-gpio:0", "/fragment@44/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_video:qcom,platform-te-gpio:0", "/fragment@44/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_video:qcom,platform-reset-gpio:0", "/fragment@49/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video:qcom,platform-reset-gpio:0", "/fragment@49/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_video:qcom,platform-sec-reset-gpio:0", "/fragment@52/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_144_video:qcom,platform-reset-gpio:0", "/fragment@53/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_120_video:qcom,platform-reset-gpio:0", "/fragment@54/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_90hz_video:qcom,platform-reset-gpio:0", "/fragment@55/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_60_video:qcom,platform-reset-gpio:0", "/fragment@56/__overlay__/qcom,mdss_dsi_nt36672e_fhd_plus_cphy_144hz_video:qcom,platform-reset-gpio:0", "/fragment@58/__overlay__/qcom,mdss_dsi_sim_video:qcom,platform-reset-gpio:0", "/fragment@60/__overlay__/qcom,mdss_dsi_dual_sim_video:qcom,platform-reset-gpio:0", "/fragment@64/__overlay__/qcom,mdss_dsi_sharp_qhd_plus_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@66/__overlay__/qcom,mdss_dsi_sharp_qsync_wqhd_cmd:qcom,platform-reset-gpio:0", "/fragment@67/__overlay__/qcom,mdss_dsi_sharp_qsync_wqhd_video:qcom,platform-reset-gpio:0", "/fragment@68/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_cmd:qcom,platform-reset-gpio:0", "/fragment@68/__overlay__/qcom,mdss_dsi_visionox_r66451_fhd_plus_60hz_cmd:qcom,platform-sec-reset-gpio:0", "/fragment@69/__overlay__/qcom,mdss_dsi_l9s_42_02_0a_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@69/__overlay__/qcom,mdss_dsi_l9s_42_02_0a_mp_amoled_dsc_cmd:qcom,platform-te-gpio:0", "/fragment@69/__overlay__/qcom,mdss_dsi_l9s_42_02_0a_mp_amoled_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@70/__overlay__/qcom,mdss_dsi_l9s_36_02_0b_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@70/__overlay__/qcom,mdss_dsi_l9s_36_02_0b_mp_amoled_dsc_cmd:qcom,platform-te-gpio:0", "/fragment@70/__overlay__/qcom,mdss_dsi_l9s_36_02_0b_mp_amoled_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@71/__overlay__/qcom,mdss_dsi_l9s_42_02_0c_mp_amoled_dsc_cmd:mi,esd-err-irq-gpio:0", "/fragment@71/__overlay__/qcom,mdss_dsi_l9s_42_02_0c_mp_amoled_dsc_cmd:qcom,platform-te-gpio:0", "/fragment@71/__overlay__/qcom,mdss_dsi_l9s_42_02_0c_mp_amoled_dsc_cmd:qcom,platform-reset-gpio:0", "/fragment@72:target:0", "/fragment@73/__overlay__/qcom,dsi-display-primary:qcom,platform-te-gpio:0", "/fragment@73/__overlay__/qcom,dsi-display-secondary:qcom,platform-te-gpio:0", "/fragment@74/__overlay__/display_gpio_regulator@1:gpio:0", "/fragment@74/__overlay__/display_gpio_regulator@2:gpio:0", "/fragment@81:target:0", "/fragment@82/__overlay__/gpio-regulator@0:gpio:0", "/fragment@82/__overlay__/gpio-regulator@1:gpio:0", "/fragment@82/__overlay__/gpio-regulator@2:gpio:0", "/fragment@82/__overlay__/gpio-regulator@3:gpio:0", "/fragment@82/__overlay__/gpio-regulator@4:gpio:0", "/fragment@83/__overlay__/qcom,camera-flash@6:gpios:0", "/fragment@84/__overlay__/qcom,camera-flash@7:gpios:0", "/fragment@85/__overlay__/qcom,eeprom0:gpios:0", "/fragment@85/__overlay__/qcom,eeprom0:gpios:12", "/fragment@85/__overlay__/qcom,eeprom1:gpios:0", "/fragment@85/__overlay__/qcom,eeprom1:gpios:12", "/fragment@85/__overlay__/qcom,cam-sensor0:gpios:0", "/fragment@85/__overlay__/qcom,cam-sensor0:gpios:12", "/fragment@85/__overlay__/qcom,cam-sensor1:gpios:0", "/fragment@85/__overlay__/qcom,cam-sensor1:gpios:12", "/fragment@86/__overlay__/qcom,eeprom2:gpios:0", "/fragment@86/__overlay__/qcom,eeprom2:gpios:12", "/fragment@86/__overlay__/qcom,eeprom3:gpios:0", "/fragment@86/__overlay__/qcom,eeprom3:gpios:12", "/fragment@86/__overlay__/qcom,eeprom4:gpios:0", "/fragment@86/__overlay__/qcom,eeprom4:gpios:12", "/fragment@86/__overlay__/qcom,cam-sensor2:gpios:0", "/fragment@86/__overlay__/qcom,cam-sensor2:gpios:12", "/fragment@86/__overlay__/qcom,cam-sensor3:gpios:0", "/fragment@86/__overlay__/qcom,cam-sensor3:gpios:12", "/fragment@86/__overlay__/qcom,cam-sensor4:gpios:0", "/fragment@86/__overlay__/qcom,cam-sensor4:gpios:12", "/fragment@96/__overlay__/aw882xx_smartpa@35:irq-gpio:0", "/fragment@97/__overlay__/awinic_haptic@58:reset-gpio:0", "/fragment@97/__overlay__/awinic_haptic@58:irq-gpio:0", "/fragment@98/__overlay__:fsatypec-gpios:0", "/fragment@99:target:0";
+2851-		L18B = "/fragment@13/__overlay__/nq@28:qcom,sn-vdd-1p8-supply:0", "/fragment@83/__overlay__/qcom,camera-flash@6:cam_vio-supply:0", "/fragment@84/__overlay__/qcom,camera-flash@7:cam_vio-supply:0", "/fragment@88/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@88/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@88/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0", "/fragment@88/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0", "/fragment@88/__overlay__/wcd937x-codec:cdc-vdd-rxtx-supply:0", "/fragment@88/__overlay__/wcd937x-codec:cdc-vddpx-supply:0", "/fragment@88/__overlay__/wcd938x-codec:cdc-vdd-rxtx-supply:0", "/fragment@88/__overlay__/wcd938x-codec:cdc-vddio-supply:0";
+2852-		nfc_int_active = "/fragment@13/__overlay__/nq@28:pinctrl-0:0";
+2853-		nfc_enable_active = "/fragment@13/__overlay__/nq@28:pinctrl-0:4";
+2854-		nfc_int_suspend = "/fragment@13/__overlay__/nq@28:pinctrl-1:0";
+2855-		nfc_enable_suspend = "/fragment@13/__overlay__/nq@28:pinctrl-1:4";
+2856-		sdhc_2 = "/fragment@14:target:0";
+2857-		ufsphy_mem = "/fragment@15:target:0";
+2858-		L10C = "/fragment@15/__overlay__:vdda-phy-supply:0";
+--
+3923-				};
+3924-			};
+3925-		};
+3926-
+3927-		fragment@96 {
+3928-
+3929-			__overlay__ {
+3930-
+3931:				aw882xx_smartpa@35 {
+3932-					pinctrl-1 = <0x00>;
+3933-					pinctrl-0 = <0x00>;
+3934-				};
+3935-			};
+3936-		};
+3937-
+3938-		fragment@97 {
+3939-
+3940-			__overlay__ {
+3941-
+3942:				awinic_haptic@58 {
+3943-					pinctrl-2 = <0x00>;
+3944-					pinctrl-1 = <0x00>;
+3945-					pinctrl-0 = <0x00>;
+3946-				};
+3947-			};
+3948-		};
+3949-
+3950-		fragment@98 {
+--
+12987-	};
+12988-
+12989-	fragment@96 {
+12990-		target = <&qupv3_se13_i2c>;
+12991-
+12992-		__overlay__ {
+12993-			status = "ok";
+12994-
+12995:			aw882xx_smartpa@35 {
+12996-				status = "ok";
+12997-				aw-cali-mode = "aw_none";
+12998-				sound-channel = <0x00>;
+12999-				dc-flag = <0x00>;
+13000:				pinctrl-1 = <&aw882xx_int_suspend>;
+13001:				pinctrl-0 = <&aw882xx_int_active>;
+13002-				pinctrl-names = "default", "sleep";
+13003-				irq-gpio = <&tlmm>, <0x99 0x2008>;
+13004-				reg = <0x35>;
+13005:				compatible = "awinic,aw882xx_smartpa";
+13006-			};
+13007-		};
+13008-	};
+13009-
+13010-	fragment@97 {
+13011-		target = <&qupv3_se1_i2c>;
+13012-
+13013-		__overlay__ {
+13014-			status = "ok";
+13015-
+13016:			awinic_haptic@58 {
+13017-				status = "okay";
+13018-				vib_rtp_time = <0x14 0x14 0x14 0x14 0x28 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x14 0x5dfa 0x2d00 0x39b2 0x9d95 0x562c 0x4169 0x3b3e 0x295e 0x436c 0x421b 0x3e80 0x26c0 0x3854 0x2ee0 0x4650 0x1eb4 0x4bc8 0x3138 0x7cf8 0x4895 0x758d 0x9b9c 0x4c2c 0x2152 0x25dc 0x7d0 0x41b4 0x495e 0x378f 0x40a 0x489 0x830 0x36a 0x646 0x31b 0x6fc 0x35b 0x4ec 0x684 0x8ce 0x73c 0x1406 0x78b 0x4b4 0x37a 0x70b 0x71e 0x52d 0xa2f 0x3f7 0x37a 0xd0 0x2a4 0x2a7 0x352 0x165 0x17c 0x474 0x1c9 0x498 0x578 0x148 0x5dc 0x64 0x96 0x64 0x155 0x64 0xf9 0x2c0 0x64 0x3e8 0x1df 0x64 0x01 0x441 0x01 0x837 0x5a8d 0x01 0x26c 0x64 0x1d2 0xb2 0x01 0x64 0x311 0x7c 0x8c 0x19e 0x61 0x27 0x1ce 0xa5 0x98 0x127 0x01 0x40 0xff8 0x3c5 0x3a3 0x134 0xe00 0x11e7 0x10c1 0x64 0x46 0x01 0x678 0x59 0x38 0x4c 0x38 0x33 0x2a9 0x01 0x24 0x01 0x01 0x53 0x81 0xd8 0x57 0x80 0xd7 0xe3 0x216 0x138 0x5a 0x12b 0x455 0x2ae 0x18b 0x2904 0x1610 0x1a34 0x26a 0x2ed 0x2bd 0x32e 0xa32 0xc8 0xc8 0x12c 0xc8 0xc8 0x12c 0xc8 0xc8 0x12c 0x204 0x11e 0xc8 0xc8 0xc8 0x190 0x4b0 0xc8 0x190 0xc8 0xc8 0x15e 0xc8 0x190 0xfa 0x12c 0xc8 0xfa 0xc8 0x12c 0x258 0x5aa0 0x01 0x01 0x01 0x01 0x01 0x01 0x01>;
+13019-				vib_effect_max = <0xc1>;
+13020-				vib_effect_id_boundary = <0x0a>;
+13021-				aw8622x_vib_prctmode = <0x2d 0x3e 0x3f>;
+13022-				aw8622x_vib_d2s_gain = <0x05>;
+13023-				aw8622x_vib_sine_array = <0x05 0xb2 0xff 0xef>;
+13024-				aw8622x_vib_cont_track_margin = <0x12>;
+--
+13052-				aw8624_vib_f0_coeff = <0x104>;
+13053-				aw8624_vib_cont_num_brk = <0x03>;
+13054-				aw8624_vib_cont_zc_thr = <0x8f8>;
+13055-				aw8624_vib_cont_td = <0xf06c>;
+13056-				aw8624_vib_cont_drv_lvl_ov = <0x9b>;
+13057-				aw8624_vib_cont_drv_lev = <0x6a>;
+13058-				aw8624_vib_f0_cali_percen = <0x07>;
+13059-				aw8624_vib_f0_pre = <0x802>;
+13060:				pinctrl-2 = <&awinic_gpio_int>;
+13061:				pinctrl-1 = <&awinic_gpio_reset_output_high>;
+13062:				pinctrl-0 = <&awinic_gpio_reset>;
+13063:				pinctrl-names = "awinic_reset_reset", "awinic_reset_active", "awinic_interrupt_active";
+13064-				irq-gpio = <&tlmm>, <0x0a 0x00>;
+13065-				reset-gpio = <&tlmm>, <0x92 0x00>;
+13066-				aw8622x_i2c_addr = <0x58>;
+13067-				reg = <0x5a>;
+13068:				compatible = "awinic,awinic_haptic";
+13069-
+13070-				wf_0 {
+13071-					qcom,wf-play-rate-us = <0x4e20>;
+13072-					qcom,wf-brake-pattern = <0x2010000>;
+13073-					qcom,wf-pattern = [3e 3e];
+13074-					qcom,wf-vmax-mv = <0xe10>;
+13075-					qcom,effect-id = <0x00>;
+13076-				};
+--
+13161-		};
+13162-	};
+13163-
+13164-	fragment@99 {
+13165-		target = <&tlmm>;
+13166-
+13167-		__overlay__ {
+13168-
+13169:			aw882xx_int_active: aw882xx_int_active {
+13170-				phandle = <0x10d>;
+13171-
+13172-				mux {
+13173-					function = "gpio";
+13174-					pins = "gpio153";
+13175-				};
+13176-
+13177-				config {
+13178-					input-enable;
+13179-					bias-pull-up;
+13180-					drive-strength = <0x02>;
+13181-					pins = "gpio153";
+13182-				};
+13183-			};
+13184-
+13185:			aw882xx_int_suspend: aw882xx_int_suspend {
+13186-				phandle = <0x10e>;
+13187-
+13188-				mux {
+13189-					function = "gpio";
+13190-					pins = "gpio153";
+13191-				};
+13192-
+13193-				config {
+13194-					input-enable;
+13195-					bias-pull-up;
+13196-					drive-strength = <0x02>;
+13197-					pins = "gpio153";
+13198-				};
+13199-			};
+13200-
+13201:			awinic_gpio_reset: awinic_gpio_reset {
+13202-				phandle = <0x10f>;
+13203-
+13204-				mux {
+13205-					function = "gpio";
+13206-					pins = "gpio146";
+13207-				};
+13208-
+13209-				config {
+13210-					output-low;
+13211-					bias-disable;
+13212-					drive-strength = <0x02>;
+13213-					pins = "gpio146";
+13214-				};
+13215-			};
+13216-
+13217:			awinic_gpio_reset_output_high: awinic_gpio_reset_output_high {
+13218-				phandle = <0x110>;
+13219-
+13220-				mux {
+13221-					function = "gpio";
+13222-					pins = "gpio146";
+13223-				};
+13224-
+13225-				config {
+13226-					output-high;
+13227-					bias-disable;
+13228-					drive-strength = <0x02>;
+13229-					pins = "gpio146";
+13230-				};
+13231-			};
+13232-
+13233:			awinic_gpio_int: awinic_gpio_int {
+13234-				phandle = <0x111>;
+13235-
+13236-				mux {
+13237-					function = "gpio";
+13238-					pins = "gpio10";
+13239-				};
+13240-
+13241-				config {
+
+========== dtbo_39.dtb ==========
+1839-
+1840-	fragment@25 {
+1841-		target = <&qupv3_se3_i2c>;
+1842-
+1843-		__overlay__ {
+1844-			status = "ok";
+1845-
+1846-			aw2033@45 {
+1847:				compatible = "awinic,aw2033_led";
+1848-				reg = <0x45>;
+1849-				status = "okay";
+1850-
+1851-				aw2033,red {
+1852-					aw2033,name = "red";
+1853-					aw2033,id = <0x00>;
+1854-					aw2033,imax = <0x02>;
+1855-					aw2033,led-current = <0x03>;
