@@ -1,0 +1,731 @@
+
+aw882xx_dlkm.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000001365c <aw882xx_init>:
+   14800: f900012a     	str	x10, [x9]
+   14804: b25043e9     	mov	x9, #-0xffffffffffff    // =-281474976710655
+   14808: d280622a     	mov	x10, #0x311             // =785
+   1480c: f2d69889     	movk	x9, #0xb4c4, lsl #32
+   14810: f2c0022a     	movk	x10, #0x11, lsl #32
+   14814: a915aa89     	stp	x9, x10, [x20, #0x158]
+   14818: d2800cca     	mov	x10, #0x66              // =102
+   1481c: 91063289     	add	x9, x20, #0x18c
+   14820: f2d7ffea     	movk	x10, #0xbfff, lsl #32
+   14824: f2ffffea     	movk	x10, #0xffff, lsl #48
+   14828: f900012a     	str	x10, [x9]
+   1482c: 91065289     	add	x9, x20, #0x194
+   14830: d2c8000a     	mov	x10, #0x400000000000    // =70368744177664
+   14834: f900012a     	str	x10, [x9]
+   14838: 52800249     	mov	w9, #0x12               // =18
+   1483c: b25c6fea     	mov	x10, #-0x1000000000     // =-68719476736
+   14840: b9019e89     	str	w9, [x20, #0x19c]
+   14844: 52807fe9     	mov	w9, #0x3ff              // =1023
+   14848: f28000aa     	movk	x10, #0x5
+   1484c: b901a689     	str	w9, [x20, #0x1a4]
+   14850: 5282f129     	mov	w9, #0x1789             // =6025
+   14854: b901a289     	str	w9, [x20, #0x1a0]
+   14858: 52800269     	mov	w9, #0x13               // =19
+   1485c: b901aa89     	str	w9, [x20, #0x1a8]
+   14860: 529f8009     	mov	w9, #0xfc00             // =64512
+   14864: b901b289     	str	w9, [x20, #0x1b0]
+   14868: 12804009     	mov	w9, #-0x201             // =-513
+   1486c: b901ae89     	str	w9, [x20, #0x1ac]
+   14870: 9106d289     	add	x9, x20, #0x1b4
+   14874: f900012a     	str	x10, [x9]
+   14878: d28000aa     	mov	x10, #0x5               // =5
+   1487c: 9106f289     	add	x9, x20, #0x1bc
+   14880: f2c007ea     	movk	x10, #0x3f, lsl #32
+   14884: f2ffffea     	movk	x10, #0xffff, lsl #48
+   14888: f900012a     	str	x10, [x9]
+   1488c: 528000c9     	mov	w9, #0x6                // =6
+   14890: b901c689     	str	w9, [x20, #0x1c4]
+   14894: 52805a09     	mov	w9, #0x2d0              // =720
+   14898: b901ce89     	str	w9, [x20, #0x1cc]
+   1489c: d2cab548     	mov	x8, #0x55aa00000000     // =94188632801280
+   148a0: f9018688     	str	x8, [x20, #0x308]
+   148a4: 140000dc     	b	0x14c14 <aw882xx_init+0x15b8>
+   148a8: f9402288     	ldr	x8, [x20, #0x40]
+   148ac: b900129f     	str	wzr, [x20, #0x10]
+   148b0: 71001edf     	cmp	w22, #0x7
+   148b4: f9403901     	ldr	x1, [x8, #0x70]
+   148b8: 540018c0     	b.eq	0x14bd0 <aw882xx_init+0x1574>
+   148bc: 71001ebf     	cmp	w21, #0x7
+   148c0: 54001881     	b.ne	0x14bd0 <aw882xx_init+0x1574>
+   148c4: b5000041     	cbnz	x1, 0x148cc <aw882xx_init+0x1270>
+   148c8: f9400101     	ldr	x1, [x8]
+   148cc: 90000000     	adrp	x0, 0x14000 <aw882xx_init+0x9a4>
+		00000000000148cc:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x5a2f
+   148d0: 91000000     	add	x0, x0, #0x0
+		00000000000148d0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x5a2f
+   148d4: 140000c3     	b	0x14be0 <aw882xx_init+0x1584>
+   148d8: f9403274     	ldr	x20, [x19, #0x60]
+   148dc: 528c45c9     	mov	w9, #0x622e             // =25134
+   148e0: 90000008     	adrp	x8, 0x14000 <aw882xx_init+0x9a4>
+		00000000000148e0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xf47
+   148e4: 91000108     	add	x8, x8, #0x0
+		00000000000148e4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xf47
+   148e8: 72adcd29     	movk	w9, #0x6e69, lsl #16
+   148ec: f940010a     	ldr	x10, [x8]
+   148f0: b9006a89     	str	w9, [x20, #0x68]
+   148f4: a940a109     	ldp	x9, x8, [x8, #0x8]
+   148f8: f807a29f     	stur	xzr, [x20, #0x7a]
+   148fc: f807429f     	stur	xzr, [x20, #0x74]
+   14900: f806c29f     	stur	xzr, [x20, #0x6c]
+   14904: f9003288     	str	x8, [x20, #0x60]
+   14908: d2c00608     	mov	x8, #0x3000000000       // =206158430208
+   1490c: a905268a     	stp	x10, x9, [x20, #0x50]
+   14910: 90000009     	adrp	x9, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014910:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x19104
+   14914: 91000129     	add	x9, x9, #0x0
+		0000000000014914:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x19104
+   14918: f900f29f     	str	xzr, [x20, #0x1e0]
+   1491c: b901d29f     	str	wzr, [x20, #0x1d0]
+   14920: f802c288     	stur	x8, [x20, #0x2c]
+   14924: b900129f     	str	wzr, [x20, #0x10]
+   14928: b9001a9f     	str	wzr, [x20, #0x18]
+   1492c: b9000295     	str	w21, [x20]
+   14930: 90000015     	adrp	x21, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014930:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x18f14
+   14934: 910002b5     	add	x21, x21, #0x0
+		0000000000014934:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x18f14
+   14938: f9004693     	str	x19, [x20, #0x88]
+   1493c: f9402268     	ldr	x8, [x19, #0x40]
+   14940: f9002288     	str	x8, [x20, #0x40]
+   14944: f9401e68     	ldr	x8, [x19, #0x38]
+   14948: f901e289     	str	x9, [x20, #0x3c0]
+   1494c: 90000009     	adrp	x9, 0x14000 <aw882xx_init+0x9a4>
+		000000000001494c:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x18f10
+   14950: 91000129     	add	x9, x9, #0x0
+		0000000000014950:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x18f10
+   14954: f901b695     	str	x21, [x20, #0x368]
+   14958: f901ba89     	str	x9, [x20, #0x370]
+   1495c: 90000009     	adrp	x9, 0x14000 <aw882xx_init+0x9a4>
+		000000000001495c:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x190a4
+   14960: 91000129     	add	x9, x9, #0x0
+		0000000000014960:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x190a4
+   14964: f901be89     	str	x9, [x20, #0x378]
+   14968: 90000009     	adrp	x9, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014968:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x18ef4
+   1496c: 91000129     	add	x9, x9, #0x0
+		000000000001496c:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x18ef4
+   14970: 91004129     	add	x9, x9, #0x10
+   14974: f9002688     	str	x8, [x20, #0x48]
+   14978: 90000008     	adrp	x8, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014978:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x19110
+   1497c: 91000108     	add	x8, x8, #0x0
+		000000000001497c:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x19110
+   14980: f901c689     	str	x9, [x20, #0x388]
+   14984: 90000009     	adrp	x9, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014984:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x18f54
+   14988: 91000129     	add	x9, x9, #0x0
+		0000000000014988:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x18f54
+   1498c: f901da88     	str	x8, [x20, #0x3b0]
+   14990: 90000008     	adrp	x8, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014990:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x190e0
+   14994: 91000108     	add	x8, x8, #0x0
+		0000000000014994:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x190e0
+   14998: 91004129     	add	x9, x9, #0x10
+   1499c: b901c69f     	str	wzr, [x20, #0x1c4]
+   149a0: f901c289     	str	x9, [x20, #0x380]
+   149a4: 90000009     	adrp	x9, 0x14000 <aw882xx_init+0x9a4>
+		00000000000149a4:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x18ed8
+   149a8: 91000129     	add	x9, x9, #0x0
+		00000000000149a8:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x18ed8
+   149ac: f901de88     	str	x8, [x20, #0x3b8]
+   149b0: 91004129     	add	x9, x9, #0x10
+   149b4: 91006108     	add	x8, x8, #0x18
+   149b8: f901ca89     	str	x9, [x20, #0x390]
+   149bc: 90000009     	adrp	x9, 0x14000 <aw882xx_init+0x9a4>
+		00000000000149bc:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x190a8
+   149c0: 91000129     	add	x9, x9, #0x0
+		00000000000149c0:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x190a8
+   149c4: f901d688     	str	x8, [x20, #0x3a8]
+   149c8: 90000008     	adrp	x8, 0x14000 <aw882xx_init+0x9a4>
+		00000000000149c8:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x18ebc
+   149cc: 91000108     	add	x8, x8, #0x0
+		00000000000149cc:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x18ebc
+   149d0: 9100812a     	add	x10, x9, #0x20
+   149d4: 91009129     	add	x9, x9, #0x24
+   149d8: 91004108     	add	x8, x8, #0x10
+   149dc: f901ce89     	str	x9, [x20, #0x398]
+   149e0: d29de7e9     	mov	x9, #0xef3f             // =61247
+   149e4: f901e688     	str	x8, [x20, #0x3c8]
+   149e8: d2800068     	mov	x8, #0x3                // =3
+   149ec: f2dde7e9     	movk	x9, #0xef3f, lsl #32
+   149f0: f2c00048     	movk	x8, #0x2, lsl #32
+   149f4: f901d28a     	str	x10, [x20, #0x3a0]
+   149f8: d2c0100a     	mov	x10, #0x8000000000      // =549755813888
+   149fc: a9092688     	stp	x8, x9, [x20, #0x90]
+   14a00: b25f7be8     	mov	x8, #-0x200000000       // =-8589934592
+   14a04: 52800029     	mov	w9, #0x1                // =1
+   14a08: f2800088     	movk	x8, #0x4
+   14a0c: a90b2688     	stp	x8, x9, [x20, #0xb0]
+   14a10: b21e77e8     	mov	x8, #-0x300000004       // =-12884901892
+   14a14: 52800049     	mov	w9, #0x2                // =2
+   14a18: d27d7508     	eor	x8, x8, #0x1fffffff8
+   14a1c: a90c2688     	stp	x8, x9, [x20, #0xc0]
+   14a20: d2800088     	mov	x8, #0x4                // =4
+   14a24: 52802009     	mov	w9, #0x100              // =256
+   14a28: f2dfdfe8     	movk	x8, #0xfeff, lsl #32
+   14a2c: f2ffffe8     	movk	x8, #0xffff, lsl #48
+   14a30: a90d2688     	stp	x8, x9, [x20, #0xd0]
+   14a34: d2800089     	mov	x9, #0x4                // =4
+   14a38: 52801fe8     	mov	w8, #0xff               // =255
+   14a3c: f2dfefe9     	movk	x9, #0xff7f, lsl #32
+   14a40: b900e288     	str	w8, [x20, #0xe0]
+   14a44: f2ffffe9     	movk	x9, #0xffff, lsl #48
+   14a48: b9014e88     	str	w8, [x20, #0x14c]
+   14a4c: a90a2a89     	stp	x9, x10, [x20, #0xa0]
+   14a50: d28000c9     	mov	x9, #0x6                // =6
+   14a54: 5288000a     	mov	w10, #0x4000            // =16384
+   14a58: f2d7ffe9     	movk	x9, #0xbfff, lsl #32
+   14a5c: b9012a88     	str	w8, [x20, #0x128]
+   14a60: f2ffffe9     	movk	x9, #0xffff, lsl #48
+   14a64: b9010688     	str	w8, [x20, #0x104]
+   14a68: a90f2a89     	stp	x9, x10, [x20, #0xf0]
+   14a6c: b25043e9     	mov	x9, #-0xffffffffffff    // =-281474976710655
+   14a70: d280422a     	mov	x10, #0x211             // =529
+   14a74: f2d69889     	movk	x9, #0xb4c4, lsl #32
+   14a78: f2c0022a     	movk	x10, #0x11, lsl #32
+   14a7c: b9035688     	str	w8, [x20, #0x354]
+   14a80: a915aa89     	stp	x9, x10, [x20, #0x158]
+   14a84: d28000ca     	mov	x10, #0x6               // =6
+   14a88: 910c9289     	add	x9, x20, #0x324
+   14a8c: f2de7fea     	movk	x10, #0xf3ff, lsl #32
+   14a90: f2ffffea     	movk	x10, #0xffff, lsl #48
+   14a94: f900012a     	str	x10, [x9]
+   14a98: d280800a     	mov	x10, #0x400             // =1024
+   14a9c: 910cb289     	add	x9, x20, #0x32c
+   14aa0: f2c1000a     	movk	x10, #0x800, lsl #32
+   14aa4: f900012a     	str	x10, [x9]
+   14aa8: d28000aa     	mov	x10, #0x5               // =5
+   14aac: 910cd289     	add	x9, x20, #0x334
+   14ab0: f2dffdea     	movk	x10, #0xffef, lsl #32
+   14ab4: f2ffffea     	movk	x10, #0xffff, lsl #48
+   14ab8: f900012a     	str	x10, [x9]
+   14abc: 910cf289     	add	x9, x20, #0x33c
+   14ac0: d2c0020a     	mov	x10, #0x1000000000      // =68719476736
+   14ac4: f900012a     	str	x10, [x9]
+   14ac8: d280042a     	mov	x10, #0x21              // =33
+   14acc: 91067289     	add	x9, x20, #0x19c
+   14ad0: f2c2f12a     	movk	x10, #0x1789, lsl #32
+   14ad4: f900012a     	str	x10, [x9]
+   14ad8: d2807fea     	mov	x10, #0x3ff             // =1023
+   14adc: 91069289     	add	x9, x20, #0x1a4
+   14ae0: f2c0044a     	movk	x10, #0x22, lsl #32
+   14ae4: f900012a     	str	x10, [x9]
+   14ae8: b21657ea     	mov	x10, #-0x3ff00000400    // =-4393751544832
+   14aec: 9106b289     	add	x9, x20, #0x1ac
+   14af0: d250614a     	eor	x10, x10, #0xffff0000000001ff
+   14af4: f900012a     	str	x10, [x9]
+   14af8: d2800c2a     	mov	x10, #0x61              // =97
+   14afc: 9106d289     	add	x9, x20, #0x1b4
+   14b00: f2c1ffea     	movk	x10, #0xfff, lsl #32
+   14b04: f2ffffea     	movk	x10, #0xffff, lsl #48
+   14b08: f900012a     	str	x10, [x9]
+   14b0c: b25657ea     	mov	x10, #-0x40000000000    // =-4398046511104
+   14b10: 9106f289     	add	x9, x20, #0x1bc
+   14b14: f28000aa     	movk	x10, #0x5
+   14b18: f900012a     	str	x10, [x9]
+   14b1c: d2800a4a     	mov	x10, #0x52              // =82
+   14b20: 52805a09     	mov	w9, #0x2d0              // =720
+   14b24: f2dfff6a     	movk	x10, #0xfffb, lsl #32
+   14b28: b901ce89     	str	w9, [x20, #0x1cc]
+   14b2c: 91063289     	add	x9, x20, #0x18c
+   14b30: f2ffffea     	movk	x10, #0xffff, lsl #48
+   14b34: f900012a     	str	x10, [x9]
+   14b38: 91065289     	add	x9, x20, #0x194
+   14b3c: d2c0008a     	mov	x10, #0x400000000       // =17179869184
+   14b40: f900012a     	str	x10, [x9]
+   14b44: d280078a     	mov	x10, #0x3c              // =60
+   14b48: 910d1289     	add	x9, x20, #0x344
+   14b4c: f2dffdea     	movk	x10, #0xffef, lsl #32
+   14b50: f2ffffea     	movk	x10, #0xffff, lsl #48
+   14b54: f900012a     	str	x10, [x9]
+   14b58: 910d3289     	add	x9, x20, #0x34c
+   14b5c: 5280020a     	mov	w10, #0x10              // =16
+   14b60: f900012a     	str	x10, [x9]
+   14b64: d2cab549     	mov	x9, #0x55aa00000000     // =94188632801280
+   14b68: f9018689     	str	x9, [x20, #0x308]
+   14b6c: 5280fa00     	mov	w0, #0x7d0              // =2000
+   14b70: 5280fb41     	mov	w1, #0x7da              // =2010
+   14b74: 94000000     	bl	0x14b74 <aw882xx_init+0x1518>
+		0000000000014b74:  R_AARCH64_CALL26	usleep_range
+   14b78: f941b688     	ldr	x8, [x20, #0x368]
+   14b7c: eb15011f     	cmp	x8, x21
+   14b80: 540007c1     	b.ne	0x14c78 <aw882xx_init+0x161c>
+   14b84: aa1403e0     	mov	x0, x20
+   14b88: 52800e61     	mov	w1, #0x73               // =115
+   14b8c: 5283a802     	mov	w2, #0x1d40             // =7488
+   14b90: d63f0100     	blr	x8
+   14b94: 52817700     	mov	w0, #0xbb8              // =3000
+   14b98: 52817841     	mov	w1, #0xbc2              // =3010
+   14b9c: 94000000     	bl	0x14b9c <aw882xx_init+0x1540>
+		0000000000014b9c:  R_AARCH64_CALL26	usleep_range
+   14ba0: 1400001d     	b	0x14c14 <aw882xx_init+0x15b8>
+   14ba4: f9402268     	ldr	x8, [x19, #0x40]
+   14ba8: f9403901     	ldr	x1, [x8, #0x70]
+   14bac: b5000041     	cbnz	x1, 0x14bb4 <aw882xx_init+0x1558>
+   14bb0: f9400101     	ldr	x1, [x8]
+   14bb4: 90000000     	adrp	x0, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014bb4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x31e8
+   14bb8: 91000000     	add	x0, x0, #0x0
+		0000000000014bb8:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x31e8
+   14bbc: 90000002     	adrp	x2, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014bbc:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1ced
+   14bc0: 91000042     	add	x2, x2, #0x0
+		0000000000014bc0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1ced
+   14bc4: 94000000     	bl	0x14bc4 <aw882xx_init+0x1568>
+		0000000000014bc4:  R_AARCH64_CALL26	printk
+   14bc8: 128002a0     	mov	w0, #-0x16              // =-22
+   14bcc: 14000015     	b	0x14c20 <aw882xx_init+0x15c4>
+   14bd0: b5000041     	cbnz	x1, 0x14bd8 <aw882xx_init+0x157c>
+   14bd4: f9400101     	ldr	x1, [x8]
+   14bd8: 90000000     	adrp	x0, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014bd8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4383
+   14bdc: 91000000     	add	x0, x0, #0x0
+		0000000000014bdc:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4383
+   14be0: 90000002     	adrp	x2, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014be0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x3c6c
+   14be4: 91000042     	add	x2, x2, #0x0
+		0000000000014be4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x3c6c
+   14be8: 94000000     	bl	0x14be8 <aw882xx_init+0x158c>
+		0000000000014be8:  R_AARCH64_CALL26	printk
+   14bec: f9402288     	ldr	x8, [x20, #0x40]
+   14bf0: f9403901     	ldr	x1, [x8, #0x70]
+   14bf4: b5000041     	cbnz	x1, 0x14bfc <aw882xx_init+0x15a0>
+   14bf8: f9400101     	ldr	x1, [x8]
+   14bfc: b9401283     	ldr	w3, [x20, #0x10]
+   14c00: 90000000     	adrp	x0, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014c00:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x69f7
+   14c04: 91000000     	add	x0, x0, #0x0
+		0000000000014c04:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x69f7
+   14c08: 90000002     	adrp	x2, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014c08:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x3c6c
+   14c0c: 91000042     	add	x2, x2, #0x0
+		0000000000014c0c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x3c6c
+   14c10: 94000000     	bl	0x14c10 <aw882xx_init+0x15b4>
+		0000000000014c10:  R_AARCH64_CALL26	printk
+   14c14: aa1403e0     	mov	x0, x20
+   14c18: 94000000     	bl	0x14c18 <aw882xx_init+0x15bc>
+		0000000000014c18:  R_AARCH64_CALL26	aw882xx_device_probe
+   14c1c: f9003274     	str	x20, [x19, #0x60]
+   14c20: d5384108     	mrs	x8, SP_EL0
+   14c24: f942e908     	ldr	x8, [x8, #0x5d0]
+   14c28: f94007e9     	ldr	x9, [sp, #0x8]
+   14c2c: eb09011f     	cmp	x8, x9
+   14c30: 54000101     	b.ne	0x14c50 <aw882xx_init+0x15f4>
+   14c34: a9434ff4     	ldp	x20, x19, [sp, #0x30]
+   14c38: a94257f6     	ldp	x22, x21, [sp, #0x20]
+   14c3c: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+   14c40: 910103ff     	add	sp, sp, #0x40
+   14c44: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+   14c48: d50323bf     	autiasp
+   14c4c: d65f03c0     	ret
+   14c50: 94000000     	bl	0x14c50 <aw882xx_init+0x15f4>
+		0000000000014c50:  R_AARCH64_CALL26	__stack_chk_fail
+   14c54: d29e0e60     	mov	x0, #0xf073             // =61555
+   14c58: aa0803e1     	mov	x1, x8
+   14c5c: aa0803f5     	mov	x21, x8
+   14c60: f2abeb40     	movk	x0, #0x5f5a, lsl #16
+   14c64: f2d28100     	movk	x0, #0x9408, lsl #32
+   14c68: f2ee5ee0     	movk	x0, #0x72f7, lsl #48
+   14c6c: 94000000     	bl	0x14c6c <aw882xx_init+0x1610>
+		0000000000014c6c:  R_AARCH64_CALL26	__cfi_slowpath
+   14c70: aa1503e8     	mov	x8, x21
+   14c74: 17fffc1b     	b	0x13ce0 <aw882xx_init+0x684>
+   14c78: d29e0e60     	mov	x0, #0xf073             // =61555
+   14c7c: aa0803e1     	mov	x1, x8
+   14c80: aa0803f5     	mov	x21, x8
+   14c84: f2abeb40     	movk	x0, #0x5f5a, lsl #16
+   14c88: f2d28100     	movk	x0, #0x9408, lsl #32
+   14c8c: f2ee5ee0     	movk	x0, #0x72f7, lsl #48
+   14c90: 94000000     	bl	0x14c90 <aw882xx_init+0x1634>
+		0000000000014c90:  R_AARCH64_CALL26	__cfi_slowpath
+   14c94: aa1503e8     	mov	x8, x21
+   14c98: 17ffffbb     	b	0x14b84 <aw882xx_init+0x1528>
+
+0000000000014c9c <aw_pid_1852_get_volume>:
+   14c9c: d503233f     	paciasp
+   14ca0: f800865e     	str	x30, [x18], #0x8
+   14ca4: d100c3ff     	sub	sp, sp, #0x30
+   14ca8: a9017bfd     	stp	x29, x30, [sp, #0x10]
+   14cac: 910013e2     	add	x2, sp, #0x4
+   14cb0: 910043fd     	add	x29, sp, #0x10
+   14cb4: f90013f3     	str	x19, [sp, #0x20]
+   14cb8: d5384108     	mrs	x8, SP_EL0
+   14cbc: aa0103f3     	mov	x19, x1
+   14cc0: f942e908     	ldr	x8, [x8, #0x5d0]
+   14cc4: 52800181     	mov	w1, #0xc                // =12
+   14cc8: f90007e8     	str	x8, [sp, #0x8]
+   14ccc: f9404400     	ldr	x0, [x0, #0x88]
+   14cd0: b90007ff     	str	wzr, [sp, #0x4]
+   14cd4: 94000000     	bl	0x14cd4 <aw_pid_1852_get_volume+0x38>
+		0000000000014cd4:  R_AARCH64_CALL26	aw882xx_i2c_read
+   14cd8: b94007e8     	ldr	w8, [sp, #0x4]
+   14cdc: 53087d09     	lsr	w9, w8, #8
+   14ce0: 530c7d08     	lsr	w8, w8, #12
+   14ce4: 4b080928     	sub	w8, w9, w8, lsl #2
+   14ce8: b9000268     	str	w8, [x19]
+   14cec: d5384108     	mrs	x8, SP_EL0
+   14cf0: f942e908     	ldr	x8, [x8, #0x5d0]
+   14cf4: f94007e9     	ldr	x9, [sp, #0x8]
+   14cf8: eb09011f     	cmp	x8, x9
+   14cfc: 54000101     	b.ne	0x14d1c <aw_pid_1852_get_volume+0x80>
+   14d00: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+   14d04: 2a1f03e0     	mov	w0, wzr
+   14d08: f94013f3     	ldr	x19, [sp, #0x20]
+   14d0c: 9100c3ff     	add	sp, sp, #0x30
+   14d10: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+   14d14: d50323bf     	autiasp
+   14d18: d65f03c0     	ret
+   14d1c: 94000000     	bl	0x14d1c <aw_pid_1852_get_volume+0x80>
+		0000000000014d1c:  R_AARCH64_CALL26	__stack_chk_fail
+
+0000000000014d20 <aw_pid_1852_set_volume>:
+   14d20: d503233f     	paciasp
+   14d24: f800865e     	str	x30, [x18], #0x8
+   14d28: d10103ff     	sub	sp, sp, #0x40
+   14d2c: a9017bfd     	stp	x29, x30, [sp, #0x10]
+   14d30: 910013e2     	add	x2, sp, #0x4
+   14d34: 910043fd     	add	x29, sp, #0x10
+   14d38: f90013f5     	str	x21, [sp, #0x20]
+   14d3c: a9034ff4     	stp	x20, x19, [sp, #0x30]
+   14d40: d5384108     	mrs	x8, SP_EL0
+   14d44: 2a0103f4     	mov	w20, w1
+   14d48: f942e908     	ldr	x8, [x8, #0x5d0]
+   14d4c: 52800181     	mov	w1, #0xc                // =12
+   14d50: f90007e8     	str	x8, [sp, #0x8]
+   14d54: f9404413     	ldr	x19, [x0, #0x88]
+   14d58: b90007ff     	str	wzr, [sp, #0x4]
+   14d5c: aa1303e0     	mov	x0, x19
+   14d60: 94000000     	bl	0x14d60 <aw_pid_1852_set_volume+0x40>
+		0000000000014d60:  R_AARCH64_CALL26	aw882xx_i2c_read
+   14d64: f9402268     	ldr	x8, [x19, #0x40]
+   14d68: f9403901     	ldr	x1, [x8, #0x70]
+   14d6c: b5000041     	cbnz	x1, 0x14d74 <aw_pid_1852_set_volume+0x54>
+   14d70: f9400101     	ldr	x1, [x8]
+   14d74: 52955568     	mov	w8, #0xaaab             // =43691
+   14d78: 90000000     	adrp	x0, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014d78:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x2963
+   14d7c: 91000000     	add	x0, x0, #0x0
+		0000000000014d7c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x2963
+   14d80: 72b55548     	movk	w8, #0xaaaa, lsl #16
+   14d84: 90000002     	adrp	x2, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014d84:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x8ed
+   14d88: 91000042     	add	x2, x2, #0x0
+		0000000000014d88:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x8ed
+   14d8c: 9ba87e88     	umull	x8, w20, w8
+   14d90: 2a1403e3     	mov	w3, w20
+   14d94: d361fd08     	lsr	x8, x8, #33
+   14d98: 121e7108     	and	w8, w8, #0x7ffffffc
+   14d9c: 0b140115     	add	w21, w8, w20
+   14da0: 2a1503e4     	mov	w4, w21
+   14da4: 94000000     	bl	0x14da4 <aw_pid_1852_set_volume+0x84>
+		0000000000014da4:  R_AARCH64_CALL26	printk
+   14da8: 394013e8     	ldrb	w8, [sp, #0x4]
+   14dac: aa1303e0     	mov	x0, x19
+   14db0: 52800181     	mov	w1, #0xc                // =12
+   14db4: 2a152102     	orr	w2, w8, w21, lsl #8
+   14db8: 94000000     	bl	0x14db8 <aw_pid_1852_set_volume+0x98>
+		0000000000014db8:  R_AARCH64_CALL26	aw882xx_i2c_write
+   14dbc: d5384108     	mrs	x8, SP_EL0
+   14dc0: f942e908     	ldr	x8, [x8, #0x5d0]
+   14dc4: f94007e9     	ldr	x9, [sp, #0x8]
+   14dc8: eb09011f     	cmp	x8, x9
+   14dcc: 54000121     	b.ne	0x14df0 <aw_pid_1852_set_volume+0xd0>
+   14dd0: a9434ff4     	ldp	x20, x19, [sp, #0x30]
+   14dd4: 2a1f03e0     	mov	w0, wzr
+   14dd8: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+   14ddc: f94013f5     	ldr	x21, [sp, #0x20]
+   14de0: 910103ff     	add	sp, sp, #0x40
+   14de4: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+   14de8: d50323bf     	autiasp
+   14dec: d65f03c0     	ret
+   14df0: 94000000     	bl	0x14df0 <aw_pid_1852_set_volume+0xd0>
+		0000000000014df0:  R_AARCH64_CALL26	__stack_chk_fail
+
+0000000000014df4 <aw_pid_1852_reg_val_to_db>:
+   14df4: d503233f     	paciasp
+   14df8: 53047c08     	lsr	w8, w0, #4
+   14dfc: d50323bf     	autiasp
+   14e00: 4b080800     	sub	w0, w0, w8, lsl #2
+   14e04: d65f03c0     	ret
+
+0000000000014e08 <aw_pid_1852_check_rd_access>:
+   14e08: d503233f     	paciasp
+   14e0c: 7101f01f     	cmp	w0, #0x7c
+   14e10: 5400008d     	b.le	0x14e20 <aw_pid_1852_check_rd_access+0x18>
+   14e14: 2a1f03e0     	mov	w0, wzr
+   14e18: d50323bf     	autiasp
+   14e1c: d65f03c0     	ret
+   14e20: 7101f41f     	cmp	w0, #0x7d
+   14e24: 540000e2     	b.hs	0x14e40 <aw_pid_1852_check_rd_access+0x38>
+   14e28: 90000008     	adrp	x8, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014e28:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x7d6b
+   14e2c: 91000108     	add	x8, x8, #0x0
+		0000000000014e2c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x7d6b
+   14e30: 38604908     	ldrb	w8, [x8, w0, uxtw]
+   14e34: d50323bf     	autiasp
+   14e38: 12000100     	and	w0, w8, #0x1
+   14e3c: d65f03c0     	ret
+   14e40: d42aa240     	brk	#0x5512
+
+0000000000014e44 <aw_pid_1852_check_wr_access>:
+   14e44: d503233f     	paciasp
+   14e48: 7101f01f     	cmp	w0, #0x7c
+   14e4c: 5400008d     	b.le	0x14e5c <aw_pid_1852_check_wr_access+0x18>
+   14e50: 2a1f03e0     	mov	w0, wzr
+   14e54: d50323bf     	autiasp
+   14e58: d65f03c0     	ret
+   14e5c: 7101f41f     	cmp	w0, #0x7d
+   14e60: 540000e2     	b.hs	0x14e7c <aw_pid_1852_check_wr_access+0x38>
+   14e64: 90000008     	adrp	x8, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014e64:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x7d6b
+   14e68: 91000108     	add	x8, x8, #0x0
+		0000000000014e68:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x7d6b
+   14e6c: 38604908     	ldrb	w8, [x8, w0, uxtw]
+   14e70: d50323bf     	autiasp
+   14e74: 53010500     	ubfx	w0, w8, #1, #1
+   14e78: d65f03c0     	ret
+   14e7c: d42aa240     	brk	#0x5512
+
+0000000000014e80 <aw_pid_1852_get_reg_num>:
+   14e80: d503233f     	paciasp
+   14e84: 52800fa0     	mov	w0, #0x7d               // =125
+   14e88: d50323bf     	autiasp
+   14e8c: d65f03c0     	ret
+
+0000000000014e90 <aw_pid_1852_get_irq_type>:
+   14e90: d503233f     	paciasp
+   14e94: f800865e     	str	x30, [x18], #0x8
+   14e98: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+   14e9c: aa0003e8     	mov	x8, x0
+   14ea0: f9000bf5     	str	x21, [sp, #0x10]
+   14ea4: 910003fd     	mov	x29, sp
+   14ea8: a9024ff4     	stp	x20, x19, [sp, #0x20]
+   14eac: 37700161     	tbnz	w1, #0xe, 0x14ed8 <aw_pid_1852_get_irq_type+0x48>
+   14eb0: 2a1f03e0     	mov	w0, wzr
+   14eb4: 37580301     	tbnz	w1, #0xb, 0x14f14 <aw_pid_1852_get_irq_type+0x84>
+   14eb8: 371804e1     	tbnz	w1, #0x3, 0x14f54 <aw_pid_1852_get_irq_type+0xc4>
+   14ebc: 370806c1     	tbnz	w1, #0x1, 0x14f94 <aw_pid_1852_get_irq_type+0x104>
+   14ec0: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+   14ec4: f9400bf5     	ldr	x21, [sp, #0x10]
+   14ec8: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+   14ecc: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+   14ed0: d50323bf     	autiasp
+   14ed4: d65f03c0     	ret
+   14ed8: aa0803f4     	mov	x20, x8
+   14edc: f9402108     	ldr	x8, [x8, #0x40]
+   14ee0: 2a0103f3     	mov	w19, w1
+   14ee4: f9403901     	ldr	x1, [x8, #0x70]
+   14ee8: b5000041     	cbnz	x1, 0x14ef0 <aw_pid_1852_get_irq_type+0x60>
+   14eec: f9400101     	ldr	x1, [x8]
+   14ef0: 90000000     	adrp	x0, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014ef0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x69d8
+   14ef4: 91000000     	add	x0, x0, #0x0
+		0000000000014ef4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x69d8
+   14ef8: 90000002     	adrp	x2, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014ef8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4f3e
+   14efc: 91000042     	add	x2, x2, #0x0
+		0000000000014efc:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4f3e
+   14f00: 94000000     	bl	0x14f00 <aw_pid_1852_get_irq_type+0x70>
+		0000000000014f00:  R_AARCH64_CALL26	printk
+   14f04: 52800020     	mov	w0, #0x1                // =1
+   14f08: aa1403e8     	mov	x8, x20
+   14f0c: 2a1303e1     	mov	w1, w19
+   14f10: 365ffd41     	tbz	w1, #0xb, 0x14eb8 <aw_pid_1852_get_irq_type+0x28>
+   14f14: aa0803f4     	mov	x20, x8
+   14f18: f9402108     	ldr	x8, [x8, #0x40]
+   14f1c: 2a0103f3     	mov	w19, w1
+   14f20: 2a0003f5     	mov	w21, w0
+   14f24: f9403901     	ldr	x1, [x8, #0x70]
+   14f28: b5000041     	cbnz	x1, 0x14f30 <aw_pid_1852_get_irq_type+0xa0>
+   14f2c: f9400101     	ldr	x1, [x8]
+   14f30: 90000000     	adrp	x0, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014f30:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x2986
+   14f34: 91000000     	add	x0, x0, #0x0
+		0000000000014f34:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x2986
+   14f38: 90000002     	adrp	x2, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014f38:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4f3e
+   14f3c: 91000042     	add	x2, x2, #0x0
+		0000000000014f3c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4f3e
+   14f40: 94000000     	bl	0x14f40 <aw_pid_1852_get_irq_type+0xb0>
+		0000000000014f40:  R_AARCH64_CALL26	printk
+   14f44: 321f02a0     	orr	w0, w21, #0x2
+   14f48: aa1403e8     	mov	x8, x20
+   14f4c: 2a1303e1     	mov	w1, w19
+   14f50: 361ffb61     	tbz	w1, #0x3, 0x14ebc <aw_pid_1852_get_irq_type+0x2c>
+   14f54: aa0803f4     	mov	x20, x8
+   14f58: f9402108     	ldr	x8, [x8, #0x40]
+   14f5c: 2a0103f3     	mov	w19, w1
+   14f60: 2a0003f5     	mov	w21, w0
+   14f64: f9403901     	ldr	x1, [x8, #0x70]
+   14f68: b5000041     	cbnz	x1, 0x14f70 <aw_pid_1852_get_irq_type+0xe0>
+   14f6c: f9400101     	ldr	x1, [x8]
+   14f70: 90000000     	adrp	x0, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014f70:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x7437
+   14f74: 91000000     	add	x0, x0, #0x0
+		0000000000014f74:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x7437
+   14f78: 90000002     	adrp	x2, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014f78:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4f3e
+   14f7c: 91000042     	add	x2, x2, #0x0
+		0000000000014f7c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4f3e
+   14f80: 94000000     	bl	0x14f80 <aw_pid_1852_get_irq_type+0xf0>
+		0000000000014f80:  R_AARCH64_CALL26	printk
+   14f84: 321e02a0     	orr	w0, w21, #0x4
+   14f88: aa1403e8     	mov	x8, x20
+   14f8c: 2a1303e1     	mov	w1, w19
+   14f90: 360ff981     	tbz	w1, #0x1, 0x14ec0 <aw_pid_1852_get_irq_type+0x30>
+   14f94: f9402108     	ldr	x8, [x8, #0x40]
+   14f98: 2a0003f3     	mov	w19, w0
+   14f9c: f9403901     	ldr	x1, [x8, #0x70]
+   14fa0: b5000041     	cbnz	x1, 0x14fa8 <aw_pid_1852_get_irq_type+0x118>
+   14fa4: f9400101     	ldr	x1, [x8]
+   14fa8: 90000000     	adrp	x0, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014fa8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x252c
+   14fac: 91000000     	add	x0, x0, #0x0
+		0000000000014fac:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x252c
+   14fb0: 90000002     	adrp	x2, 0x14000 <aw882xx_init+0x9a4>
+		0000000000014fb0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4f3e
+   14fb4: 91000042     	add	x2, x2, #0x0
+		0000000000014fb4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4f3e
+   14fb8: 94000000     	bl	0x14fb8 <aw_pid_1852_get_irq_type+0x128>
+		0000000000014fb8:  R_AARCH64_CALL26	printk
+   14fbc: 321d0260     	orr	w0, w19, #0x8
+   14fc0: 17ffffc0     	b	0x14ec0 <aw_pid_1852_get_irq_type+0x30>
+
+0000000000014fc4 <aw_pid_2013_get_volume>:
+   14fc4: d503233f     	paciasp
+   14fc8: f800865e     	str	x30, [x18], #0x8
+   14fcc: d100c3ff     	sub	sp, sp, #0x30
+   14fd0: a9017bfd     	stp	x29, x30, [sp, #0x10]
+   14fd4: 910013e2     	add	x2, sp, #0x4
+   14fd8: 910043fd     	add	x29, sp, #0x10
+   14fdc: f90013f3     	str	x19, [sp, #0x20]
+   14fe0: d5384108     	mrs	x8, SP_EL0
+   14fe4: aa0103f3     	mov	x19, x1
+   14fe8: f942e908     	ldr	x8, [x8, #0x5d0]
+   14fec: 528000a1     	mov	w1, #0x5                // =5
+   14ff0: f90007e8     	str	x8, [sp, #0x8]
+   14ff4: f9404400     	ldr	x0, [x0, #0x88]
+   14ff8: b90007ff     	str	wzr, [sp, #0x4]
+   14ffc: 94000000     	bl	0x14ffc <aw_pid_2013_get_volume+0x38>
+		0000000000014ffc:  R_AARCH64_CALL26	aw882xx_i2c_read
+   15000: b94007e8     	ldr	w8, [sp, #0x4]
+   15004: 53027d09     	lsr	w9, w8, #2
+   15008: 12002508     	and	w8, w8, #0x3ff
+   1500c: 121c0d29     	and	w9, w9, #0xf0
+   15010: 4b090108     	sub	w8, w8, w9
+   15014: b9000268     	str	w8, [x19]
+   15018: d5384108     	mrs	x8, SP_EL0
+   1501c: f942e908     	ldr	x8, [x8, #0x5d0]
+   15020: f94007e9     	ldr	x9, [sp, #0x8]
+   15024: eb09011f     	cmp	x8, x9
+   15028: 54000101     	b.ne	0x15048 <aw_pid_2013_get_volume+0x84>
+   1502c: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+   15030: 2a1f03e0     	mov	w0, wzr
+   15034: f94013f3     	ldr	x19, [sp, #0x20]
+   15038: 9100c3ff     	add	sp, sp, #0x30
+   1503c: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+   15040: d50323bf     	autiasp
+   15044: d65f03c0     	ret
+   15048: 94000000     	bl	0x15048 <aw_pid_2013_get_volume+0x84>
+		0000000000015048:  R_AARCH64_CALL26	__stack_chk_fail
+
+000000000001504c <aw_pid_2013_set_volume>:
+   1504c: d503233f     	paciasp
+   15050: f800865e     	str	x30, [x18], #0x8
+   15054: d10103ff     	sub	sp, sp, #0x40
+   15058: a9017bfd     	stp	x29, x30, [sp, #0x10]
+   1505c: 910013e2     	add	x2, sp, #0x4
+   15060: 910043fd     	add	x29, sp, #0x10
+   15064: f90013f5     	str	x21, [sp, #0x20]
+   15068: a9034ff4     	stp	x20, x19, [sp, #0x30]
+   1506c: d5384108     	mrs	x8, SP_EL0
+   15070: 2a0103f4     	mov	w20, w1
+   15074: f942e908     	ldr	x8, [x8, #0x5d0]
+   15078: 528000a1     	mov	w1, #0x5                // =5
+   1507c: f90007e8     	str	x8, [sp, #0x8]
+   15080: f9404413     	ldr	x19, [x0, #0x88]
+   15084: b90007ff     	str	wzr, [sp, #0x4]
+   15088: aa1303e0     	mov	x0, x19
+   1508c: 94000000     	bl	0x1508c <aw_pid_2013_set_volume+0x40>
+		000000000001508c:  R_AARCH64_CALL26	aw882xx_i2c_read
+   15090: f9402268     	ldr	x8, [x19, #0x40]
+   15094: f9403901     	ldr	x1, [x8, #0x70]
+   15098: b5000041     	cbnz	x1, 0x150a0 <aw_pid_2013_set_volume+0x54>
+   1509c: f9400101     	ldr	x1, [x8]
+   150a0: 52955568     	mov	w8, #0xaaab             // =43691
+   150a4: 90000000     	adrp	x0, 0x15000 <aw_pid_2013_get_volume+0x3c>
+		00000000000150a4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x2963
+   150a8: 91000000     	add	x0, x0, #0x0
+		00000000000150a8:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x2963
+   150ac: 72b55548     	movk	w8, #0xaaaa, lsl #16
+   150b0: 90000002     	adrp	x2, 0x15000 <aw_pid_2013_get_volume+0x3c>
+		00000000000150b0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x3c55
+   150b4: 91000042     	add	x2, x2, #0x0
+		00000000000150b4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x3c55
+   150b8: 9ba87e88     	umull	x8, w20, w8
+   150bc: 2a1403e3     	mov	w3, w20
+   150c0: d361fd08     	lsr	x8, x8, #33
+   150c4: 121c6908     	and	w8, w8, #0x7ffffff0
+   150c8: 0b140115     	add	w21, w8, w20
+   150cc: 2a1503e4     	mov	w4, w21
+   150d0: 94000000     	bl	0x150d0 <aw_pid_2013_set_volume+0x84>
+		00000000000150d0:  R_AARCH64_CALL26	printk
+   150d4: b94007e8     	ldr	w8, [sp, #0x4]
+   150d8: aa1303e0     	mov	x0, x19
+   150dc: 528000a1     	mov	w1, #0x5                // =5
+   150e0: 12161508     	and	w8, w8, #0xfc00
+   150e4: 2a150102     	orr	w2, w8, w21
+   150e8: 94000000     	bl	0x150e8 <aw_pid_2013_set_volume+0x9c>
+		00000000000150e8:  R_AARCH64_CALL26	aw882xx_i2c_write
+   150ec: d5384108     	mrs	x8, SP_EL0
+   150f0: f942e908     	ldr	x8, [x8, #0x5d0]
+   150f4: f94007e9     	ldr	x9, [sp, #0x8]
+   150f8: eb09011f     	cmp	x8, x9
+   150fc: 54000121     	b.ne	0x15120 <aw_pid_2013_set_volume+0xd4>
+   15100: a9434ff4     	ldp	x20, x19, [sp, #0x30]
+   15104: 2a1f03e0     	mov	w0, wzr
+   15108: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+   1510c: f94013f5     	ldr	x21, [sp, #0x20]
+   15110: 910103ff     	add	sp, sp, #0x40
+   15114: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+   15118: d50323bf     	autiasp
+   1511c: d65f03c0     	ret
+   15120: 94000000     	bl	0x15120 <aw_pid_2013_set_volume+0xd4>
+		0000000000015120:  R_AARCH64_CALL26	__stack_chk_fail
+
+0000000000015124 <aw_pid_2013_reg_val_to_db>:
+   15124: d503233f     	paciasp
+   15128: 53067c08     	lsr	w8, w0, #6
+   1512c: d50323bf     	autiasp
+   15130: 4b081000     	sub	w0, w0, w8, lsl #4
+   15134: d65f03c0     	ret
+
+0000000000015138 <aw_pid_2013_check_rd_access>:
+   15138: d503233f     	paciasp
+   1513c: 7101f01f     	cmp	w0, #0x7c
+   15140: 5400008d     	b.le	0x15150 <aw_pid_2013_check_rd_access+0x18>
+   15144: 2a1f03e0     	mov	w0, wzr
+   15148: d50323bf     	autiasp
+   1514c: d65f03c0     	ret
+   15150: 7101f41f     	cmp	w0, #0x7d
+   15154: 540000e2     	b.hs	0x15170 <aw_pid_2013_check_rd_access+0x38>
+   15158: 90000008     	adrp	x8, 0x15000 <aw_pid_2013_get_volume+0x3c>
+		0000000000015158:  R_AARCH64_ADR_PREL_PG_HI21	aw_pid_2013_reg_access
+   1515c: 91000108     	add	x8, x8, #0x0
+		000000000001515c:  R_AARCH64_ADD_ABS_LO12_NC	aw_pid_2013_reg_access
+   15160: 38604908     	ldrb	w8, [x8, w0, uxtw]
+   15164: d50323bf     	autiasp
+   15168: 12000100     	and	w0, w8, #0x1
+   1516c: d65f03c0     	ret
+   15170: d42aa240     	brk	#0x5512
+
+0000000000015174 <aw_pid_2013_check_wr_access>:
+   15174: d503233f     	paciasp
+   15178: 7101f01f     	cmp	w0, #0x7c
+   1517c: 5400008d     	b.le	0x1518c <aw_pid_2013_check_wr_access+0x18>
