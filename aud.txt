@@ -1,0 +1,2103 @@
+adapter_nr == 5
+TINYPLAY EXIT: 0
+Error playing sample
+Playing sample: 2 ch, 48000 hz, 16 bit 576000 bytes
+Draining... Wait 85333 us
+
+========== TRACE SUMMARY ==========
+2104 /tmp/aw-trace.txt
+
+========== ASoC / I2C / CLOCK / POWER ==========
+        tinyplay-1848    [003] ....  3723.877923: snd_soc_dapm_start: card=diwali-idp-snd-card
+        tinyplay-1848    [003] ....  3723.878034: snd_soc_dapm_done: card=diwali-idp-snd-card
+        tinyplay-1848    [001] ....  3723.884472: snd_soc_dapm_start: card=diwali-idp-snd-card
+        tinyplay-1848    [001] ....  3723.884558: snd_soc_dapm_done: card=diwali-idp-snd-card
+        tinyplay-1848    [001] ....  3723.884588: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [001] ....  3723.884591: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] d..1  3723.884767: clk_enable: gcc_qupv3_wrap1_s5_clk_src
+        tinyplay-1848    [001] d..1  3723.884769: clk_enable: gcc_qupv3_wrap1_s5_clk
+        tinyplay-1848    [001] ....  3723.885154: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-43]
+        tinyplay-1848    [001] ....  3723.885157: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3723.885160: i2c_write: i2c-5 #0 a=035 f=0000 l=3 [04-73-42]
+        tinyplay-1848    [001] ....  3723.885371: i2c_result: i2c-5 n=1 ret=1
+        tinyplay-1848    [001] ....  3723.887426: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [001] ....  3723.887428: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3723.887772: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [001] ....  3723.887774: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3723.889830: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [001] ....  3723.889832: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3723.890170: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [001] ....  3723.890172: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3723.892229: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [001] ....  3723.892231: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3723.892553: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [001] ....  3723.892555: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3723.894609: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [001] ....  3723.894611: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3723.894956: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [001] ....  3723.894958: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [004] ....  3723.897153: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [004] ....  3723.897158: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.897562: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.897566: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.899628: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.899631: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.899964: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.899967: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.902036: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.902039: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.902398: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.902401: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.904469: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.904471: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.904884: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.904887: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.906962: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.906965: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.907322: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.907325: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.909399: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.909402: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.909757: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.909760: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.911867: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [54]
+        tinyplay-1848    [000] ....  3723.911870: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.912263: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3723.912266: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.912307: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [00]
+        tinyplay-1848    [000] ....  3723.912309: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.912661: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [21-13]
+        tinyplay-1848    [000] ....  3723.912663: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.912680: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.912683: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.913099: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.913102: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.913119: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [02]
+        tinyplay-1848    [000] ....  3723.913121: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.913581: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.913582: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.913590: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [03]
+        tinyplay-1848    [000] ....  3723.913591: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.913891: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [ff-ff]
+        tinyplay-1848    [000] ....  3723.913892: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.913898: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3723.913899: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.914197: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-42]
+        tinyplay-1848    [000] ....  3723.914198: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.914204: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [05]
+        tinyplay-1848    [000] ....  3723.914205: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.914527: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [03-c0]
+        tinyplay-1848    [000] ....  3723.914530: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.914546: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [06]
+        tinyplay-1848    [000] ....  3723.914549: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.914899: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-e8]
+        tinyplay-1848    [000] ....  3723.914902: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.914917: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [07]
+        tinyplay-1848    [000] ....  3723.914920: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.915270: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-10]
+        tinyplay-1848    [000] ....  3723.915273: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.915288: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [08]
+        tinyplay-1848    [000] ....  3723.915290: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.915639: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-30]
+        tinyplay-1848    [000] ....  3723.915642: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.915657: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [09]
+        tinyplay-1848    [000] ....  3723.915659: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.916011: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [66-72]
+        tinyplay-1848    [000] ....  3723.916013: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.916029: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0a]
+        tinyplay-1848    [000] ....  3723.916031: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.916379: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [09-64]
+        tinyplay-1848    [000] ....  3723.916382: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.916398: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0b]
+        tinyplay-1848    [000] ....  3723.916400: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.916749: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [25-90]
+        tinyplay-1848    [000] ....  3723.916751: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.916766: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0c]
+        tinyplay-1848    [000] ....  3723.916768: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.917130: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1c-64]
+        tinyplay-1848    [000] ....  3723.917133: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.917150: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0d]
+        tinyplay-1848    [000] ....  3723.917153: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.917508: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-5b]
+        tinyplay-1848    [000] ....  3723.917511: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.917527: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0e]
+        tinyplay-1848    [000] ....  3723.917529: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.917888: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [4a-9b]
+        tinyplay-1848    [000] ....  3723.917891: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.917907: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0f]
+        tinyplay-1848    [000] ....  3723.917910: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.918266: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [50-64]
+        tinyplay-1848    [000] ....  3723.918268: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.918285: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [10]
+        tinyplay-1848    [000] ....  3723.918287: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.918638: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [d0-08]
+        tinyplay-1848    [000] ....  3723.918640: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.918656: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [11]
+        tinyplay-1848    [000] ....  3723.918658: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.919006: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1f-20]
+        tinyplay-1848    [000] ....  3723.919009: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.919024: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [12]
+        tinyplay-1848    [000] ....  3723.919027: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.919379: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-2b]
+        tinyplay-1848    [000] ....  3723.919382: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.919397: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [13]
+        tinyplay-1848    [000] ....  3723.919399: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.919749: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [21-02]
+        tinyplay-1848    [000] ....  3723.919752: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.919767: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [14]
+        tinyplay-1848    [000] ....  3723.919769: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.920117: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [c0-03]
+        tinyplay-1848    [000] ....  3723.920120: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.920135: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [15]
+        tinyplay-1848    [000] ....  3723.920137: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.920486: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-43]
+        tinyplay-1848    [000] ....  3723.920489: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.920504: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [16]
+        tinyplay-1848    [000] ....  3723.920507: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.920942: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-0a]
+        tinyplay-1848    [000] ....  3723.920944: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.920972: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [20]
+        tinyplay-1848    [000] ....  3723.920975: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.921333: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [93-00]
+        tinyplay-1848    [000] ....  3723.921336: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.921351: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [21]
+        tinyplay-1848    [000] ....  3723.921354: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.921710: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-63]
+        tinyplay-1848    [000] ....  3723.921713: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.921730: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [22]
+        tinyplay-1848    [000] ....  3723.921732: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.922082: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-19]
+        tinyplay-1848    [000] ....  3723.922084: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.922099: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [23]
+        tinyplay-1848    [000] ....  3723.922102: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.922454: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-63]
+        tinyplay-1848    [000] ....  3723.922457: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.922473: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [24]
+        tinyplay-1848    [000] ....  3723.922475: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.922824: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.922826: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.922842: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [25]
+        tinyplay-1848    [000] ....  3723.922844: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.923193: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.923195: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.923210: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [26]
+        tinyplay-1848    [000] ....  3723.923213: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.923563: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.923565: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.923581: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [27]
+        tinyplay-1848    [000] ....  3723.923583: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.923934: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3723.923937: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.923952: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [28]
+        tinyplay-1848    [000] ....  3723.923957: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.924306: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3723.924309: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.924325: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [29]
+        tinyplay-1848    [000] ....  3723.924327: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.924676: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-02]
+        tinyplay-1848    [000] ....  3723.924678: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.924694: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [2a]
+        tinyplay-1848    [000] ....  3723.924696: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.925106: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-48]
+        tinyplay-1848    [000] ....  3723.925108: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.925124: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [2b]
+        tinyplay-1848    [000] ....  3723.925127: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.925485: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.925488: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.925503: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [30]
+        tinyplay-1848    [000] ....  3723.925506: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.925862: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [86-6d]
+        tinyplay-1848    [000] ....  3723.925864: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.925881: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [31]
+        tinyplay-1848    [000] ....  3723.925884: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.926234: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [71-93]
+        tinyplay-1848    [000] ....  3723.926236: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.926252: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [32]
+        tinyplay-1848    [000] ....  3723.926255: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.926603: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [43-06]
+        tinyplay-1848    [000] ....  3723.926606: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.926621: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [33]
+        tinyplay-1848    [000] ....  3723.926624: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.926976: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [68-9b]
+        tinyplay-1848    [000] ....  3723.926979: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.926995: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [34]
+        tinyplay-1848    [000] ....  3723.926997: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.927345: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [90-dc]
+        tinyplay-1848    [000] ....  3723.927348: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.927363: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [35]
+        tinyplay-1848    [000] ....  3723.927366: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.927714: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [d5-08]
+        tinyplay-1848    [000] ....  3723.927717: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.927732: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [36]
+        tinyplay-1848    [000] ....  3723.927735: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.928084: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [a8-35]
+        tinyplay-1848    [000] ....  3723.928087: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.928102: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [37]
+        tinyplay-1848    [000] ....  3723.928104: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.928455: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [f1-84]
+        tinyplay-1848    [000] ....  3723.928458: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.928473: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [38]
+        tinyplay-1848    [000] ....  3723.928476: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.928887: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [08-00]
+        tinyplay-1848    [000] ....  3723.928890: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.928925: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [39]
+        tinyplay-1848    [000] ....  3723.928928: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.929283: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [90-05]
+        tinyplay-1848    [000] ....  3723.929286: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.929302: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3a]
+        tinyplay-1848    [000] ....  3723.929304: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.929658: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [88-84]
+        tinyplay-1848    [000] ....  3723.929660: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.929677: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3b]
+        tinyplay-1848    [000] ....  3723.929679: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.930032: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-66]
+        tinyplay-1848    [000] ....  3723.930034: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.930051: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3c]
+        tinyplay-1848    [000] ....  3723.930053: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.930404: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [0e-d2]
+        tinyplay-1848    [000] ....  3723.930407: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.930422: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3d]
+        tinyplay-1848    [000] ....  3723.930425: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.930773: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-63]
+        tinyplay-1848    [000] ....  3723.930776: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.930790: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3e]
+        tinyplay-1848    [000] ....  3723.930793: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.931143: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-ae]
+        tinyplay-1848    [000] ....  3723.931145: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.931160: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3f]
+        tinyplay-1848    [000] ....  3723.931163: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.931512: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [05-05]
+        tinyplay-1848    [000] ....  3723.931515: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.931529: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [40]
+        tinyplay-1848    [000] ....  3723.931532: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.931929: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [ff-a0]
+        tinyplay-1848    [000] ....  3723.931932: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.931948: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [50]
+        tinyplay-1848    [000] ....  3723.931950: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.932299: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1f-94]
+        tinyplay-1848    [000] ....  3723.932302: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.932317: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [51]
+        tinyplay-1848    [000] ....  3723.932319: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.932667: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-f3]
+        tinyplay-1848    [000] ....  3723.932669: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.932684: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [52]
+        tinyplay-1848    [000] ....  3723.932687: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.933131: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3e-e8]
+        tinyplay-1848    [000] ....  3723.933134: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.933150: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [53]
+        tinyplay-1848    [000] ....  3723.933153: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.933512: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [80-05]
+        tinyplay-1848    [000] ....  3723.933515: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.933530: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [54]
+        tinyplay-1848    [000] ....  3723.933533: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.933890: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3723.933892: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.933909: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [55]
+        tinyplay-1848    [000] ....  3723.933911: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.934260: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-02]
+        tinyplay-1848    [000] ....  3723.934263: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.934277: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [56]
+        tinyplay-1848    [000] ....  3723.934280: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.934628: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [38-00]
+        tinyplay-1848    [000] ....  3723.934630: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.934645: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [57]
+        tinyplay-1848    [000] ....  3723.934648: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.934999: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [84-c9]
+        tinyplay-1848    [000] ....  3723.935001: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.935017: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [58]
+        tinyplay-1848    [000] ....  3723.935019: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.935367: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [41-d6]
+        tinyplay-1848    [000] ....  3723.935370: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.935385: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [59]
+        tinyplay-1848    [000] ....  3723.935387: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.935735: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.935737: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.935752: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5a]
+        tinyplay-1848    [000] ....  3723.935754: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.936103: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.936106: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.936121: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5b]
+        tinyplay-1848    [000] ....  3723.936123: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.936475: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-c0]
+        tinyplay-1848    [000] ....  3723.936478: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.936494: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5c]
+        tinyplay-1848    [000] ....  3723.936496: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.936909: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-49]
+        tinyplay-1848    [000] ....  3723.936911: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.936974: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [60]
+        tinyplay-1848    [000] ....  3723.936976: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.937336: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [0f-cd]
+        tinyplay-1848    [000] ....  3723.937339: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.937355: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [61]
+        tinyplay-1848    [000] ....  3723.937357: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.937712: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [99-6c]
+        tinyplay-1848    [000] ....  3723.937715: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.937731: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [62]
+        tinyplay-1848    [000] ....  3723.937733: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.938092: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [4a-40]
+        tinyplay-1848    [000] ....  3723.938095: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.938111: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [63]
+        tinyplay-1848    [000] ....  3723.938114: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.938463: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [60-77]
+        tinyplay-1848    [000] ....  3723.938465: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.938483: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [64]
+        tinyplay-1848    [000] ....  3723.938486: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.938834: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-53]
+        tinyplay-1848    [000] ....  3723.938836: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.938851: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [65]
+        tinyplay-1848    [000] ....  3723.938854: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.939204: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5c-a1]
+        tinyplay-1848    [000] ....  3723.939207: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.939221: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [66]
+        tinyplay-1848    [000] ....  3723.939224: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.939572: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [40-f9]
+        tinyplay-1848    [000] ....  3723.939575: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.939590: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [67]
+        tinyplay-1848    [000] ....  3723.939592: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.939945: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [50-8e]
+        tinyplay-1848    [000] ....  3723.939947: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.939963: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [68]
+        tinyplay-1848    [000] ....  3723.939965: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.940313: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-48]
+        tinyplay-1848    [000] ....  3723.940316: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.940331: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [70]
+        tinyplay-1848    [000] ....  3723.940334: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.940682: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.940685: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.940699: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [71]
+        tinyplay-1848    [000] ....  3723.940702: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.941108: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3723.941111: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.941127: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [72]
+        tinyplay-1848    [000] ....  3723.941130: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.941490: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-04]
+        tinyplay-1848    [000] ....  3723.941493: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.941508: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [73]
+        tinyplay-1848    [000] ....  3723.941511: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.941867: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3723.941870: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.941886: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [74]
+        tinyplay-1848    [000] ....  3723.941889: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.942239: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.942241: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.942257: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [75]
+        tinyplay-1848    [000] ....  3723.942259: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.942608: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.942610: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.942625: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [76]
+        tinyplay-1848    [000] ....  3723.942628: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.942979: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.942982: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.942997: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [77]
+        tinyplay-1848    [000] ....  3723.942999: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.943349: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.943351: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.943367: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [78]
+        tinyplay-1848    [000] ....  3723.943369: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.943720: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [83-ea]
+        tinyplay-1848    [000] ....  3723.943722: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.943737: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [79]
+        tinyplay-1848    [000] ....  3723.943740: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.944089: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5b-f7]
+        tinyplay-1848    [000] ....  3723.944092: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.944107: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7a]
+        tinyplay-1848    [000] ....  3723.944109: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.944461: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-f2]
+        tinyplay-1848    [000] ....  3723.944463: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.944479: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7b]
+        tinyplay-1848    [000] ....  3723.944481: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.944915: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [7b-f8]
+        tinyplay-1848    [000] ....  3723.944918: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.944947: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7c]
+        tinyplay-1848    [000] ....  3723.944950: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.945310: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [83-ea]
+        tinyplay-1848    [000] ....  3723.945313: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.945328: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7d]
+        tinyplay-1848    [000] ....  3723.945331: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.945688: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5b-f7]
+        tinyplay-1848    [000] ....  3723.945690: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.945706: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7e]
+        tinyplay-1848    [000] ....  3723.945708: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.946067: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-f2]
+        tinyplay-1848    [000] ....  3723.946070: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.946086: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7f]
+        tinyplay-1848    [000] ....  3723.946088: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.946437: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [7b-f8]
+        tinyplay-1848    [000] ....  3723.946440: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.946463: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3723.946466: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.946815: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-42]
+        tinyplay-1848    [000] ....  3723.946818: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.946824: i2c_write: i2c-5 #0 a=035 f=0000 l=3 [04-73-43]
+        tinyplay-1848    [000] ....  3723.947056: i2c_result: i2c-5 n=1 ret=1
+        tinyplay-1848    [000] ....  3723.947121: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3723.947124: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.947472: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-43]
+        tinyplay-1848    [000] ....  3723.947475: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.947480: i2c_write: i2c-5 #0 a=035 f=0000 l=3 [04-73-42]
+        tinyplay-1848    [000] ....  3723.947714: i2c_result: i2c-5 n=1 ret=1
+        tinyplay-1848    [000] ....  3723.949781: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.949784: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.950140: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.950143: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.952213: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.952215: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.952564: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.952567: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.954639: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.954642: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.954998: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.955001: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.957072: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.957075: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.957431: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.957433: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.959506: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.959509: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.959858: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.959861: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.961932: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.961935: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.962294: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.962297: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.964366: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.964369: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.964721: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.964724: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.966797: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.966799: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.967156: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.967159: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.969233: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.969236: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.969594: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.969597: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.971667: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.971670: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.972019: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.972022: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.974129: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [54]
+        tinyplay-1848    [000] ....  3723.974132: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.974483: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3723.974486: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.974524: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [00]
+        tinyplay-1848    [000] ....  3723.974527: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.974876: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [21-13]
+        tinyplay-1848    [000] ....  3723.974879: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.974894: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3723.974897: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.975246: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.975248: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.975264: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [02]
+        tinyplay-1848    [000] ....  3723.975266: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.975618: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.975622: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.975638: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [03]
+        tinyplay-1848    [000] ....  3723.975640: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.975990: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [ff-ff]
+        tinyplay-1848    [000] ....  3723.975992: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.976008: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3723.976010: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.976358: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-42]
+        tinyplay-1848    [000] ....  3723.976361: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.976376: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [05]
+        tinyplay-1848    [000] ....  3723.976378: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.976727: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [03-c0]
+        tinyplay-1848    [000] ....  3723.976730: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.976745: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [06]
+        tinyplay-1848    [000] ....  3723.976748: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.977089: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-e8]
+        tinyplay-1848    [000] ....  3723.977092: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.977109: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [07]
+        tinyplay-1848    [000] ....  3723.977111: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.977467: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-10]
+        tinyplay-1848    [000] ....  3723.977470: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.977485: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [08]
+        tinyplay-1848    [000] ....  3723.977488: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.977845: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-30]
+        tinyplay-1848    [000] ....  3723.977847: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.977864: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [09]
+        tinyplay-1848    [000] ....  3723.977867: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.978221: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [66-72]
+        tinyplay-1848    [000] ....  3723.978224: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.978240: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0a]
+        tinyplay-1848    [000] ....  3723.978243: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.978596: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [09-64]
+        tinyplay-1848    [000] ....  3723.978598: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.978614: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0b]
+        tinyplay-1848    [000] ....  3723.978616: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.978966: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [25-90]
+        tinyplay-1848    [000] ....  3723.978969: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.978984: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0c]
+        tinyplay-1848    [000] ....  3723.978986: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.979335: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1c-64]
+        tinyplay-1848    [000] ....  3723.979338: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.979354: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0d]
+        tinyplay-1848    [000] ....  3723.979356: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.979704: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-5b]
+        tinyplay-1848    [000] ....  3723.979707: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.979722: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0e]
+        tinyplay-1848    [000] ....  3723.979724: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.980076: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [4a-9b]
+        tinyplay-1848    [000] ....  3723.980079: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.980095: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0f]
+        tinyplay-1848    [000] ....  3723.980097: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.980446: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [50-64]
+        tinyplay-1848    [000] ....  3723.980449: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.980465: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [10]
+        tinyplay-1848    [000] ....  3723.980467: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.980906: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [d0-08]
+        tinyplay-1848    [000] ....  3723.980909: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.980935: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [11]
+        tinyplay-1848    [000] ....  3723.980937: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.981296: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1f-20]
+        tinyplay-1848    [000] ....  3723.981298: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.981314: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [12]
+        tinyplay-1848    [000] ....  3723.981316: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.981672: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-2b]
+        tinyplay-1848    [000] ....  3723.981675: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.981691: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [13]
+        tinyplay-1848    [000] ....  3723.981694: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.982048: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [21-02]
+        tinyplay-1848    [000] ....  3723.982050: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.982066: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [14]
+        tinyplay-1848    [000] ....  3723.982068: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.982416: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [c0-03]
+        tinyplay-1848    [000] ....  3723.982419: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.982434: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [15]
+        tinyplay-1848    [000] ....  3723.982437: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.982785: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-43]
+        tinyplay-1848    [000] ....  3723.982788: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.982803: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [16]
+        tinyplay-1848    [000] ....  3723.982806: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.983153: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-0a]
+        tinyplay-1848    [000] ....  3723.983156: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.983171: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [20]
+        tinyplay-1848    [000] ....  3723.983174: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.983526: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [93-00]
+        tinyplay-1848    [000] ....  3723.983528: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.983543: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [21]
+        tinyplay-1848    [000] ....  3723.983545: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.983894: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-63]
+        tinyplay-1848    [000] ....  3723.983897: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.983912: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [22]
+        tinyplay-1848    [000] ....  3723.983914: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.984263: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-19]
+        tinyplay-1848    [000] ....  3723.984266: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.984281: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [23]
+        tinyplay-1848    [000] ....  3723.984283: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.984632: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-63]
+        tinyplay-1848    [000] ....  3723.984634: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.984649: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [24]
+        tinyplay-1848    [000] ....  3723.984652: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.985064: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.985067: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.985083: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [25]
+        tinyplay-1848    [000] ....  3723.985085: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.985441: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.985443: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.985458: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [26]
+        tinyplay-1848    [000] ....  3723.985461: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.985816: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.985818: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.985834: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [27]
+        tinyplay-1848    [000] ....  3723.985836: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.986185: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3723.986187: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.986203: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [28]
+        tinyplay-1848    [000] ....  3723.986205: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.986557: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3723.986560: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.986576: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [29]
+        tinyplay-1848    [000] ....  3723.986578: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.986927: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-02]
+        tinyplay-1848    [000] ....  3723.986929: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.986944: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [2a]
+        tinyplay-1848    [000] ....  3723.986947: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.987294: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-48]
+        tinyplay-1848    [000] ....  3723.987297: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.987312: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [2b]
+        tinyplay-1848    [000] ....  3723.987314: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.987662: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.987665: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.987679: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [30]
+        tinyplay-1848    [000] ....  3723.987682: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.988034: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [86-6d]
+        tinyplay-1848    [000] ....  3723.988036: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.988052: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [31]
+        tinyplay-1848    [000] ....  3723.988054: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.988403: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [71-93]
+        tinyplay-1848    [000] ....  3723.988406: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.988421: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [32]
+        tinyplay-1848    [000] ....  3723.988423: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.988772: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [43-06]
+        tinyplay-1848    [000] ....  3723.988775: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.988790: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [33]
+        tinyplay-1848    [000] ....  3723.988793: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.989252: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [68-9b]
+        tinyplay-1848    [000] ....  3723.989254: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.989271: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [34]
+        tinyplay-1848    [000] ....  3723.989273: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.989633: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [90-dc]
+        tinyplay-1848    [000] ....  3723.989635: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.989652: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [35]
+        tinyplay-1848    [000] ....  3723.989655: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.990012: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [d5-08]
+        tinyplay-1848    [000] ....  3723.990014: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.990030: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [36]
+        tinyplay-1848    [000] ....  3723.990033: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.990382: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [a8-35]
+        tinyplay-1848    [000] ....  3723.990384: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.990400: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [37]
+        tinyplay-1848    [000] ....  3723.990402: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.990751: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [f1-84]
+        tinyplay-1848    [000] ....  3723.990754: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.990769: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [38]
+        tinyplay-1848    [000] ....  3723.990771: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.991119: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [08-00]
+        tinyplay-1848    [000] ....  3723.991122: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.991137: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [39]
+        tinyplay-1848    [000] ....  3723.991139: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.991492: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [90-05]
+        tinyplay-1848    [000] ....  3723.991494: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.991509: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3a]
+        tinyplay-1848    [000] ....  3723.991512: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.991860: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [88-84]
+        tinyplay-1848    [000] ....  3723.991863: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.991877: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3b]
+        tinyplay-1848    [000] ....  3723.991880: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.992228: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-66]
+        tinyplay-1848    [000] ....  3723.992231: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.992246: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3c]
+        tinyplay-1848    [000] ....  3723.992249: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.992596: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [0e-d2]
+        tinyplay-1848    [000] ....  3723.992599: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.992614: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3d]
+        tinyplay-1848    [000] ....  3723.992616: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.993055: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-63]
+        tinyplay-1848    [000] ....  3723.993058: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.993074: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3e]
+        tinyplay-1848    [000] ....  3723.993077: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.993434: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-ae]
+        tinyplay-1848    [000] ....  3723.993436: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.993452: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3f]
+        tinyplay-1848    [000] ....  3723.993454: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.993809: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [05-05]
+        tinyplay-1848    [000] ....  3723.993812: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.993828: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [40]
+        tinyplay-1848    [000] ....  3723.993831: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.994180: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [ff-a0]
+        tinyplay-1848    [000] ....  3723.994182: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.994198: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [50]
+        tinyplay-1848    [000] ....  3723.994201: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.994552: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1f-94]
+        tinyplay-1848    [000] ....  3723.994555: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.994570: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [51]
+        tinyplay-1848    [000] ....  3723.994572: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.994921: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-f3]
+        tinyplay-1848    [000] ....  3723.994924: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.994939: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [52]
+        tinyplay-1848    [000] ....  3723.994941: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.995289: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3e-e8]
+        tinyplay-1848    [000] ....  3723.995292: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.995307: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [53]
+        tinyplay-1848    [000] ....  3723.995310: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.995658: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [80-05]
+        tinyplay-1848    [000] ....  3723.995661: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.995675: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [54]
+        tinyplay-1848    [000] ....  3723.995677: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.996030: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3723.996032: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.996048: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [55]
+        tinyplay-1848    [000] ....  3723.996050: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.996405: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-02]
+        tinyplay-1848    [000] ....  3723.996408: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.996424: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [56]
+        tinyplay-1848    [000] ....  3723.996426: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.996775: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [38-00]
+        tinyplay-1848    [000] ....  3723.996777: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.996793: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [57]
+        tinyplay-1848    [000] ....  3723.996795: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.997218: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [84-c9]
+        tinyplay-1848    [000] ....  3723.997221: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.997237: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [58]
+        tinyplay-1848    [000] ....  3723.997239: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.997598: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [41-d6]
+        tinyplay-1848    [000] ....  3723.997601: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.997632: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [59]
+        tinyplay-1848    [000] ....  3723.997635: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.997989: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.997992: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.998008: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5a]
+        tinyplay-1848    [000] ....  3723.998011: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.998360: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3723.998362: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.998378: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5b]
+        tinyplay-1848    [000] ....  3723.998381: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.998731: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-c0]
+        tinyplay-1848    [000] ....  3723.998734: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.998749: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5c]
+        tinyplay-1848    [000] ....  3723.998752: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.999103: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-49]
+        tinyplay-1848    [000] ....  3723.999106: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.999122: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [60]
+        tinyplay-1848    [000] ....  3723.999124: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.999472: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [0f-cd]
+        tinyplay-1848    [000] ....  3723.999475: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.999490: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [61]
+        tinyplay-1848    [000] ....  3723.999493: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3723.999842: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [99-6c]
+        tinyplay-1848    [000] ....  3723.999844: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3723.999860: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [62]
+        tinyplay-1848    [000] ....  3723.999863: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.000214: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [4a-40]
+        tinyplay-1848    [000] ....  3724.000217: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.000232: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [63]
+        tinyplay-1848    [000] ....  3724.000235: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.000583: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [60-77]
+        tinyplay-1848    [000] ....  3724.000586: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.000601: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [64]
+        tinyplay-1848    [000] ....  3724.000603: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.001017: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-53]
+        tinyplay-1848    [000] ....  3724.001020: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.001036: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [65]
+        tinyplay-1848    [000] ....  3724.001039: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.001394: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5c-a1]
+        tinyplay-1848    [000] ....  3724.001397: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.001412: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [66]
+        tinyplay-1848    [000] ....  3724.001415: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.001770: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [40-f9]
+        tinyplay-1848    [000] ....  3724.001773: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.001788: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [67]
+        tinyplay-1848    [000] ....  3724.001791: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.002139: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [50-8e]
+        tinyplay-1848    [000] ....  3724.002142: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.002157: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [68]
+        tinyplay-1848    [000] ....  3724.002160: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.002512: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-48]
+        tinyplay-1848    [000] ....  3724.002514: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.002530: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [70]
+        tinyplay-1848    [000] ....  3724.002533: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.002881: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.002884: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.002899: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [71]
+        tinyplay-1848    [000] ....  3724.002901: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.003251: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3724.003254: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.003269: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [72]
+        tinyplay-1848    [000] ....  3724.003271: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.003621: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-04]
+        tinyplay-1848    [000] ....  3724.003623: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.003639: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [73]
+        tinyplay-1848    [000] ....  3724.003641: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.003992: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3724.003995: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.004010: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [74]
+        tinyplay-1848    [000] ....  3724.004015: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.004363: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.004366: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.004381: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [75]
+        tinyplay-1848    [000] ....  3724.004383: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.004731: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.004734: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.004749: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [76]
+        tinyplay-1848    [000] ....  3724.004751: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.005129: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.005132: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.005148: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [77]
+        tinyplay-1848    [000] ....  3724.005151: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.005510: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.005513: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.005528: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [78]
+        tinyplay-1848    [000] ....  3724.005530: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.005886: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [83-ea]
+        tinyplay-1848    [000] ....  3724.005888: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.005906: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [79]
+        tinyplay-1848    [000] ....  3724.005908: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.006257: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5b-f7]
+        tinyplay-1848    [000] ....  3724.006259: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.006275: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7a]
+        tinyplay-1848    [000] ....  3724.006277: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.006625: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-f2]
+        tinyplay-1848    [000] ....  3724.006628: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.006644: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7b]
+        tinyplay-1848    [000] ....  3724.006646: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.007001: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [7b-f8]
+        tinyplay-1848    [000] ....  3724.007004: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.007019: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7c]
+        tinyplay-1848    [000] ....  3724.007022: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.007370: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [83-ea]
+        tinyplay-1848    [000] ....  3724.007373: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.007387: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7d]
+        tinyplay-1848    [000] ....  3724.007390: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.007738: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5b-f7]
+        tinyplay-1848    [000] ....  3724.007740: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.007755: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7e]
+        tinyplay-1848    [000] ....  3724.007757: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.008105: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-f2]
+        tinyplay-1848    [000] ....  3724.008108: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.008123: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7f]
+        tinyplay-1848    [000] ....  3724.008126: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.008473: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [7b-f8]
+        tinyplay-1848    [000] ....  3724.008476: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.008499: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3724.008501: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.008907: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-42]
+        tinyplay-1848    [000] ....  3724.008910: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.008915: i2c_write: i2c-5 #0 a=035 f=0000 l=3 [04-73-43]
+        tinyplay-1848    [000] ....  3724.009151: i2c_result: i2c-5 n=1 ret=1
+        tinyplay-1848    [000] ....  3724.009215: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3724.009218: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.009572: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-43]
+        tinyplay-1848    [000] ....  3724.009575: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.009580: i2c_write: i2c-5 #0 a=035 f=0000 l=3 [04-73-42]
+        tinyplay-1848    [000] ....  3724.009814: i2c_result: i2c-5 n=1 ret=1
+        tinyplay-1848    [000] ....  3724.011883: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.011886: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.012240: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.012243: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.014316: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.014318: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.014676: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.014678: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.016746: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.016749: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.017086: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.017089: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.019159: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.019162: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.019510: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.019513: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.021584: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.021587: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.021941: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.021944: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.024014: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.024017: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.024365: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.024367: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.026440: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.026443: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.026799: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.026802: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.028897: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.028901: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.029261: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.029263: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.031332: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.031335: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.031687: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.031690: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.033763: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.033766: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.034123: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.034126: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.036231: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [54]
+        tinyplay-1848    [000] ....  3724.036233: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.036584: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3724.036587: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.036626: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [00]
+        tinyplay-1848    [000] ....  3724.036629: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.037053: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [21-13]
+        tinyplay-1848    [000] ....  3724.037056: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.037073: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.037076: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.037435: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.037438: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.037454: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [02]
+        tinyplay-1848    [000] ....  3724.037457: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.037813: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.037815: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.037831: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [03]
+        tinyplay-1848    [000] ....  3724.037834: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.038182: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [ff-ff]
+        tinyplay-1848    [000] ....  3724.038184: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.038199: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3724.038201: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.038549: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-42]
+        tinyplay-1848    [000] ....  3724.038552: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.038567: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [05]
+        tinyplay-1848    [000] ....  3724.038570: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.038923: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [03-c0]
+        tinyplay-1848    [000] ....  3724.038925: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.038940: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [06]
+        tinyplay-1848    [000] ....  3724.038943: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.039291: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-e8]
+        tinyplay-1848    [000] ....  3724.039293: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.039308: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [07]
+        tinyplay-1848    [000] ....  3724.039310: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.039658: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-10]
+        tinyplay-1848    [000] ....  3724.039661: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.039676: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [08]
+        tinyplay-1848    [000] ....  3724.039679: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.040027: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-30]
+        tinyplay-1848    [000] ....  3724.040029: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.040044: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [09]
+        tinyplay-1848    [000] ....  3724.040046: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.040394: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [66-72]
+        tinyplay-1848    [000] ....  3724.040397: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.040412: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0a]
+        tinyplay-1848    [000] ....  3724.040414: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.040766: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [09-64]
+        tinyplay-1848    [000] ....  3724.040768: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.040783: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0b]
+        tinyplay-1848    [000] ....  3724.040786: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.041203: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [25-90]
+        tinyplay-1848    [000] ....  3724.041206: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.041224: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0c]
+        tinyplay-1848    [000] ....  3724.041226: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.041582: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1c-64]
+        tinyplay-1848    [000] ....  3724.041585: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.041599: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0d]
+        tinyplay-1848    [000] ....  3724.041602: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.041958: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-5b]
+        tinyplay-1848    [000] ....  3724.041960: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.041977: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0e]
+        tinyplay-1848    [000] ....  3724.041979: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.042331: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [4a-9b]
+        tinyplay-1848    [000] ....  3724.042334: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.042349: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0f]
+        tinyplay-1848    [000] ....  3724.042352: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.042701: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [50-64]
+        tinyplay-1848    [000] ....  3724.042703: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.042718: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [10]
+        tinyplay-1848    [000] ....  3724.042721: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.043070: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [d0-08]
+        tinyplay-1848    [000] ....  3724.043072: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.043088: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [11]
+        tinyplay-1848    [000] ....  3724.043090: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.043438: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1f-20]
+        tinyplay-1848    [000] ....  3724.043440: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.043455: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [12]
+        tinyplay-1848    [000] ....  3724.043457: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.043808: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-2b]
+        tinyplay-1848    [000] ....  3724.043810: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.043825: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [13]
+        tinyplay-1848    [000] ....  3724.043828: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.044176: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [21-02]
+        tinyplay-1848    [000] ....  3724.044179: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.044193: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [14]
+        tinyplay-1848    [000] ....  3724.044196: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.044543: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [c0-03]
+        tinyplay-1848    [000] ....  3724.044546: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.044561: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [15]
+        tinyplay-1848    [000] ....  3724.044564: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.044937: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-43]
+        tinyplay-1848    [000] ....  3724.044940: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.044957: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [16]
+        tinyplay-1848    [000] ....  3724.044959: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.045320: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-0a]
+        tinyplay-1848    [000] ....  3724.045323: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.045339: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [20]
+        tinyplay-1848    [000] ....  3724.045341: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.045697: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [93-00]
+        tinyplay-1848    [000] ....  3724.045701: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.045716: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [21]
+        tinyplay-1848    [000] ....  3724.045719: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.046068: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-63]
+        tinyplay-1848    [000] ....  3724.046070: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.046085: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [22]
+        tinyplay-1848    [000] ....  3724.046088: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.046436: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-19]
+        tinyplay-1848    [000] ....  3724.046438: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.046454: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [23]
+        tinyplay-1848    [000] ....  3724.046456: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.046806: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-63]
+        tinyplay-1848    [000] ....  3724.046809: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.046825: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [24]
+        tinyplay-1848    [000] ....  3724.046827: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.047175: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.047177: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.047193: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [25]
+        tinyplay-1848    [000] ....  3724.047195: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.047543: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.047546: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.047561: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [26]
+        tinyplay-1848    [000] ....  3724.047564: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.047911: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.047914: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.047930: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [27]
+        tinyplay-1848    [000] ....  3724.047932: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.048281: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3724.048283: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.048298: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [28]
+        tinyplay-1848    [000] ....  3724.048301: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.048653: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3724.048656: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.048670: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [29]
+        tinyplay-1848    [000] ....  3724.048673: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.049086: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-02]
+        tinyplay-1848    [000] ....  3724.049088: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.049105: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [2a]
+        tinyplay-1848    [000] ....  3724.049108: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.049463: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-48]
+        tinyplay-1848    [000] ....  3724.049466: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.049481: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [2b]
+        tinyplay-1848    [000] ....  3724.049483: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.049839: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.049841: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.049858: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [30]
+        tinyplay-1848    [000] ....  3724.049861: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.050213: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [86-6d]
+        tinyplay-1848    [000] ....  3724.050216: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.050232: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [31]
+        tinyplay-1848    [000] ....  3724.050234: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.050581: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [71-93]
+        tinyplay-1848    [000] ....  3724.050584: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.050599: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [32]
+        tinyplay-1848    [000] ....  3724.050601: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.050950: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [43-06]
+        tinyplay-1848    [000] ....  3724.050953: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.050967: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [33]
+        tinyplay-1848    [000] ....  3724.050970: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.051317: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [68-9b]
+        tinyplay-1848    [000] ....  3724.051320: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.051335: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [34]
+        tinyplay-1848    [000] ....  3724.051337: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.051687: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [90-dc]
+        tinyplay-1848    [000] ....  3724.051690: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.051705: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [35]
+        tinyplay-1848    [000] ....  3724.051707: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.052055: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [d5-08]
+        tinyplay-1848    [000] ....  3724.052057: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.052072: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [36]
+        tinyplay-1848    [000] ....  3724.052075: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.052424: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [a8-35]
+        tinyplay-1848    [000] ....  3724.052427: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.052442: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [37]
+        tinyplay-1848    [000] ....  3724.052445: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.052793: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [f1-84]
+        tinyplay-1848    [000] ....  3724.052796: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.052915: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [38]
+        tinyplay-1848    [000] ....  3724.052917: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.053278: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [08-00]
+        tinyplay-1848    [000] ....  3724.053281: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.053297: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [39]
+        tinyplay-1848    [000] ....  3724.053299: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.053655: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [90-05]
+        tinyplay-1848    [000] ....  3724.053658: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.053675: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3a]
+        tinyplay-1848    [000] ....  3724.053677: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.054036: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [88-84]
+        tinyplay-1848    [000] ....  3724.054039: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.054054: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3b]
+        tinyplay-1848    [000] ....  3724.054057: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.054405: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-66]
+        tinyplay-1848    [000] ....  3724.054408: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.054424: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3c]
+        tinyplay-1848    [000] ....  3724.054426: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.054778: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [0e-d2]
+        tinyplay-1848    [000] ....  3724.054780: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.054795: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3d]
+        tinyplay-1848    [000] ....  3724.054798: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.055146: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-63]
+        tinyplay-1848    [000] ....  3724.055148: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.055164: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3e]
+        tinyplay-1848    [000] ....  3724.055166: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.055517: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-ae]
+        tinyplay-1848    [000] ....  3724.055520: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.055535: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3f]
+        tinyplay-1848    [000] ....  3724.055538: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.055887: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [05-05]
+        tinyplay-1848    [000] ....  3724.055889: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.055904: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [40]
+        tinyplay-1848    [000] ....  3724.055907: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.056259: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [ff-a0]
+        tinyplay-1848    [000] ....  3724.056261: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.056277: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [50]
+        tinyplay-1848    [000] ....  3724.056279: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.056627: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1f-94]
+        tinyplay-1848    [000] ....  3724.056630: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.056645: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [51]
+        tinyplay-1848    [000] ....  3724.056648: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.057057: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-f3]
+        tinyplay-1848    [000] ....  3724.057059: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.057075: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [52]
+        tinyplay-1848    [000] ....  3724.057078: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.057434: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3e-e8]
+        tinyplay-1848    [000] ....  3724.057436: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.057451: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [53]
+        tinyplay-1848    [000] ....  3724.057454: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.057808: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [80-05]
+        tinyplay-1848    [000] ....  3724.057811: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.057826: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [54]
+        tinyplay-1848    [000] ....  3724.057829: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.058178: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3724.058180: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.058195: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [55]
+        tinyplay-1848    [000] ....  3724.058198: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.058545: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-02]
+        tinyplay-1848    [000] ....  3724.058548: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.058563: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [56]
+        tinyplay-1848    [000] ....  3724.058565: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.058915: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [38-00]
+        tinyplay-1848    [000] ....  3724.058917: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.058932: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [57]
+        tinyplay-1848    [000] ....  3724.058935: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.059282: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [84-c9]
+        tinyplay-1848    [000] ....  3724.059285: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.059300: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [58]
+        tinyplay-1848    [000] ....  3724.059303: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.059655: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [41-d6]
+        tinyplay-1848    [000] ....  3724.059658: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.059673: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [59]
+        tinyplay-1848    [000] ....  3724.059676: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.060025: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.060027: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.060042: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5a]
+        tinyplay-1848    [000] ....  3724.060045: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.060393: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.060395: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.060410: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5b]
+        tinyplay-1848    [000] ....  3724.060412: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.060760: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-c0]
+        tinyplay-1848    [000] ....  3724.060763: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.060778: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5c]
+        tinyplay-1848    [000] ....  3724.060780: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.061211: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-49]
+        tinyplay-1848    [000] ....  3724.061214: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.061230: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [60]
+        tinyplay-1848    [000] ....  3724.061232: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.061589: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [0f-cd]
+        tinyplay-1848    [000] ....  3724.061592: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.061607: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [61]
+        tinyplay-1848    [000] ....  3724.061609: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.061963: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [99-6c]
+        tinyplay-1848    [000] ....  3724.061966: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.061982: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [62]
+        tinyplay-1848    [000] ....  3724.061984: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.062332: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [4a-40]
+        tinyplay-1848    [000] ....  3724.062335: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.062350: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [63]
+        tinyplay-1848    [000] ....  3724.062352: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.062703: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [60-77]
+        tinyplay-1848    [000] ....  3724.062705: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.062721: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [64]
+        tinyplay-1848    [000] ....  3724.062723: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.063071: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-53]
+        tinyplay-1848    [000] ....  3724.063073: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.063088: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [65]
+        tinyplay-1848    [000] ....  3724.063091: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.063439: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5c-a1]
+        tinyplay-1848    [000] ....  3724.063441: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.063456: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [66]
+        tinyplay-1848    [000] ....  3724.063459: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.063809: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [40-f9]
+        tinyplay-1848    [000] ....  3724.063811: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.063826: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [67]
+        tinyplay-1848    [000] ....  3724.063829: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.064183: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [50-8e]
+        tinyplay-1848    [000] ....  3724.064186: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.064200: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [68]
+        tinyplay-1848    [000] ....  3724.064203: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.064552: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-48]
+        tinyplay-1848    [000] ....  3724.064555: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.064570: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [70]
+        tinyplay-1848    [000] ....  3724.064573: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.064929: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.064932: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.064949: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [71]
+        tinyplay-1848    [000] ....  3724.064952: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.065309: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3724.065311: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.065326: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [72]
+        tinyplay-1848    [000] ....  3724.065328: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.065683: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-04]
+        tinyplay-1848    [000] ....  3724.065685: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.065701: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [73]
+        tinyplay-1848    [000] ....  3724.065704: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.066056: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3724.066058: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.066073: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [74]
+        tinyplay-1848    [000] ....  3724.066076: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.066424: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.066427: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.066441: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [75]
+        tinyplay-1848    [000] ....  3724.066444: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.066798: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.066800: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.066816: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [76]
+        tinyplay-1848    [000] ....  3724.066818: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.067166: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.067169: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.067185: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [77]
+        tinyplay-1848    [000] ....  3724.067187: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.067539: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.067541: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.067557: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [78]
+        tinyplay-1848    [000] ....  3724.067559: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.067907: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [83-ea]
+        tinyplay-1848    [000] ....  3724.067910: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.067925: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [79]
+        tinyplay-1848    [000] ....  3724.067928: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.068276: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5b-f7]
+        tinyplay-1848    [000] ....  3724.068278: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.068293: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7a]
+        tinyplay-1848    [000] ....  3724.068296: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.068643: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-f2]
+        tinyplay-1848    [000] ....  3724.068645: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.068660: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7b]
+        tinyplay-1848    [000] ....  3724.068663: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.069089: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [7b-f8]
+        tinyplay-1848    [000] ....  3724.069092: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.069108: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7c]
+        tinyplay-1848    [000] ....  3724.069111: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.069468: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [83-ea]
+        tinyplay-1848    [000] ....  3724.069471: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.069487: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7d]
+        tinyplay-1848    [000] ....  3724.069491: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.069846: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5b-f7]
+        tinyplay-1848    [000] ....  3724.069849: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.069865: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7e]
+        tinyplay-1848    [000] ....  3724.069867: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.070216: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-f2]
+        tinyplay-1848    [000] ....  3724.070219: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.070235: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7f]
+        tinyplay-1848    [000] ....  3724.070238: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.070588: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [7b-f8]
+        tinyplay-1848    [000] ....  3724.070591: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.070613: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3724.070616: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.070965: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-42]
+        tinyplay-1848    [000] ....  3724.070968: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.070973: i2c_write: i2c-5 #0 a=035 f=0000 l=3 [04-73-43]
+        tinyplay-1848    [000] ....  3724.071204: i2c_result: i2c-5 n=1 ret=1
+        tinyplay-1848    [000] ....  3724.071269: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3724.071272: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.071621: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-43]
+        tinyplay-1848    [000] ....  3724.071624: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.071628: i2c_write: i2c-5 #0 a=035 f=0000 l=3 [04-73-42]
+        tinyplay-1848    [000] ....  3724.071860: i2c_result: i2c-5 n=1 ret=1
+        tinyplay-1848    [000] ....  3724.073930: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.073933: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.074293: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.074296: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.076364: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.076367: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.076719: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.076722: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.078792: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.078795: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.079152: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.079155: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.081228: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.081232: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.081588: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.081592: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.083661: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.083664: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.084012: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.084015: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.086087: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.086090: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.086447: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.086450: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.088519: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.088522: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.088922: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.088925: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.090998: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.091001: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.091360: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.091363: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.093435: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.093438: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.093793: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.093795: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.095865: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.095868: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.096218: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.096221: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.098331: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [54]
+        tinyplay-1848    [000] ....  3724.098334: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.098685: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3724.098688: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.098727: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [00]
+        tinyplay-1848    [000] ....  3724.098729: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.099078: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [21-13]
+        tinyplay-1848    [000] ....  3724.099081: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.099097: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.099100: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.099451: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.099453: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.099469: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [02]
+        tinyplay-1848    [000] ....  3724.099471: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.099820: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.099823: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.099838: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [03]
+        tinyplay-1848    [000] ....  3724.099840: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.100188: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [ff-ff]
+        tinyplay-1848    [000] ....  3724.100191: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.100206: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3724.100208: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.100557: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-42]
+        tinyplay-1848    [000] ....  3724.100560: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.100576: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [05]
+        tinyplay-1848    [000] ....  3724.100578: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.100963: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [03-c0]
+        tinyplay-1848    [003] ....  3724.100967: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.100988: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [06]
+        tinyplay-1848    [003] ....  3724.100991: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.101367: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-e8]
+        tinyplay-1848    [003] ....  3724.101369: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.101386: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [07]
+        tinyplay-1848    [003] ....  3724.101389: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.101762: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-10]
+        tinyplay-1848    [003] ....  3724.101765: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.101781: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [08]
+        tinyplay-1848    [003] ....  3724.101784: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.102154: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-30]
+        tinyplay-1848    [003] ....  3724.102157: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.102174: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [09]
+        tinyplay-1848    [003] ....  3724.102177: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.102541: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [66-72]
+        tinyplay-1848    [003] ....  3724.102543: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.102558: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0a]
+        tinyplay-1848    [003] ....  3724.102561: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.102925: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [09-64]
+        tinyplay-1848    [003] ....  3724.102927: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.102942: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0b]
+        tinyplay-1848    [003] ....  3724.102944: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.103307: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [25-90]
+        tinyplay-1848    [003] ....  3724.103310: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.103325: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0c]
+        tinyplay-1848    [003] ....  3724.103327: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.103690: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1c-64]
+        tinyplay-1848    [003] ....  3724.103693: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.103707: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0d]
+        tinyplay-1848    [003] ....  3724.103710: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.104071: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-5b]
+        tinyplay-1848    [003] ....  3724.104074: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.104088: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0e]
+        tinyplay-1848    [003] ....  3724.104090: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.104452: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [4a-9b]
+        tinyplay-1848    [003] ....  3724.104455: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.104470: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0f]
+        tinyplay-1848    [003] ....  3724.104472: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.104894: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [50-64]
+        tinyplay-1848    [003] ....  3724.104897: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.104924: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [10]
+        tinyplay-1848    [003] ....  3724.104927: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.105294: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [d0-08]
+        tinyplay-1848    [003] ....  3724.105297: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.105313: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [11]
+        tinyplay-1848    [003] ....  3724.105315: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.105679: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1f-20]
+        tinyplay-1848    [003] ....  3724.105682: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.105699: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [12]
+        tinyplay-1848    [003] ....  3724.105701: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.106067: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-2b]
+        tinyplay-1848    [003] ....  3724.106069: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.106084: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [13]
+        tinyplay-1848    [003] ....  3724.106086: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.106449: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [21-02]
+        tinyplay-1848    [003] ....  3724.106451: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.106466: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [14]
+        tinyplay-1848    [003] ....  3724.106468: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.106880: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [c0-03]
+        tinyplay-1848    [003] ....  3724.106883: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.106898: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [15]
+        tinyplay-1848    [003] ....  3724.106901: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.107265: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-43]
+        tinyplay-1848    [003] ....  3724.107267: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.107282: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [16]
+        tinyplay-1848    [003] ....  3724.107284: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.107693: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-0a]
+        tinyplay-1848    [003] ....  3724.107696: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.107712: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [20]
+        tinyplay-1848    [003] ....  3724.107714: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.108086: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [93-00]
+        tinyplay-1848    [003] ....  3724.108089: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.108104: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [21]
+        tinyplay-1848    [003] ....  3724.108106: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.108469: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-63]
+        tinyplay-1848    [003] ....  3724.108471: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.108485: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [22]
+        tinyplay-1848    [003] ....  3724.108488: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.108941: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-19]
+        tinyplay-1848    [003] ....  3724.108944: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.108960: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [23]
+        tinyplay-1848    [003] ....  3724.108962: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.109367: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-63]
+        tinyplay-1848    [003] ....  3724.109369: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.109386: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [24]
+        tinyplay-1848    [003] ....  3724.109388: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.109761: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [003] ....  3724.109763: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.109787: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [25]
+        tinyplay-1848    [003] ....  3724.109789: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.110161: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [003] ....  3724.110164: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.110180: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [26]
+        tinyplay-1848    [003] ....  3724.110182: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.110546: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [003] ....  3724.110549: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.110564: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [27]
+        tinyplay-1848    [003] ....  3724.110566: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.110928: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [003] ....  3724.110930: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.110945: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [28]
+        tinyplay-1848    [003] ....  3724.110947: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.111311: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [003] ....  3724.111313: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.111328: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [29]
+        tinyplay-1848    [003] ....  3724.111330: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.111693: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-02]
+        tinyplay-1848    [003] ....  3724.111695: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.111710: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [2a]
+        tinyplay-1848    [003] ....  3724.111712: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.112074: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-48]
+        tinyplay-1848    [003] ....  3724.112076: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.112091: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [2b]
+        tinyplay-1848    [003] ....  3724.112094: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.112457: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [003] ....  3724.112460: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.112475: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [30]
+        tinyplay-1848    [003] ....  3724.112477: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.112859: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [86-6d]
+        tinyplay-1848    [003] ....  3724.112861: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.112880: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [31]
+        tinyplay-1848    [003] ....  3724.112881: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.113214: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [71-93]
+        tinyplay-1848    [003] ....  3724.113215: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.113226: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [32]
+        tinyplay-1848    [003] ....  3724.113227: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.113558: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [43-06]
+        tinyplay-1848    [003] ....  3724.113560: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.113569: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [33]
+        tinyplay-1848    [003] ....  3724.113571: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.113896: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [68-9b]
+        tinyplay-1848    [003] ....  3724.113897: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.113906: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [34]
+        tinyplay-1848    [003] ....  3724.113907: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.114253: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [90-dc]
+        tinyplay-1848    [003] ....  3724.114256: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.114271: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [35]
+        tinyplay-1848    [003] ....  3724.114273: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.114638: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [d5-08]
+        tinyplay-1848    [003] ....  3724.114640: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.114655: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [36]
+        tinyplay-1848    [003] ....  3724.114657: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.115026: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [a8-35]
+        tinyplay-1848    [003] ....  3724.115028: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.115043: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [37]
+        tinyplay-1848    [003] ....  3724.115045: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.115410: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [f1-84]
+        tinyplay-1848    [003] ....  3724.115413: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.115427: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [38]
+        tinyplay-1848    [003] ....  3724.115429: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.115795: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [08-00]
+        tinyplay-1848    [003] ....  3724.115798: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.115812: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [39]
+        tinyplay-1848    [003] ....  3724.115814: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.116177: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [90-05]
+        tinyplay-1848    [003] ....  3724.116179: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.116194: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3a]
+        tinyplay-1848    [003] ....  3724.116196: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [003] ....  3724.116559: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [88-84]
+        tinyplay-1848    [003] ....  3724.116562: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [003] ....  3724.116576: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3b]
+        tinyplay-1848    [003] ....  3724.116579: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.116981: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-66]
+        tinyplay-1848    [001] ....  3724.116984: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.117005: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3c]
+        tinyplay-1848    [001] ....  3724.117008: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.117376: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [0e-d2]
+        tinyplay-1848    [001] ....  3724.117378: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.117394: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3d]
+        tinyplay-1848    [001] ....  3724.117397: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.117761: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-63]
+        tinyplay-1848    [001] ....  3724.117763: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.117780: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3e]
+        tinyplay-1848    [001] ....  3724.117782: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.118142: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-ae]
+        tinyplay-1848    [001] ....  3724.118145: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.118161: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3f]
+        tinyplay-1848    [001] ....  3724.118163: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.118523: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [05-05]
+        tinyplay-1848    [001] ....  3724.118525: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.118541: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [40]
+        tinyplay-1848    [001] ....  3724.118544: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.118900: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [ff-a0]
+        tinyplay-1848    [001] ....  3724.118902: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.118918: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [50]
+        tinyplay-1848    [001] ....  3724.118921: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.119277: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1f-94]
+        tinyplay-1848    [001] ....  3724.119279: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.119294: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [51]
+        tinyplay-1848    [001] ....  3724.119296: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.119654: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-f3]
+        tinyplay-1848    [001] ....  3724.119656: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.119672: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [52]
+        tinyplay-1848    [001] ....  3724.119674: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.120030: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3e-e8]
+        tinyplay-1848    [001] ....  3724.120033: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.120048: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [53]
+        tinyplay-1848    [001] ....  3724.120050: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.120406: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [80-05]
+        tinyplay-1848    [001] ....  3724.120408: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.120424: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [54]
+        tinyplay-1848    [001] ....  3724.120426: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.120784: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [001] ....  3724.120787: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.120802: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [55]
+        tinyplay-1848    [001] ....  3724.120804: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.121238: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-02]
+        tinyplay-1848    [001] ....  3724.121241: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.121257: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [56]
+        tinyplay-1848    [001] ....  3724.121260: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.121621: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [38-00]
+        tinyplay-1848    [001] ....  3724.121623: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.121640: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [57]
+        tinyplay-1848    [001] ....  3724.121643: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.122001: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [84-c9]
+        tinyplay-1848    [001] ....  3724.122004: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.122018: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [58]
+        tinyplay-1848    [001] ....  3724.122021: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.122378: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [41-d6]
+        tinyplay-1848    [001] ....  3724.122380: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.122395: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [59]
+        tinyplay-1848    [001] ....  3724.122398: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.122755: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [001] ....  3724.122757: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.122773: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5a]
+        tinyplay-1848    [001] ....  3724.122775: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.123137: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [001] ....  3724.123139: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.123155: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5b]
+        tinyplay-1848    [001] ....  3724.123157: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.123514: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-c0]
+        tinyplay-1848    [001] ....  3724.123516: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.123531: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5c]
+        tinyplay-1848    [001] ....  3724.123534: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.123892: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-49]
+        tinyplay-1848    [001] ....  3724.123895: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.123910: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [60]
+        tinyplay-1848    [001] ....  3724.123912: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.124268: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [0f-cd]
+        tinyplay-1848    [001] ....  3724.124271: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.124286: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [61]
+        tinyplay-1848    [001] ....  3724.124288: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [001] ....  3724.124643: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [99-6c]
+        tinyplay-1848    [001] ....  3724.124646: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [001] ....  3724.124662: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [62]
+        tinyplay-1848    [001] ....  3724.124664: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.125042: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [4a-40]
+        tinyplay-1848    [000] ....  3724.125046: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.125064: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [63]
+        tinyplay-1848    [000] ....  3724.125067: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.125425: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [60-77]
+        tinyplay-1848    [000] ....  3724.125427: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.125442: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [64]
+        tinyplay-1848    [000] ....  3724.125445: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.125800: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-53]
+        tinyplay-1848    [000] ....  3724.125803: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.125819: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [65]
+        tinyplay-1848    [000] ....  3724.125821: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.126168: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5c-a1]
+        tinyplay-1848    [000] ....  3724.126171: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.126186: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [66]
+        tinyplay-1848    [000] ....  3724.126189: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.126540: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [40-f9]
+        tinyplay-1848    [000] ....  3724.126543: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.126557: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [67]
+        tinyplay-1848    [000] ....  3724.126560: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.126909: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [50-8e]
+        tinyplay-1848    [000] ....  3724.126912: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.126927: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [68]
+        tinyplay-1848    [000] ....  3724.126930: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.127278: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-48]
+        tinyplay-1848    [000] ....  3724.127281: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.127296: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [70]
+        tinyplay-1848    [000] ....  3724.127299: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.127647: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.127650: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.127666: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [71]
+        tinyplay-1848    [000] ....  3724.127668: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.128019: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3724.128021: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.128036: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [72]
+        tinyplay-1848    [000] ....  3724.128039: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.128388: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-04]
+        tinyplay-1848    [000] ....  3724.128390: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.128405: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [73]
+        tinyplay-1848    [000] ....  3724.128408: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.128756: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3724.128758: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.128774: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [74]
+        tinyplay-1848    [000] ....  3724.128776: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.129193: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.129196: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.129213: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [75]
+        tinyplay-1848    [000] ....  3724.129215: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.129569: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.129572: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.129586: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [76]
+        tinyplay-1848    [000] ....  3724.129589: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.129944: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.129947: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.129964: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [77]
+        tinyplay-1848    [000] ....  3724.129966: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.130314: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.130317: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.130332: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [78]
+        tinyplay-1848    [000] ....  3724.130334: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.130682: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [83-ea]
+        tinyplay-1848    [000] ....  3724.130685: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.130701: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [79]
+        tinyplay-1848    [000] ....  3724.130703: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.131093: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5b-f7]
+        tinyplay-1848    [000] ....  3724.131096: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.131111: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7a]
+        tinyplay-1848    [000] ....  3724.131113: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.131466: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-f2]
+        tinyplay-1848    [000] ....  3724.131469: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.131485: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7b]
+        tinyplay-1848    [000] ....  3724.131487: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.131835: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [7b-f8]
+        tinyplay-1848    [000] ....  3724.131838: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.131853: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7c]
+        tinyplay-1848    [000] ....  3724.131855: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.132203: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [83-ea]
+        tinyplay-1848    [000] ....  3724.132206: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.132220: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7d]
+        tinyplay-1848    [000] ....  3724.132222: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.132571: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5b-f7]
+        tinyplay-1848    [000] ....  3724.132574: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.132589: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7e]
+        tinyplay-1848    [000] ....  3724.132592: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.133055: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-f2]
+        tinyplay-1848    [000] ....  3724.133058: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.133075: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7f]
+        tinyplay-1848    [000] ....  3724.133078: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.133436: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [7b-f8]
+        tinyplay-1848    [000] ....  3724.133439: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.133462: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3724.133464: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.133822: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-42]
+        tinyplay-1848    [000] ....  3724.133824: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.133831: i2c_write: i2c-5 #0 a=035 f=0000 l=3 [04-73-43]
+        tinyplay-1848    [000] ....  3724.134067: i2c_result: i2c-5 n=1 ret=1
+        tinyplay-1848    [000] ....  3724.134133: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3724.134136: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.134488: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-43]
+        tinyplay-1848    [000] ....  3724.134491: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.134496: i2c_write: i2c-5 #0 a=035 f=0000 l=3 [04-73-42]
+        tinyplay-1848    [000] ....  3724.134728: i2c_result: i2c-5 n=1 ret=1
+        tinyplay-1848    [000] ....  3724.136794: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.136797: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.137208: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.137211: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.139282: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.139285: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.139642: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.139645: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.141716: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.141719: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.142077: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.142080: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.144149: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.144152: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.144501: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.144503: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.146575: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.146578: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.146938: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.146941: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.149013: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.149016: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.149376: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.149379: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.151448: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.151451: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.151800: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.151803: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.153874: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.153878: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.154235: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.154239: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.156309: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.156312: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.156661: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.156664: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.158737: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.158740: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.159098: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.159101: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.161212: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [54]
+        tinyplay-1848    [000] ....  3724.161215: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.161565: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3724.161568: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.161607: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [00]
+        tinyplay-1848    [000] ....  3724.161609: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.161961: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [21-13]
+        tinyplay-1848    [000] ....  3724.161964: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.161979: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [01]
+        tinyplay-1848    [000] ....  3724.161981: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.162331: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.162333: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.162349: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [02]
+        tinyplay-1848    [000] ....  3724.162351: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.162700: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.162702: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.162717: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [03]
+        tinyplay-1848    [000] ....  3724.162720: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.163068: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [ff-ff]
+        tinyplay-1848    [000] ....  3724.163070: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.163085: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3724.163088: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.163439: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-42]
+        tinyplay-1848    [000] ....  3724.163442: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.163456: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [05]
+        tinyplay-1848    [000] ....  3724.163459: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.163806: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [03-c0]
+        tinyplay-1848    [000] ....  3724.163809: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.163824: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [06]
+        tinyplay-1848    [000] ....  3724.163827: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.164174: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-e8]
+        tinyplay-1848    [000] ....  3724.164177: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.164192: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [07]
+        tinyplay-1848    [000] ....  3724.164194: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.164543: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-10]
+        tinyplay-1848    [000] ....  3724.164546: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.164561: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [08]
+        tinyplay-1848    [000] ....  3724.164563: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.164946: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-30]
+        tinyplay-1848    [000] ....  3724.164948: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.164965: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [09]
+        tinyplay-1848    [000] ....  3724.164968: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.165326: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [66-72]
+        tinyplay-1848    [000] ....  3724.165329: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.165344: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0a]
+        tinyplay-1848    [000] ....  3724.165347: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.165703: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [09-64]
+        tinyplay-1848    [000] ....  3724.165706: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.165720: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0b]
+        tinyplay-1848    [000] ....  3724.165723: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.166079: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [25-90]
+        tinyplay-1848    [000] ....  3724.166082: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.166098: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0c]
+        tinyplay-1848    [000] ....  3724.166100: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.166459: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1c-64]
+        tinyplay-1848    [000] ....  3724.166462: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.166478: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0d]
+        tinyplay-1848    [000] ....  3724.166481: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.166829: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-5b]
+        tinyplay-1848    [000] ....  3724.166832: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.166847: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0e]
+        tinyplay-1848    [000] ....  3724.166849: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.167198: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [4a-9b]
+        tinyplay-1848    [000] ....  3724.167201: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.167216: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [0f]
+        tinyplay-1848    [000] ....  3724.167218: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.167566: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [50-64]
+        tinyplay-1848    [000] ....  3724.167569: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.167584: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [10]
+        tinyplay-1848    [000] ....  3724.167586: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.167938: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [d0-08]
+        tinyplay-1848    [000] ....  3724.167943: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.167958: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [11]
+        tinyplay-1848    [000] ....  3724.167961: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.168310: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1f-20]
+        tinyplay-1848    [000] ....  3724.168312: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.168327: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [12]
+        tinyplay-1848    [000] ....  3724.168330: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.168679: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-2b]
+        tinyplay-1848    [000] ....  3724.168681: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.168696: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [13]
+        tinyplay-1848    [000] ....  3724.168699: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.169095: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [21-02]
+        tinyplay-1848    [000] ....  3724.169098: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.169114: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [14]
+        tinyplay-1848    [000] ....  3724.169117: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.169473: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [c0-03]
+        tinyplay-1848    [000] ....  3724.169476: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.169493: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [15]
+        tinyplay-1848    [000] ....  3724.169495: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.169855: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-43]
+        tinyplay-1848    [000] ....  3724.169858: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.169873: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [16]
+        tinyplay-1848    [000] ....  3724.169876: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.170224: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-0a]
+        tinyplay-1848    [000] ....  3724.170227: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.170242: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [20]
+        tinyplay-1848    [000] ....  3724.170245: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.170593: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [93-00]
+        tinyplay-1848    [000] ....  3724.170596: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.170611: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [21]
+        tinyplay-1848    [000] ....  3724.170614: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.170963: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-63]
+        tinyplay-1848    [000] ....  3724.170965: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.170981: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [22]
+        tinyplay-1848    [000] ....  3724.170983: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.171335: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-19]
+        tinyplay-1848    [000] ....  3724.171338: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.171353: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [23]
+        tinyplay-1848    [000] ....  3724.171356: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.171704: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-63]
+        tinyplay-1848    [000] ....  3724.171707: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.171722: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [24]
+        tinyplay-1848    [000] ....  3724.171724: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.172072: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.172075: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.172090: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [25]
+        tinyplay-1848    [000] ....  3724.172093: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.172441: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.172443: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.172459: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [26]
+        tinyplay-1848    [000] ....  3724.172462: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.172909: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.172912: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.172929: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [27]
+        tinyplay-1848    [000] ....  3724.172932: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.173291: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3724.173294: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.173309: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [28]
+        tinyplay-1848    [000] ....  3724.173311: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.173669: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3724.173672: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.173688: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [29]
+        tinyplay-1848    [000] ....  3724.173691: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.174047: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-02]
+        tinyplay-1848    [000] ....  3724.174049: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.174065: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [2a]
+        tinyplay-1848    [000] ....  3724.174068: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.174421: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-48]
+        tinyplay-1848    [000] ....  3724.174423: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.174439: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [2b]
+        tinyplay-1848    [000] ....  3724.174441: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.174789: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.174792: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.174807: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [30]
+        tinyplay-1848    [000] ....  3724.174809: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.175157: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [86-6d]
+        tinyplay-1848    [000] ....  3724.175159: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.175174: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [31]
+        tinyplay-1848    [000] ....  3724.175177: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.175525: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [71-93]
+        tinyplay-1848    [000] ....  3724.175528: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.175543: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [32]
+        tinyplay-1848    [000] ....  3724.175545: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.175896: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [43-06]
+        tinyplay-1848    [000] ....  3724.175898: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.175914: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [33]
+        tinyplay-1848    [000] ....  3724.175916: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.176266: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [68-9b]
+        tinyplay-1848    [000] ....  3724.176268: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.176283: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [34]
+        tinyplay-1848    [000] ....  3724.176286: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.176633: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [90-dc]
+        tinyplay-1848    [000] ....  3724.176636: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.176651: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [35]
+        tinyplay-1848    [000] ....  3724.176654: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.177066: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [d5-08]
+        tinyplay-1848    [000] ....  3724.177069: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.177086: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [36]
+        tinyplay-1848    [000] ....  3724.177088: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.177448: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [a8-35]
+        tinyplay-1848    [000] ....  3724.177451: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.177466: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [37]
+        tinyplay-1848    [000] ....  3724.177469: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.177825: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [f1-84]
+        tinyplay-1848    [000] ....  3724.177828: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.177843: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [38]
+        tinyplay-1848    [000] ....  3724.177846: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.178194: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [08-00]
+        tinyplay-1848    [000] ....  3724.178197: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.178212: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [39]
+        tinyplay-1848    [000] ....  3724.178215: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.178564: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [90-05]
+        tinyplay-1848    [000] ....  3724.178566: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.178581: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3a]
+        tinyplay-1848    [000] ....  3724.178584: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.178932: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [88-84]
+        tinyplay-1848    [000] ....  3724.178934: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.178949: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3b]
+        tinyplay-1848    [000] ....  3724.178951: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.179302: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-66]
+        tinyplay-1848    [000] ....  3724.179305: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.179321: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3c]
+        tinyplay-1848    [000] ....  3724.179323: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.179671: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [0e-d2]
+        tinyplay-1848    [000] ....  3724.179674: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.179689: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3d]
+        tinyplay-1848    [000] ....  3724.179691: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.180039: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [06-63]
+        tinyplay-1848    [000] ....  3724.180042: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.180057: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3e]
+        tinyplay-1848    [000] ....  3724.180060: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.180408: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-ae]
+        tinyplay-1848    [000] ....  3724.180410: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.180425: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [3f]
+        tinyplay-1848    [000] ....  3724.180427: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.180779: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [05-05]
+        tinyplay-1848    [000] ....  3724.180782: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.180796: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [40]
+        tinyplay-1848    [000] ....  3724.180799: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.181222: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [ff-a0]
+        tinyplay-1848    [000] ....  3724.181225: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.181242: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [50]
+        tinyplay-1848    [000] ....  3724.181245: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.181601: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [1f-94]
+        tinyplay-1848    [000] ....  3724.181604: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.181620: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [51]
+        tinyplay-1848    [000] ....  3724.181622: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.181980: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-f3]
+        tinyplay-1848    [000] ....  3724.181982: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.181999: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [52]
+        tinyplay-1848    [000] ....  3724.182001: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.182356: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3e-e8]
+        tinyplay-1848    [000] ....  3724.182358: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.182373: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [53]
+        tinyplay-1848    [000] ....  3724.182376: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.182724: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [80-05]
+        tinyplay-1848    [000] ....  3724.182727: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.182741: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [54]
+        tinyplay-1848    [000] ....  3724.182744: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.183093: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [17-08]
+        tinyplay-1848    [000] ....  3724.183096: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.183111: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [55]
+        tinyplay-1848    [000] ....  3724.183114: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.183461: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [02-02]
+        tinyplay-1848    [000] ....  3724.183464: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.183478: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [56]
+        tinyplay-1848    [000] ....  3724.183481: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.183832: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [38-00]
+        tinyplay-1848    [000] ....  3724.183834: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.183849: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [57]
+        tinyplay-1848    [000] ....  3724.183851: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.184199: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [84-c9]
+        tinyplay-1848    [000] ....  3724.184201: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.184217: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [58]
+        tinyplay-1848    [000] ....  3724.184219: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.184567: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [41-d6]
+        tinyplay-1848    [000] ....  3724.184569: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.184585: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [59]
+        tinyplay-1848    [000] ....  3724.184587: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.184948: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.184951: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.184968: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5a]
+        tinyplay-1848    [000] ....  3724.184971: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.185329: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.185332: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.185347: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5b]
+        tinyplay-1848    [000] ....  3724.185350: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.185709: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-c0]
+        tinyplay-1848    [000] ....  3724.185712: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.185728: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [5c]
+        tinyplay-1848    [000] ....  3724.185730: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.186079: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-49]
+        tinyplay-1848    [000] ....  3724.186081: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.186097: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [60]
+        tinyplay-1848    [000] ....  3724.186099: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.186448: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [0f-cd]
+        tinyplay-1848    [000] ....  3724.186451: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.186466: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [61]
+        tinyplay-1848    [000] ....  3724.186468: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.186816: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [99-6c]
+        tinyplay-1848    [000] ....  3724.186818: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.186833: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [62]
+        tinyplay-1848    [000] ....  3724.186835: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.187187: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [4a-40]
+        tinyplay-1848    [000] ....  3724.187189: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.187205: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [63]
+        tinyplay-1848    [000] ....  3724.187207: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.187555: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [60-77]
+        tinyplay-1848    [000] ....  3724.187558: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.187573: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [64]
+        tinyplay-1848    [000] ....  3724.187576: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.187924: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-53]
+        tinyplay-1848    [000] ....  3724.187927: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.187943: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [65]
+        tinyplay-1848    [000] ....  3724.187946: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.188293: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5c-a1]
+        tinyplay-1848    [000] ....  3724.188295: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.188310: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [66]
+        tinyplay-1848    [000] ....  3724.188313: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.188664: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [40-f9]
+        tinyplay-1848    [000] ....  3724.188667: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.188682: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [67]
+        tinyplay-1848    [000] ....  3724.188685: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.189106: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [50-8e]
+        tinyplay-1848    [000] ....  3724.189109: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.189126: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [68]
+        tinyplay-1848    [000] ....  3724.189128: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.189485: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-48]
+        tinyplay-1848    [000] ....  3724.189488: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.189503: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [70]
+        tinyplay-1848    [000] ....  3724.189506: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.189861: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.189864: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.189880: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [71]
+        tinyplay-1848    [000] ....  3724.189883: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.190235: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3724.190238: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.190253: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [72]
+        tinyplay-1848    [000] ....  3724.190255: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.190603: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [3c-04]
+        tinyplay-1848    [000] ....  3724.190606: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.190621: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [73]
+        tinyplay-1848    [000] ....  3724.190623: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.190970: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-40]
+        tinyplay-1848    [000] ....  3724.190973: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.190988: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [74]
+        tinyplay-1848    [000] ....  3724.190991: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.191338: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.191341: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.191357: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [75]
+        tinyplay-1848    [000] ....  3724.191359: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.191710: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.191713: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.191728: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [76]
+        tinyplay-1848    [000] ....  3724.191730: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.192078: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.192081: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.192096: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [77]
+        tinyplay-1848    [000] ....  3724.192098: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.192446: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [00-00]
+        tinyplay-1848    [000] ....  3724.192448: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.192463: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [78]
+        tinyplay-1848    [000] ....  3724.192466: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.192871: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [83-ea]
+        tinyplay-1848    [000] ....  3724.192874: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.192905: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [79]
+        tinyplay-1848    [000] ....  3724.192907: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.193269: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5b-f7]
+        tinyplay-1848    [000] ....  3724.193272: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.193288: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7a]
+        tinyplay-1848    [000] ....  3724.193290: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.193648: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-f2]
+        tinyplay-1848    [000] ....  3724.193650: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.193667: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7b]
+        tinyplay-1848    [000] ....  3724.193669: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.194026: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [7b-f8]
+        tinyplay-1848    [000] ....  3724.194029: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.194044: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7c]
+        tinyplay-1848    [000] ....  3724.194047: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.194395: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [83-ea]
+        tinyplay-1848    [000] ....  3724.194397: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.194412: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7d]
+        tinyplay-1848    [000] ....  3724.194415: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.194766: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [5b-f7]
+        tinyplay-1848    [000] ....  3724.194768: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.194783: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7e]
+        tinyplay-1848    [000] ....  3724.194785: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.195133: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [01-f2]
+        tinyplay-1848    [000] ....  3724.195136: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.195151: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [7f]
+        tinyplay-1848    [000] ....  3724.195153: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.195503: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [7b-f8]
+        tinyplay-1848    [000] ....  3724.195505: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.195528: i2c_write: i2c-5 #0 a=035 f=0000 l=1 [04]
+        tinyplay-1848    [000] ....  3724.195530: i2c_read: i2c-5 #1 a=035 f=0001 l=2
+        tinyplay-1848    [000] ....  3724.195879: i2c_reply: i2c-5 #1 a=035 f=0001 l=2 [73-42]
+        tinyplay-1848    [000] ....  3724.195881: i2c_result: i2c-5 n=2 ret=2
+        tinyplay-1848    [000] ....  3724.195886: i2c_write: i2c-5 #0 a=035 f=0000 l=3 [04-73-43]
+        tinyplay-1848    [000] ....  3724.196116: i2c_result: i2c-5 n=1 ret=1
+    kworker/0:12-588     [000] ....  3724.280506: regulator_enable: name=gcc_ufs_phy_gdsc
+    kworker/0:12-588     [000] ....  3724.280720: regulator_enable: name=pm7325_l7
+    kworker/0:12-588     [000] d..1  3724.281169: clk_enable: ufs_phy_rx_symbol_0_clk
+    kworker/0:12-588     [000] d..1  3724.281181: clk_enable: ufs_phy_rx_symbol_1_clk
+    kworker/0:12-588     [000] d..1  3724.281186: clk_enable: ufs_phy_tx_symbol_0_clk
+        tinyplay-1848    [000] ....  3724.282351: snd_soc_dapm_start: card=diwali-idp-snd-card
+        tinyplay-1848    [000] ....  3724.282455: snd_soc_dapm_done: card=diwali-idp-snd-card
