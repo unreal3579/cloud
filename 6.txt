@@ -1,0 +1,637 @@
+1143-    9050: 9114c3e3     	add	x3, sp, #0x530
+1144-    9054: aa1a03e0     	mov	x0, x26
+1145-    9058: aa1303e1     	mov	x1, x19
+1146-    905c: f90293e8     	str	x8, [sp, #0x520]
+1147-    9060: f90223ea     	str	x10, [sp, #0x440]
+1148-    9064: f9022be9     	str	x9, [sp, #0x450]
+1149-    9068: f9000b5f     	str	xzr, [x26, #0x10]
+1150-    906c: f9000353     	str	x19, [x26]
+1151:    9070: 94002644     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1152-    9074: aa1a03e0     	mov	x0, x26
+1153-    9078: aa1303e1     	mov	x1, x19
+1154-    907c: aa1c03e2     	mov	x2, x28
+1155-    9080: aa1c03e3     	mov	x3, x28
+1156:    9084: 9400263f     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1157-    9088: aa1a03e0     	mov	x0, x26
+1158-    908c: aa1303e1     	mov	x1, x19
+1159-    9090: aa1603e2     	mov	x2, x22
+1160-    9094: aa1603e3     	mov	x3, x22
+1161:    9098: 9400263a     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1162-    909c: aa1a03e0     	mov	x0, x26
+1163-    90a0: aa1303e1     	mov	x1, x19
+1164-    90a4: aa1b03e2     	mov	x2, x27
+1165-    90a8: aa1b03e3     	mov	x3, x27
+1166:    90ac: 94002635     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1167-    90b0: aa1a03e0     	mov	x0, x26
+1168-    90b4: aa1303e1     	mov	x1, x19
+1169-    90b8: aa1403e2     	mov	x2, x20
+1170-    90bc: aa1403e3     	mov	x3, x20
+1171-    90c0: 9114c3f4     	add	x20, sp, #0x530
+1172:    90c4: 9400262f     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1173-    90c8: aa1a03e0     	mov	x0, x26
+1174-    90cc: aa1303e1     	mov	x1, x19
+1175-    90d0: aa1803e2     	mov	x2, x24
+1176-    90d4: aa1803e3     	mov	x3, x24
+1177:    90d8: 9400262a     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1178-    90dc: aa1a03e0     	mov	x0, x26
+1179-    90e0: aa1303e1     	mov	x1, x19
+1180-    90e4: aa1903e2     	mov	x2, x25
+1181-    90e8: aa1903e3     	mov	x3, x25
+1182:    90ec: 94002625     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1183-    90f0: aa1a03e0     	mov	x0, x26
+1184-    90f4: aa1303e1     	mov	x1, x19
+1185-    90f8: aa1503e2     	mov	x2, x21
+1186-    90fc: aa1503e3     	mov	x3, x21
+1187:    9100: 94002620     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1188-    9104: f94283e2     	ldr	x2, [sp, #0x500]
+1189-    9108: aa1a03e0     	mov	x0, x26
+1190-    910c: aa1303e1     	mov	x1, x19
+1191-    9110: aa0203e3     	mov	x3, x2
+1192:    9114: 9400261b     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1193-    9118: f94247e2     	ldr	x2, [sp, #0x488]
+1194-    911c: aa1a03e0     	mov	x0, x26
+1195-    9120: aa1303e1     	mov	x1, x19
+1196-    9124: aa0203e3     	mov	x3, x2
+1197:    9128: 94002616     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1198-    912c: f94243e2     	ldr	x2, [sp, #0x480]
+1199-    9130: aa1a03e0     	mov	x0, x26
+1200-    9134: aa1303e1     	mov	x1, x19
+1201-    9138: aa0203e3     	mov	x3, x2
+1202:    913c: 94002611     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1203-    9140: f9423be2     	ldr	x2, [sp, #0x470]
+1204-    9144: aa1a03e0     	mov	x0, x26
+1205-    9148: aa1303e1     	mov	x1, x19
+1206-    914c: aa0203e3     	mov	x3, x2
+1207:    9150: 9400260c     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1208-    9154: f9426be2     	ldr	x2, [sp, #0x4d0]
+1209-    9158: aa1a03e0     	mov	x0, x26
+1210-    915c: aa1303e1     	mov	x1, x19
+1211-    9160: aa0203e3     	mov	x3, x2
+1212:    9164: 94002607     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1213-    9168: f94263e2     	ldr	x2, [sp, #0x4c0]
+1214-    916c: aa1a03e0     	mov	x0, x26
+1215-    9170: aa1303e1     	mov	x1, x19
+1216-    9174: aa0203e3     	mov	x3, x2
+1217:    9178: 94002602     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1218-    917c: f94233e2     	ldr	x2, [sp, #0x460]
+1219-    9180: aa1a03e0     	mov	x0, x26
+1220-    9184: aa1303e1     	mov	x1, x19
+1221-    9188: aa0203e3     	mov	x3, x2
+1222:    918c: 940025fd     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1223-    9190: f9424be2     	ldr	x2, [sp, #0x490]
+1224-    9194: aa1a03e0     	mov	x0, x26
+1225-    9198: aa1303e1     	mov	x1, x19
+1226-    919c: aa0203e3     	mov	x3, x2
+1227:    91a0: 940025f8     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1228-    91a4: f9427be2     	ldr	x2, [sp, #0x4f0]
+1229-    91a8: aa1a03e0     	mov	x0, x26
+1230-    91ac: aa1303e1     	mov	x1, x19
+1231-    91b0: aa0203e3     	mov	x3, x2
+1232:    91b4: 940025f3     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1233-    91b8: f9421be2     	ldr	x2, [sp, #0x430]
+1234-    91bc: aa1a03e0     	mov	x0, x26
+1235-    91c0: aa1303e1     	mov	x1, x19
+1236-    91c4: aa0203e3     	mov	x3, x2
+1237:    91c8: 940025ee     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1238-    91cc: f94223e2     	ldr	x2, [sp, #0x440]
+1239-    91d0: aa1a03e0     	mov	x0, x26
+1240-    91d4: aa1303e1     	mov	x1, x19
+1241-    91d8: aa0203e3     	mov	x3, x2
+1242:    91dc: 940025e9     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1243-    91e0: f9422be2     	ldr	x2, [sp, #0x450]
+1244-    91e4: aa1a03e0     	mov	x0, x26
+1245-    91e8: aa1303e1     	mov	x1, x19
+1246-    91ec: aa0203e3     	mov	x3, x2
+1247:    91f0: 940025e4     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1248-    91f4: aa1a03e0     	mov	x0, x26
+1249-    91f8: aa1303e1     	mov	x1, x19
+1250-    91fc: aa1703e2     	mov	x2, x23
+1251-    9200: aa1703e3     	mov	x3, x23
+1252:    9204: 940025df     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1253-    9208: f94273e2     	ldr	x2, [sp, #0x4e0]
+1254-    920c: aa1a03e0     	mov	x0, x26
+1255-    9210: aa1303e1     	mov	x1, x19
+1256-    9214: aa0203e3     	mov	x3, x2
+1257:    9218: 940025da     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1258-    921c: f9428be2     	ldr	x2, [sp, #0x510]
+1259-    9220: aa1a03e0     	mov	x0, x26
+1260-    9224: aa1303e1     	mov	x1, x19
+1261-    9228: aa0203e3     	mov	x3, x2
+1262:    922c: 940025d5     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1263-    9230: f94293e2     	ldr	x2, [sp, #0x520]
+1264-    9234: aa1a03e0     	mov	x0, x26
+1265-    9238: aa1303e1     	mov	x1, x19
+1266-    923c: aa0203e3     	mov	x3, x2
+1267:    9240: 940025d0     	bl	0x12980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1268-    9244: 52806013     	mov	w19, #0x300             // =768
+1269-    9248: 14000003     	b	0x9254 <__ubsan_handle_cfi_check_fail_minimal_abort+0x734>
+1270-    924c: f1008273     	subs	x19, x19, #0x20
+1271-    9250: 540000e0     	b.eq	0x926c <__ubsan_handle_cfi_check_fail_minimal_abort+0x74c>
+1272-    9254: 8b130288     	add	x8, x20, x19
+1273-    9258: 385e0109     	ldurb	w9, [x8, #-0x20]
+1274-    925c: 3607ff89     	tbz	w9, #0x0, 0x924c <__ubsan_handle_cfi_check_fail_minimal_abort+0x72c>
+1275-    9260: f85f0100     	ldur	x0, [x8, #-0x10]
+--
+1976-    9d54: 3d8003e0     	str	q0, [sp]
+1977-    9d58: 3d800000     	str	q0, [x0]
+1978-    9d5c: f9000815     	str	x21, [x0, #0x10]
+1979-    9d60: f9000a7f     	str	xzr, [x19, #0x10]
+1980-    9d64: 8b160282     	add	x2, x20, x22
+1981-    9d68: 91002261     	add	x1, x19, #0x8
+1982-    9d6c: aa1303e0     	mov	x0, x19
+1983-    9d70: aa0203e3     	mov	x3, x2
+1984:    9d74: 94002313     	bl	0x129c0 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_device_id_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>
+1985-    9d78: 910082d6     	add	x22, x22, #0x20
+1986-    9d7c: f11502df     	cmp	x22, #0x540
+1987-    9d80: 54ffff21     	b.ne	0x9d64 <__ubsan_handle_cfi_check_fail_minimal_abort+0x1244>
+1988-    9d84: 5280a813     	mov	w19, #0x540             // =1344
+1989-    9d88: 9114c3f4     	add	x20, sp, #0x530
+1990-    9d8c: 14000003     	b	0x9d98 <__ubsan_handle_cfi_check_fail_minimal_abort+0x1278>
+1991-    9d90: f1008273     	subs	x19, x19, #0x20
+1992-    9d94: 540000e0     	b.eq	0x9db0 <__ubsan_handle_cfi_check_fail_minimal_abort+0x1290>
+--
+2503-    a590: 3d810b40     	str	q0, [x26, #0x420]
+2504-    a594: f90537e0     	str	x0, [sp, #0xa68]
+2505-    a598: f9000a7f     	str	xzr, [x19, #0x10]
+2506-    a59c: f9000268     	str	x8, [x19]
+2507-    a5a0: 8b160282     	add	x2, x20, x22
+2508-    a5a4: 91002261     	add	x1, x19, #0x8
+2509-    a5a8: aa1303e0     	mov	x0, x19
+2510-    a5ac: aa0203e3     	mov	x3, x2
+2511:    a5b0: 94002108     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+2512-    a5b4: 910082d6     	add	x22, x22, #0x20
+2513-    a5b8: f11502df     	cmp	x22, #0x540
+2514-    a5bc: 54ffff21     	b.ne	0xa5a0 <__ubsan_handle_cfi_check_fail_minimal_abort+0x1a80>
+2515-    a5c0: 5280a813     	mov	w19, #0x540             // =1344
+2516-    a5c4: 9114c3f4     	add	x20, sp, #0x530
+2517-    a5c8: 14000003     	b	0xa5d4 <__ubsan_handle_cfi_check_fail_minimal_abort+0x1ab4>
+2518-    a5cc: f1008273     	subs	x19, x19, #0x20
+2519-    a5d0: 540000e0     	b.eq	0xa5ec <__ubsan_handle_cfi_check_fail_minimal_abort+0x1acc>
+--
+2927-    ac30: ad1283e1     	stp	q1, q0, [sp, #0x250]
+2928-    ac34: 3d800001     	str	q1, [x0]
+2929-    ac38: 3c80a000     	stur	q0, [x0, #0xa]
+2930-    ac3c: f9000a7f     	str	xzr, [x19, #0x10]
+2931-    ac40: 8b1a0322     	add	x2, x25, x26
+2932-    ac44: 91002261     	add	x1, x19, #0x8
+2933-    ac48: aa1303e0     	mov	x0, x19
+2934-    ac4c: aa0203e3     	mov	x3, x2
+2935:    ac50: 94001f64     	bl	0x129e0 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjEENS_19__map_value_compareIS7_S8_NS_4lessIS7_EELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_jEEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+2936-    ac54: 9100835a     	add	x26, x26, #0x20
+2937-    ac58: f10c835f     	cmp	x26, #0x320
+2938-    ac5c: 54ffff21     	b.ne	0xac40 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2120>
+2939-    ac60: 52806413     	mov	w19, #0x320             // =800
+2940-    ac64: 9114c3f9     	add	x25, sp, #0x530
+2941-    ac68: 14000003     	b	0xac74 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2154>
+2942-    ac6c: f1008273     	subs	x19, x19, #0x20
+2943-    ac70: 540000e0     	b.eq	0xac8c <__ubsan_handle_cfi_check_fail_minimal_abort+0x216c>
+--
+3250-    b13c: f9000a7f     	str	xzr, [x19, #0x10]
+3251-    b140: 3d807b80     	str	q0, [x28, #0x1e0]
+3252-    b144: f90427e0     	str	x0, [sp, #0x848]
+3253-    b148: f9000268     	str	x8, [x19]
+3254-    b14c: 8b140322     	add	x2, x25, x20
+3255-    b150: 91002261     	add	x1, x19, #0x8
+3256-    b154: aa1303e0     	mov	x0, x19
+3257-    b158: aa0203e3     	mov	x3, x2
+3258:    b15c: 94001e1d     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+3259-    b160: 91008294     	add	x20, x20, #0x20
+3260-    b164: f10c829f     	cmp	x20, #0x320
+3261-    b168: 54ffff21     	b.ne	0xb14c <__ubsan_handle_cfi_check_fail_minimal_abort+0x262c>
+3262-    b16c: 52806413     	mov	w19, #0x320             // =800
+3263-    b170: 9114c3f4     	add	x20, sp, #0x530
+3264-    b174: 14000003     	b	0xb180 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2660>
+3265-    b178: f1008273     	subs	x19, x19, #0x20
+3266-    b17c: 540000e0     	b.eq	0xb198 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2678>
+--
+3339-    b2a0: 91127fe8     	add	x8, sp, #0x49f
+3340-    b2a4: 9114c3e2     	add	x2, sp, #0x530
+3341-    b2a8: 9114c3e3     	add	x3, sp, #0x530
+3342-    b2ac: aa1303e0     	mov	x0, x19
+3343-    b2b0: aa1703e1     	mov	x1, x23
+3344-    b2b4: f9000a7f     	str	xzr, [x19, #0x10]
+3345-    b2b8: f80ff109     	stur	x9, [x8, #0xff]
+3346-    b2bc: f9000277     	str	x23, [x19]
+3347:    b2c0: 94001dc4     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+3348-    b2c4: aa1303e0     	mov	x0, x19
+3349-    b2c8: aa1703e1     	mov	x1, x23
+3350-    b2cc: aa1403e2     	mov	x2, x20
+3351-    b2d0: aa1403e3     	mov	x3, x20
+3352:    b2d4: 94001dbf     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+3353-    b2d8: aa1303e0     	mov	x0, x19
+3354-    b2dc: aa1703e1     	mov	x1, x23
+3355-    b2e0: aa1503e2     	mov	x2, x21
+3356-    b2e4: aa1503e3     	mov	x3, x21
+3357:    b2e8: 94001dba     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+3358-    b2ec: aa1303e0     	mov	x0, x19
+3359-    b2f0: aa1703e1     	mov	x1, x23
+3360-    b2f4: aa1603e2     	mov	x2, x22
+3361-    b2f8: aa1603e3     	mov	x3, x22
+3362:    b2fc: 94001db5     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+3363-    b300: 395663e8     	ldrb	w8, [sp, #0x598]
+3364-    b304: 37001968     	tbnz	w8, #0x0, 0xb630 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2b10>
+3365-    b308: 3955e3e8     	ldrb	w8, [sp, #0x578]
+3366-    b30c: 370019a8     	tbnz	w8, #0x0, 0xb640 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2b20>
+3367-    b310: 395563e8     	ldrb	w8, [sp, #0x558]
+3368-    b314: 370019e8     	tbnz	w8, #0x0, 0xb650 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2b30>
+3369-    b318: 3954e3e8     	ldrb	w8, [sp, #0x538]
+3370-    b31c: 36000068     	tbz	w8, #0x0, 0xb328 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2808>
+--
+3477-    b4c8: 3c80b000     	stur	q0, [x0, #0xb]
+3478-    b4cc: 9114c3e2     	add	x2, sp, #0x530
+3479-    b4d0: 9114c3e3     	add	x3, sp, #0x530
+3480-    b4d4: aa1803e0     	mov	x0, x24
+3481-    b4d8: aa1903e1     	mov	x1, x25
+3482-    b4dc: 910282f7     	add	x23, x23, #0xa0
+3483-    b4e0: f9000b1f     	str	xzr, [x24, #0x10]
+3484-    b4e4: f9000319     	str	x25, [x24]
+3485:    b4e8: 94001d3a     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+3486-    b4ec: aa1803e0     	mov	x0, x24
+3487-    b4f0: aa1903e1     	mov	x1, x25
+3488-    b4f4: aa1303e2     	mov	x2, x19
+3489-    b4f8: aa1303e3     	mov	x3, x19
+3490:    b4fc: 94001d35     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+3491-    b500: aa1803e0     	mov	x0, x24
+3492-    b504: aa1903e1     	mov	x1, x25
+3493-    b508: aa1403e2     	mov	x2, x20
+3494-    b50c: aa1403e3     	mov	x3, x20
+3495:    b510: 94001d30     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+3496-    b514: aa1803e0     	mov	x0, x24
+3497-    b518: aa1903e1     	mov	x1, x25
+3498-    b51c: aa1503e2     	mov	x2, x21
+3499-    b520: aa1503e3     	mov	x3, x21
+3500:    b524: 94001d2b     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+3501-    b528: aa1803e0     	mov	x0, x24
+3502-    b52c: aa1903e1     	mov	x1, x25
+3503-    b530: aa1603e2     	mov	x2, x22
+3504-    b534: aa1603e3     	mov	x3, x22
+3505:    b538: 94001d26     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+3506-    b53c: aa1803e0     	mov	x0, x24
+3507-    b540: aa1903e1     	mov	x1, x25
+3508-    b544: aa1703e2     	mov	x2, x23
+3509-    b548: aa1703e3     	mov	x3, x23
+3510:    b54c: 94001d21     	bl	0x129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>
+3511-    b550: 395763e8     	ldrb	w8, [sp, #0x5d8]
+3512-    b554: 37000888     	tbnz	w8, #0x0, 0xb664 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2b44>
+3513-    b558: 3956e3e8     	ldrb	w8, [sp, #0x5b8]
+3514-    b55c: 370008c8     	tbnz	w8, #0x0, 0xb674 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2b54>
+3515-    b560: 395663e8     	ldrb	w8, [sp, #0x598]
+3516-    b564: 37000908     	tbnz	w8, #0x0, 0xb684 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2b64>
+3517-    b568: 3955e3e8     	ldrb	w8, [sp, #0x578]
+3518-    b56c: 37000948     	tbnz	w8, #0x0, 0xb694 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2b74>
+--
+3595-    b6a0: 3607f6c8     	tbz	w8, #0x0, 0xb578 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2a58>
+3596-    b6a4: f942b7e0     	ldr	x0, [sp, #0x568]
+3597-    b6a8: 94001cba     	bl	0x12990 <_ZdlPv@plt>
+3598-    b6ac: 3954e3e8     	ldrb	w8, [sp, #0x538]
+3599-    b6b0: 3707f688     	tbnz	w8, #0x0, 0xb580 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2a60>
+3600-    b6b4: 17ffffb5     	b	0xb588 <__ubsan_handle_cfi_check_fail_minimal_abort+0x2a68>
+3601-    b6b8: 94001cce     	bl	0x129f0 <__stack_chk_fail@plt>
+3602-
+3603:000000000000b6bc <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&)>:
+3604-    b6bc: d503233f     	paciasp
+3605-    b6c0: d10183ff     	sub	sp, sp, #0x60
+3606-    b6c4: a9027bfd     	stp	x29, x30, [sp, #0x20]
+3607-    b6c8: f9001bf7     	str	x23, [sp, #0x30]
+3608-    b6cc: a90457f6     	stp	x22, x21, [sp, #0x40]
+3609-    b6d0: a9054ff4     	stp	x20, x19, [sp, #0x50]
+3610-    b6d4: 910083fd     	add	x29, sp, #0x20
+3611-    b6d8: d53bd057     	mrs	x23, TPIDR_EL0
+--
+3614-    b6e4: aa0203e4     	mov	x4, x2
+3615-    b6e8: 910043e2     	add	x2, sp, #0x10
+3616-    b6ec: 910023e3     	add	x3, sp, #0x8
+3617-    b6f0: aa0003f3     	mov	x19, x0
+3618-    b6f4: f81f83a8     	stur	x8, [x29, #-0x8]
+3619-    b6f8: a900ffff     	stp	xzr, xzr, [sp, #0x8]
+3620-    b6fc: 94001cc1     	bl	0x12a00 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE12__find_equalIS7_EERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorIS9_PNS_11__tree_nodeIS9_SI_EElEERPNS_15__tree_end_nodeISK_EESL_RKT_@plt>
+3621-    b700: f9400014     	ldr	x20, [x0]
+3622:    b704: b5000374     	cbnz	x20, 0xb770 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&)+0xb4>
+3623-    b708: aa0003f6     	mov	x22, x0
+3624-    b70c: 52800800     	mov	w0, #0x40               // =64
+3625-    b710: 94001ca8     	bl	0x129b0 <_Znwm@plt>
+3626-    b714: aa0003f4     	mov	x20, x0
+3627-    b718: 91008000     	add	x0, x0, #0x20
+3628-    b71c: aa1503e1     	mov	x1, x21
+3629-    b720: 94001cbc     	bl	0x12a10 <_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_@plt>
+3630-    b724: b9401aa8     	ldr	w8, [x21, #0x18]
+3631-    b728: f9400be9     	ldr	x9, [sp, #0x10]
+3632-    b72c: a9007e9f     	stp	xzr, xzr, [x20]
+3633-    b730: b9003a88     	str	w8, [x20, #0x38]
+3634-    b734: f9000a89     	str	x9, [x20, #0x10]
+3635-    b738: f90002d4     	str	x20, [x22]
+3636-    b73c: f9400268     	ldr	x8, [x19]
+3637-    b740: f9400108     	ldr	x8, [x8]
+3638:    b744: b4000088     	cbz	x8, 0xb754 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&)+0x98>
+3639-    b748: f9000268     	str	x8, [x19]
+3640-    b74c: f94002c1     	ldr	x1, [x22]
+3641:    b750: 14000002     	b	0xb758 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&)+0x9c>
+3642-    b754: aa1403e1     	mov	x1, x20
+3643-    b758: f9400660     	ldr	x0, [x19, #0x8]
+3644-    b75c: 94001cb1     	bl	0x12a20 <_ZNSt3__127__tree_balance_after_insertIPNS_16__tree_node_baseIPvEEEEvT_S5_@plt>
+3645-    b760: f9400a68     	ldr	x8, [x19, #0x10]
+3646-    b764: b1000508     	adds	x8, x8, #0x1
+3647:    b768: 540001c2     	b.hs	0xb7a0 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&)+0xe4>
+3648-    b76c: f9000a68     	str	x8, [x19, #0x10]
+3649-    b770: f94016e8     	ldr	x8, [x23, #0x28]
+3650-    b774: f85f83a9     	ldur	x9, [x29, #-0x8]
+3651-    b778: eb09011f     	cmp	x8, x9
+3652:    b77c: 54000141     	b.ne	0xb7a4 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_audio_fmt_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_audio_fmt_t> const&)+0xe8>
+3653-    b780: aa1403e0     	mov	x0, x20
+3654-    b784: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+3655-    b788: a94457f6     	ldp	x22, x21, [sp, #0x40]
+3656-    b78c: f9401bf7     	ldr	x23, [sp, #0x30]
+3657-    b790: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+3658-    b794: 910183ff     	add	sp, sp, #0x60
+3659-    b798: d50323bf     	autiasp
+3660-    b79c: d65f03c0     	ret
+3661-    b7a0: 94001ca4     	bl	0x12a30 <__ubsan_handle_add_overflow_minimal_abort@plt>
+3662-    b7a4: 94001c93     	bl	0x129f0 <__stack_chk_fail@plt>
+3663-    b7a8: d503245f     	bti	c
+3664-    b7ac: f9400401     	ldr	x1, [x0, #0x8]
+3665-    b7b0: 14001ca4     	b	0x12a40 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE7destroyEPNS_11__tree_nodeIS9_PvEE@plt>
+3666-
+3667:000000000000b7b4 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&)>:
+3668-    b7b4: d503233f     	paciasp
+3669-    b7b8: d10183ff     	sub	sp, sp, #0x60
+3670-    b7bc: a9027bfd     	stp	x29, x30, [sp, #0x20]
+3671-    b7c0: f9001bf7     	str	x23, [sp, #0x30]
+3672-    b7c4: a90457f6     	stp	x22, x21, [sp, #0x40]
+3673-    b7c8: a9054ff4     	stp	x20, x19, [sp, #0x50]
+3674-    b7cc: 910083fd     	add	x29, sp, #0x20
+3675-    b7d0: d53bd057     	mrs	x23, TPIDR_EL0
+--
+3678-    b7dc: aa0203e4     	mov	x4, x2
+3679-    b7e0: 910043e2     	add	x2, sp, #0x10
+3680-    b7e4: 910023e3     	add	x3, sp, #0x8
+3681-    b7e8: aa0003f3     	mov	x19, x0
+3682-    b7ec: f81f83a8     	stur	x8, [x29, #-0x8]
+3683-    b7f0: a900ffff     	stp	xzr, xzr, [sp, #0x8]
+3684-    b7f4: 94001c97     	bl	0x12a50 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_device_id_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE12__find_equalIS7_EERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorIS9_PNS_11__tree_nodeIS9_SI_EElEERPNS_15__tree_end_nodeISK_EESL_RKT_@plt>
+3685-    b7f8: f9400014     	ldr	x20, [x0]
+3686:    b7fc: b5000374     	cbnz	x20, 0xb868 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&)+0xb4>
+3687-    b800: aa0003f6     	mov	x22, x0
+3688-    b804: 52800800     	mov	w0, #0x40               // =64
+3689-    b808: 94001c6a     	bl	0x129b0 <_Znwm@plt>
+3690-    b80c: aa0003f4     	mov	x20, x0
+3691-    b810: 91008000     	add	x0, x0, #0x20
+3692-    b814: aa1503e1     	mov	x1, x21
+3693-    b818: 94001c7e     	bl	0x12a10 <_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_@plt>
+3694-    b81c: b9401aa8     	ldr	w8, [x21, #0x18]
+3695-    b820: f9400be9     	ldr	x9, [sp, #0x10]
+3696-    b824: a9007e9f     	stp	xzr, xzr, [x20]
+3697-    b828: b9003a88     	str	w8, [x20, #0x38]
+3698-    b82c: f9000a89     	str	x9, [x20, #0x10]
+3699-    b830: f90002d4     	str	x20, [x22]
+3700-    b834: f9400268     	ldr	x8, [x19]
+3701-    b838: f9400108     	ldr	x8, [x8]
+3702:    b83c: b4000088     	cbz	x8, 0xb84c <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&)+0x98>
+3703-    b840: f9000268     	str	x8, [x19]
+3704-    b844: f94002c1     	ldr	x1, [x22]
+3705:    b848: 14000002     	b	0xb850 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&)+0x9c>
+3706-    b84c: aa1403e1     	mov	x1, x20
+3707-    b850: f9400660     	ldr	x0, [x19, #0x8]
+3708-    b854: 94001c73     	bl	0x12a20 <_ZNSt3__127__tree_balance_after_insertIPNS_16__tree_node_baseIPvEEEEvT_S5_@plt>
+3709-    b858: f9400a68     	ldr	x8, [x19, #0x10]
+3710-    b85c: b1000508     	adds	x8, x8, #0x1
+3711:    b860: 540001c2     	b.hs	0xb898 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&)+0xe4>
+3712-    b864: f9000a68     	str	x8, [x19, #0x10]
+3713-    b868: f94016e8     	ldr	x8, [x23, #0x28]
+3714-    b86c: f85f83a9     	ldur	x9, [x29, #-0x8]
+3715-    b870: eb09011f     	cmp	x8, x9
+3716:    b874: 54000141     	b.ne	0xb89c <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, pal_device_id_t>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, pal_device_id_t> const&)+0xe8>
+3717-    b878: aa1403e0     	mov	x0, x20
+3718-    b87c: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+3719-    b880: a94457f6     	ldp	x22, x21, [sp, #0x40]
+3720-    b884: f9401bf7     	ldr	x23, [sp, #0x30]
+3721-    b888: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+3722-    b88c: 910183ff     	add	sp, sp, #0x60
+3723-    b890: d50323bf     	autiasp
+3724-    b894: d65f03c0     	ret
+3725-    b898: 94001c66     	bl	0x12a30 <__ubsan_handle_add_overflow_minimal_abort@plt>
+3726-    b89c: 94001c55     	bl	0x129f0 <__stack_chk_fail@plt>
+3727-    b8a0: d503245f     	bti	c
+3728-    b8a4: f9400401     	ldr	x1, [x0, #0x8]
+3729-    b8a8: 14001c6e     	b	0x12a60 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_device_id_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE7destroyEPNS_11__tree_nodeIS9_PvEE@plt>
+3730-
+3731:000000000000b8ac <std::__1::__tree_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long> std::__1::__tree<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&)>:
+3732-    b8ac: d503233f     	paciasp
+3733-    b8b0: d10183ff     	sub	sp, sp, #0x60
+3734-    b8b4: a9027bfd     	stp	x29, x30, [sp, #0x20]
+3735-    b8b8: f9001bf7     	str	x23, [sp, #0x30]
+3736-    b8bc: a90457f6     	stp	x22, x21, [sp, #0x40]
+3737-    b8c0: a9054ff4     	stp	x20, x19, [sp, #0x50]
+3738-    b8c4: 910083fd     	add	x29, sp, #0x20
+3739-    b8c8: d53bd057     	mrs	x23, TPIDR_EL0
+--
+3742-    b8d4: aa0203e4     	mov	x4, x2
+3743-    b8d8: 910043e2     	add	x2, sp, #0x10
+3744-    b8dc: 910023e3     	add	x3, sp, #0x8
+3745-    b8e0: aa0003f3     	mov	x19, x0
+3746-    b8e4: f81f83a8     	stur	x8, [x29, #-0x8]
+3747-    b8e8: a900ffff     	stp	xzr, xzr, [sp, #0x8]
+3748-    b8ec: 94001c61     	bl	0x12a70 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE12__find_equalIjEERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorIS8_PNS_11__tree_nodeIS8_SH_EElEERPNS_15__tree_end_nodeISJ_EESK_RKT_@plt>
+3749-    b8f0: f9400014     	ldr	x20, [x0]
+3750:    b8f4: b5000374     	cbnz	x20, 0xb960 <std::__1::__tree_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long> std::__1::__tree<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&)+0xb4>
+3751-    b8f8: aa0003f6     	mov	x22, x0
+3752-    b8fc: 52800800     	mov	w0, #0x40               // =64
+3753-    b900: 94001c2c     	bl	0x129b0 <_Znwm@plt>
+3754-    b904: b84086a8     	ldr	w8, [x21], #0x8
+3755-    b908: aa0003f4     	mov	x20, x0
+3756-    b90c: b9002008     	str	w8, [x0, #0x20]
+3757-    b910: 9100a000     	add	x0, x0, #0x28
+3758-    b914: aa1503e1     	mov	x1, x21
+3759-    b918: 94001c3e     	bl	0x12a10 <_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_@plt>
+3760-    b91c: f9400be8     	ldr	x8, [sp, #0x10]
+3761-    b920: a9007e9f     	stp	xzr, xzr, [x20]
+3762-    b924: f9000a88     	str	x8, [x20, #0x10]
+3763-    b928: f90002d4     	str	x20, [x22]
+3764-    b92c: f9400268     	ldr	x8, [x19]
+3765-    b930: f9400108     	ldr	x8, [x8]
+3766:    b934: b4000088     	cbz	x8, 0xb944 <std::__1::__tree_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long> std::__1::__tree<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&)+0x98>
+3767-    b938: f9000268     	str	x8, [x19]
+3768-    b93c: f94002c1     	ldr	x1, [x22]
+3769:    b940: 14000002     	b	0xb948 <std::__1::__tree_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long> std::__1::__tree<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&)+0x9c>
+3770-    b944: aa1403e1     	mov	x1, x20
+3771-    b948: f9400660     	ldr	x0, [x19, #0x8]
+3772-    b94c: 94001c35     	bl	0x12a20 <_ZNSt3__127__tree_balance_after_insertIPNS_16__tree_node_baseIPvEEEEvT_S5_@plt>
+3773-    b950: f9400a68     	ldr	x8, [x19, #0x10]
+3774-    b954: b1000508     	adds	x8, x8, #0x1
+3775:    b958: 540001c2     	b.hs	0xb990 <std::__1::__tree_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long> std::__1::__tree<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&)+0xe4>
+3776-    b95c: f9000a68     	str	x8, [x19, #0x10]
+3777-    b960: f94016e8     	ldr	x8, [x23, #0x28]
+3778-    b964: f85f83a9     	ldur	x9, [x29, #-0x8]
+3779-    b968: eb09011f     	cmp	x8, x9
+3780:    b96c: 54000141     	b.ne	0xb994 <std::__1::__tree_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long> std::__1::__tree<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__map_value_compare<unsigned int, std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<unsigned int>, true>, std::__1::allocator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::__emplace_hint_unique_key_args<unsigned int, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::__tree_node<std::__1::__value_type<unsigned int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, void*>*, long>, unsigned int const&, std::__1::pair<unsigned int const, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>> const&)+0xe8>
+3781-    b970: aa1403e0     	mov	x0, x20
+3782-    b974: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+3783-    b978: a94457f6     	ldp	x22, x21, [sp, #0x40]
+3784-    b97c: f9401bf7     	ldr	x23, [sp, #0x30]
+3785-    b980: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+3786-    b984: 910183ff     	add	sp, sp, #0x60
+3787-    b988: d50323bf     	autiasp
+3788-    b98c: d65f03c0     	ret
+3789-    b990: 94001c28     	bl	0x12a30 <__ubsan_handle_add_overflow_minimal_abort@plt>
+3790-    b994: 94001c17     	bl	0x129f0 <__stack_chk_fail@plt>
+3791-    b998: d503245f     	bti	c
+3792-    b99c: f9400401     	ldr	x1, [x0, #0x8]
+3793-    b9a0: 14001c38     	b	0x12a80 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE7destroyEPNS_11__tree_nodeIS8_PvEE@plt>
+3794-
+3795:000000000000b9a4 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&)>:
+3796-    b9a4: d503233f     	paciasp
+3797-    b9a8: d10183ff     	sub	sp, sp, #0x60
+3798-    b9ac: a9027bfd     	stp	x29, x30, [sp, #0x20]
+3799-    b9b0: f9001bf7     	str	x23, [sp, #0x30]
+3800-    b9b4: a90457f6     	stp	x22, x21, [sp, #0x40]
+3801-    b9b8: a9054ff4     	stp	x20, x19, [sp, #0x50]
+3802-    b9bc: 910083fd     	add	x29, sp, #0x20
+3803-    b9c0: d53bd057     	mrs	x23, TPIDR_EL0
+--
+3806-    b9cc: aa0203e4     	mov	x4, x2
+3807-    b9d0: 910043e2     	add	x2, sp, #0x10
+3808-    b9d4: 910023e3     	add	x3, sp, #0x8
+3809-    b9d8: aa0003f3     	mov	x19, x0
+3810-    b9dc: f81f83a8     	stur	x8, [x29, #-0x8]
+3811-    b9e0: a900ffff     	stp	xzr, xzr, [sp, #0x8]
+3812-    b9e4: 94001c2b     	bl	0x12a90 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjEENS_19__map_value_compareIS7_S8_NS_4lessIS7_EELb1EEENS5_IS8_EEE12__find_equalIS7_EERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorIS8_PNS_11__tree_nodeIS8_SH_EElEERPNS_15__tree_end_nodeISJ_EESK_RKT_@plt>
+3813-    b9e8: f9400014     	ldr	x20, [x0]
+3814:    b9ec: b5000374     	cbnz	x20, 0xba58 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&)+0xb4>
+3815-    b9f0: aa0003f6     	mov	x22, x0
+3816-    b9f4: 52800800     	mov	w0, #0x40               // =64
+3817-    b9f8: 94001bee     	bl	0x129b0 <_Znwm@plt>
+3818-    b9fc: aa0003f4     	mov	x20, x0
+3819-    ba00: 91008000     	add	x0, x0, #0x20
+3820-    ba04: aa1503e1     	mov	x1, x21
+3821-    ba08: 94001c02     	bl	0x12a10 <_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_@plt>
+3822-    ba0c: b9401aa8     	ldr	w8, [x21, #0x18]
+3823-    ba10: f9400be9     	ldr	x9, [sp, #0x10]
+3824-    ba14: a9007e9f     	stp	xzr, xzr, [x20]
+3825-    ba18: b9003a88     	str	w8, [x20, #0x38]
+3826-    ba1c: f9000a89     	str	x9, [x20, #0x10]
+3827-    ba20: f90002d4     	str	x20, [x22]
+3828-    ba24: f9400268     	ldr	x8, [x19]
+3829-    ba28: f9400108     	ldr	x8, [x8]
+3830:    ba2c: b4000088     	cbz	x8, 0xba3c <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&)+0x98>
+3831-    ba30: f9000268     	str	x8, [x19]
+3832-    ba34: f94002c1     	ldr	x1, [x22]
+3833:    ba38: 14000002     	b	0xba40 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&)+0x9c>
+3834-    ba3c: aa1403e1     	mov	x1, x20
+3835-    ba40: f9400660     	ldr	x0, [x19, #0x8]
+3836-    ba44: 94001bf7     	bl	0x12a20 <_ZNSt3__127__tree_balance_after_insertIPNS_16__tree_node_baseIPvEEEEvT_S5_@plt>
+3837-    ba48: f9400a68     	ldr	x8, [x19, #0x10]
+3838-    ba4c: b1000508     	adds	x8, x8, #0x1
+3839:    ba50: 540001c2     	b.hs	0xba88 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&)+0xe4>
+3840-    ba54: f9000a68     	str	x8, [x19, #0x10]
+3841-    ba58: f94016e8     	ldr	x8, [x23, #0x28]
+3842-    ba5c: f85f83a9     	ldur	x9, [x29, #-0x8]
+3843-    ba60: eb09011f     	cmp	x8, x9
+3844:    ba64: 54000141     	b.ne	0xba8c <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&)+0xe8>
+3845-    ba68: aa1403e0     	mov	x0, x20
+3846-    ba6c: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+3847-    ba70: a94457f6     	ldp	x22, x21, [sp, #0x40]
+3848-    ba74: f9401bf7     	ldr	x23, [sp, #0x30]
+3849-    ba78: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+3850-    ba7c: 910183ff     	add	sp, sp, #0x60
+3851-    ba80: d50323bf     	autiasp
+3852-    ba84: d65f03c0     	ret
+--
+3855-    ba90: d503245f     	bti	c
+3856-    ba94: f9400401     	ldr	x1, [x0, #0x8]
+3857-    ba98: 14001c02     	b	0x12aa0 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjEENS_19__map_value_compareIS7_S8_NS_4lessIS7_EELb1EEENS5_IS8_EEE7destroyEPNS_11__tree_nodeIS8_PvEE@plt>
+3858-    ba9c: d503233f     	paciasp
+3859-    baa0: d10083ff     	sub	sp, sp, #0x20
+3860-    baa4: a9017bfd     	stp	x29, x30, [sp, #0x10]
+3861-    baa8: 910043fd     	add	x29, sp, #0x10
+3862-    baac: f9400009     	ldr	x9, [x0]
+3863:    bab0: b4000329     	cbz	x9, 0xbb14 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&)+0x170>
+3864-    bab4: f940012a     	ldr	x10, [x9]
+3865-    bab8: aa0003e8     	mov	x8, x0
+3866-    babc: f85e814a     	ldur	x10, [x10, #-0x18]
+3867-    bac0: 8b0a0120     	add	x0, x9, x10
+3868-    bac4: f9400001     	ldr	x1, [x0]
+3869-    bac8: 90000049     	adrp	x9, 0x13000
+3870-    bacc: 91016129     	add	x9, x9, #0x58
+3871-    bad0: 5280002a     	mov	w10, #0x1               // =1
+--
+3874-    badc: 93c91129     	ror	x9, x9, #0x4
+3875-    bae0: f100e93f     	cmp	x9, #0x3a
+3876-    bae4: 9ac92149     	lsl	x9, x10, x9
+3877-    bae8: b20683ea     	mov	x10, #0x400040004000400 // =288234774265332736
+3878-    baec: f280802a     	movk	x10, #0x401
+3879-    baf0: f2a0400a     	movk	x10, #0x200, lsl #16
+3880-    baf4: 8a0a0129     	and	x9, x9, x10
+3881-    baf8: fa409924     	ccmp	x9, #0x0, #0x4, ls
+3882:    bafc: 54000140     	b.eq	0xbb24 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&)+0x180>
+3883-    bb00: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+3884-    bb04: aa0803e1     	mov	x1, x8
+3885-    bb08: 910083ff     	add	sp, sp, #0x20
+3886-    bb0c: d50323bf     	autiasp
+3887-    bb10: 14001be8     	b	0x12ab0 <_ZNK7android7RefBase9decStrongEPKv@plt>
+3888-    bb14: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+3889-    bb18: 910083ff     	add	sp, sp, #0x20
+3890-    bb1c: d50323bf     	autiasp
+3891-    bb20: d65f03c0     	ret
+3892-    bb24: a90003e8     	stp	x8, x0, [sp]
+3893-    bb28: d29ef500     	mov	x0, #0xf7a8             // =63400
+3894-    bb2c: f2a59b80     	movk	x0, #0x2cdc, lsl #16
+3895-    bb30: f2ca35e0     	movk	x0, #0x51af, lsl #32
+3896-    bb34: f2f7e5a0     	movk	x0, #0xbf2d, lsl #48
+3897-    bb38: 94001be2     	bl	0x12ac0 <__cfi_slowpath@plt>
+3898-    bb3c: a94003e8     	ldp	x8, x0, [sp]
+3899:    bb40: 17fffff0     	b	0xbb00 <std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>>>::__emplace_hint_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&>(std::__1::__tree_const_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*, long>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, unsigned int> const&)+0x15c>
+3900-
+3901-000000000000bb44 <std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>>>::destroy(std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*)>:
+3902-    bb44: d503245f     	bti	c
+3903-    bb48: b40002a1     	cbz	x1, 0xbb9c <std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>>>::destroy(std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, unsigned int>, void*>*)+0x58>
+3904-    bb4c: d503233f     	paciasp
+3905-    bb50: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+3906-    bb54: a9014ff4     	stp	x20, x19, [sp, #0x10]
+3907-    bb58: 910003fd     	mov	x29, sp
+--
+10983-   1296c: d61f0220     	br	x17
+10984-
+10985-0000000000012970 <abort@plt>:
+10986-   12970: b0000010     	adrp	x16, 0x13000
+10987-   12974: f9450e11     	ldr	x17, [x16, #0xa18]
+10988-   12978: 91286210     	add	x16, x16, #0xa18
+10989-   1297c: d61f0220     	br	x17
+10990-
+10991:0000000000012980 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>:
+10992-   12980: b0000010     	adrp	x16, 0x13000
+10993-   12984: f9451211     	ldr	x17, [x16, #0xa20]
+10994-   12988: 91288210     	add	x16, x16, #0xa20
+10995-   1298c: d61f0220     	br	x17
+10996-
+10997-0000000000012990 <_ZdlPv@plt>:
+10998-   12990: b0000010     	adrp	x16, 0x13000
+10999-   12994: f9451611     	ldr	x17, [x16, #0xa28]
+--
+11007-   129ac: d61f0220     	br	x17
+11008-
+11009-00000000000129b0 <_Znwm@plt>:
+11010-   129b0: b0000010     	adrp	x16, 0x13000
+11011-   129b4: f9451e11     	ldr	x17, [x16, #0xa38]
+11012-   129b8: 9128e210     	add	x16, x16, #0xa38
+11013-   129bc: d61f0220     	br	x17
+11014-
+11015:00000000000129c0 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_device_id_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_@plt>:
+11016-   129c0: b0000010     	adrp	x16, 0x13000
+11017-   129c4: f9452211     	ldr	x17, [x16, #0xa40]
+11018-   129c8: 91290210     	add	x16, x16, #0xa40
+11019-   129cc: d61f0220     	br	x17
+11020-
+11021:00000000000129d0 <_ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>:
+11022-   129d0: b0000010     	adrp	x16, 0x13000
+11023-   129d4: f9452611     	ldr	x17, [x16, #0xa48]
+11024-   129d8: 91292210     	add	x16, x16, #0xa48
+11025-   129dc: d61f0220     	br	x17
+11026-
+11027:00000000000129e0 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjEENS_19__map_value_compareIS7_S8_NS_4lessIS7_EELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_jEEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_@plt>:
+11028-   129e0: b0000010     	adrp	x16, 0x13000
+11029-   129e4: f9452a11     	ldr	x17, [x16, #0xa50]
+11030-   129e8: 91294210     	add	x16, x16, #0xa50
+11031-   129ec: d61f0220     	br	x17
+11032-
+11033-00000000000129f0 <__stack_chk_fail@plt>:
+11034-   129f0: b0000010     	adrp	x16, 0x13000
+11035-   129f4: f9452e11     	ldr	x17, [x16, #0xa58]
