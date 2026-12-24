@@ -1,0 +1,864 @@
+[unreal3579@unreal3579-pc ~]$ PAL=~/libpalclient.so
+
+echo "===== DEVICE MAP CONSTRUCTOR ====="
+llvm-objdump -d --demangle \
+    --start-address=0x9260 \
+    --stop-address=0x9a00 \
+    "$PAL"
+
+echo
+echo "===== DATA.REL.RO ====="
+xxd -g 8 -s 0x13000 -l 0x718 "$PAL"
+
+echo
+echo "===== DYNAMIC RELOCATIONS ====="
+llvm-readelf -r "$PAL"
+===== DEVICE MAP CONSTRUCTOR =====
+
+/home/unreal3579/libpalclient.so:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+0000000000008b20 <__ubsan_handle_cfi_check_fail_minimal_abort>:
+    9260: f85f0100     	ldur	x0, [x8, #-0x10]
+    9264: 940025cb     	bl	0x12990 <_ZdlPv@plt>
+    9268: 17fffff9     	b	0x924c <__ubsan_handle_cfi_check_fail_minimal_abort+0x72c>
+    926c: d288291a     	mov	x26, #0x4148            // =16712
+    9270: d28a0a75     	mov	x21, #0x5053            // =20563
+    9274: f2a889da     	movk	x26, #0x444e, lsl #16
+    9278: f2a828b5     	movk	x21, #0x4145, lsl #16
+    927c: d28a4a1c     	mov	x28, #0x5250            // =21072
+    9280: d28a0a78     	mov	x24, #0x5053            // =20563
+    9284: d0000000     	adrp	x0, 0xb000 <__ubsan_handle_cfi_check_fail_minimal_abort+0x24e0>
+    9288: f0000041     	adrp	x1, 0x14000
+    928c: d0000042     	adrp	x2, 0x13000
+    9290: f2c8aa7a     	movk	x26, #0x4553, lsl #32
+    9294: f2c8a975     	movk	x21, #0x454b, lsl #32
+    9298: f2ab09fc     	movk	x28, #0x584f, lsl #16
+    929c: f2a92898     	movk	x24, #0x4944, lsl #16
+    92a0: 52888917     	mov	w23, #0x4448            // =17480
+    92a4: 5289299b     	mov	w27, #0x494c            // =18764
+    92a8: 528929b9     	mov	w25, #0x494d            // =18765
+    92ac: 911ea000     	add	x0, x0, #0x7a8
+    92b0: 91322021     	add	x1, x1, #0xc88
+    92b4: 91000042     	add	x2, x2, #0x0
+    92b8: f2e00a9a     	movk	x26, #0x54, lsl #48
+    92bc: f2e00a55     	movk	x21, #0x52, lsl #48
+    92c0: f2c00b3c     	movk	x28, #0x59, lsl #32
+    92c4: f2c008d8     	movk	x24, #0x46, lsl #32
+    92c8: 72a929b7     	movk	w23, #0x494d, lsl #16
+    92cc: 72a8a9db     	movk	w27, #0x454e, lsl #16
+    92d0: 72a009d9     	movk	w25, #0x4e, lsl #16
+    92d4: 940025b3     	bl	0x129a0 <__cxa_atexit@plt>
+    92d8: 90ffffe8     	adrp	x8, 0x5000
+    92dc: 91066108     	add	x8, x8, #0x198
+    92e0: f0ffffc9     	adrp	x9, 0x4000
+    92e4: 913d4129     	add	x9, x9, #0xf50
+    92e8: 90ffffeb     	adrp	x11, 0x5000
+    92ec: f9400101     	ldr	x1, [x8]
+    92f0: 528003cf     	mov	w15, #0x1e              // =30
+    92f4: 5280002a     	mov	w10, #0x1               // =1
+    92f8: 9127cd6b     	add	x11, x11, #0x9f3
+    92fc: f0ffffcd     	adrp	x13, 0x4000
+    9300: f8407100     	ldur	x0, [x8, #0x7]
+    9304: f9400131     	ldr	x17, [x9]
+    9308: 913231ad     	add	x13, x13, #0xc8c
+    930c: 391543ef     	strb	w15, [sp, #0x550]
+    9310: f8407130     	ldur	x16, [x9, #0x7]
+    9314: b9056bea     	str	w10, [sp, #0x568]
+    9318: f940016f     	ldr	x15, [x11]
+    931c: f840716a     	ldur	x10, [x11, #0x7]
+    9320: 52800493     	mov	w19, #0x24              // =36
+    9324: 52800596     	mov	w22, #0x2c              // =44
+    9328: 5280004c     	mov	w12, #0x2               // =2
+    932c: f94001a9     	ldr	x9, [x13]
+    9330: f84071a8     	ldur	x8, [x13, #0x7]
+    9334: 9110cbeb     	add	x11, sp, #0x432
+    9338: b9054bff     	str	wzr, [sp, #0x548]
+    933c: 3914c3f3     	strb	w19, [sp, #0x530]
+    9340: 3915c3f6     	strb	w22, [sp, #0x570]
+    9344: b9058bec     	str	w12, [sp, #0x588]
+    9348: 391643f6     	strb	w22, [sp, #0x590]
+    934c: f80ff161     	stur	x1, [x11, #0xff]
+    9350: 91114beb     	add	x11, sp, #0x452
+    9354: f9029fe0     	str	x0, [sp, #0x538]
+    9358: f902a3f9     	str	x25, [sp, #0x540]
+    935c: f80ff171     	stur	x17, [x11, #0xff]
+    9360: 9111cbeb     	add	x11, sp, #0x472
+    9364: 5280006e     	mov	w14, #0x3               // =3
+    9368: f901efe0     	str	x0, [sp, #0x3d8]
+    936c: f902aff0     	str	x16, [sp, #0x558]
+    9370: f902b3ff     	str	xzr, [sp, #0x560]
+    9374: f80ff16f     	stur	x15, [x11, #0xff]
+    9378: f90247ea     	str	x10, [sp, #0x488]
+    937c: f902bfea     	str	x10, [sp, #0x578]
+    9380: 91124bea     	add	x10, sp, #0x492
+    9384: 52800400     	mov	w0, #0x20               // =32
+    9388: f901e3e1     	str	x1, [sp, #0x3c0]
+    938c: aa0803f9     	mov	x25, x8
+    9390: f90203f1     	str	x17, [sp, #0x400]
+    9394: f9020ff0     	str	x16, [sp, #0x418]
+    9398: f90243ef     	str	x15, [sp, #0x480]
+    939c: f902c3fa     	str	x26, [sp, #0x580]
+    93a0: aa0903fa     	mov	x26, x9
+    93a4: f80ff149     	stur	x9, [x10, #0xff]
+    93a8: f902cfe8     	str	x8, [sp, #0x598]
+    93ac: f902d3f5     	str	x21, [sp, #0x5a0]
+    93b0: b905abee     	str	w14, [sp, #0x5a8]
+    93b4: 9400257f     	bl	0x129b0 <_Znwm@plt>
+    93b8: 90ffffe8     	adrp	x8, 0x5000
+    93bc: 91058108     	add	x8, x8, #0x160
+    93c0: 90ffffe9     	adrp	x9, 0x5000
+    93c4: 3dc00101     	ldr	q1, [x8]
+    93c8: 3cc0c100     	ldur	q0, [x8, #0xc]
+    93cc: 3dc2ed22     	ldr	q2, [x9, #0xbb0]
+    93d0: 3900701f     	strb	wzr, [x0, #0x1c]
+    93d4: f902e3e0     	str	x0, [sp, #0x5c0]
+    93d8: 52800088     	mov	w8, #0x4                // =4
+    93dc: 3d800001     	str	q1, [x0]
+    93e0: 3c80c000     	stur	q0, [x0, #0xc]
+    93e4: 52800400     	mov	w0, #0x20               // =32
+    93e8: 3d814be2     	str	q2, [sp, #0x520]
+    93ec: 3d811be1     	str	q1, [sp, #0x460]
+    93f0: 3d811fe0     	str	q0, [sp, #0x470]
+    93f4: 3d816fe2     	str	q2, [sp, #0x5b0]
+    93f8: b905cbe8     	str	w8, [sp, #0x5c8]
+    93fc: 9400256d     	bl	0x129b0 <_Znwm@plt>
+    9400: 90ffffe8     	adrp	x8, 0x5000
+    9404: 9106ad08     	add	x8, x8, #0x1ab
+    9408: 3cc0e101     	ldur	q1, [x8, #0xe]
+    940c: 3dc00102     	ldr	q2, [x8]
+    9410: 90ffffe8     	adrp	x8, 0x5000
+    9414: 90ffffe9     	adrp	x9, 0x5000
+    9418: 528000aa     	mov	w10, #0x5               // =5
+    941c: 91215108     	add	x8, x8, #0x854
+    9420: 3dc2e120     	ldr	q0, [x9, #0xb80]
+    9424: b905ebea     	str	w10, [sp, #0x5e8]
+    9428: f840710a     	ldur	x10, [x8, #0x7]
+    942c: f9400108     	ldr	x8, [x8]
+    9430: 3900781f     	strb	wzr, [x0, #0x1e]
+    9434: f902f3e0     	str	x0, [sp, #0x5e0]
+    9438: 528004d5     	mov	w21, #0x26              // =38
+    943c: 528000c9     	mov	w9, #0x6                // =6
+    9440: 3d800002     	str	q2, [x0]
+    9444: 3c80e001     	stur	q1, [x0, #0xe]
+    9448: 52800400     	mov	w0, #0x20               // =32
+    944c: 3d810fe2     	str	q2, [sp, #0x430]
+    9450: 3d8117e1     	str	q1, [sp, #0x450]
+    9454: 3917c3f5     	strb	w21, [sp, #0x5f0]
+    9458: 3d8127e0     	str	q0, [sp, #0x490]
+    945c: 3d8177e0     	str	q0, [sp, #0x5d0]
+    9460: f90213ea     	str	x10, [sp, #0x420]
+    9464: f902ffea     	str	x10, [sp, #0x5f8]
+    9468: f90223e8     	str	x8, [sp, #0x440]
+    946c: f80c1288     	stur	x8, [x20, #0xc1]
+    9470: f90303fb     	str	x27, [sp, #0x600]
+    9474: b9060be9     	str	w9, [sp, #0x608]
+    9478: 9400254e     	bl	0x129b0 <_Znwm@plt>
+    947c: 3dc14be0     	ldr	q0, [sp, #0x520]
+    9480: 90ffffe8     	adrp	x8, 0x5000
+    9484: 912b4908     	add	x8, x8, #0xad2
+    9488: 3dc00101     	ldr	q1, [x8]
+    948c: 3d8187e0     	str	q0, [sp, #0x610]
+    9490: 3cc0c100     	ldur	q0, [x8, #0xc]
+    9494: 3900701f     	strb	wzr, [x0, #0x1c]
+    9498: f90313e0     	str	x0, [sp, #0x620]
+    949c: 528000e8     	mov	w8, #0x7                // =7
+    94a0: 3d800001     	str	q1, [x0]
+    94a4: 3c80c000     	stur	q0, [x0, #0xc]
+    94a8: 52800400     	mov	w0, #0x20               // =32
+    94ac: ad1f03e1     	stp	q1, q0, [sp, #0x3e0]
+    94b0: b9062be8     	str	w8, [sp, #0x628]
+    94b4: 9400253f     	bl	0x129b0 <_Znwm@plt>
+    94b8: f0ffffc8     	adrp	x8, 0x4000
+    94bc: 912d2d08     	add	x8, x8, #0xb4b
+    94c0: 90ffffe9     	adrp	x9, 0x5000
+    94c4: 3cc0d100     	ldur	q0, [x8, #0xd]
+    94c8: 3dc00101     	ldr	q1, [x8]
+    94cc: 3dc2e922     	ldr	q2, [x9, #0xba0]
+    94d0: 9114c3f4     	add	x20, sp, #0x530
+    94d4: 3900741f     	strb	wzr, [x0, #0x1d]
+    94d8: f90323e0     	str	x0, [sp, #0x640]
+    94dc: 52800108     	mov	w8, #0x8                // =8
+    94e0: 91040289     	add	x9, x20, #0x100
+    94e4: 3d800001     	str	q1, [x0]
+    94e8: 3c80d000     	stur	q0, [x0, #0xd]
+    94ec: 52800400     	mov	w0, #0x20               // =32
+    94f0: 3d8137e2     	str	q2, [sp, #0x4d0]
+    94f4: 3d80e7e1     	str	q1, [sp, #0x390]
+    94f8: 3d80efe0     	str	q0, [sp, #0x3b0]
+    94fc: 3d818fe2     	str	q2, [sp, #0x630]
+    9500: b9001928     	str	w8, [x9, #0x18]
+    9504: 9400252b     	bl	0x129b0 <_Znwm@plt>
+    9508: 90ffffe9     	adrp	x9, 0x5000
+    950c: 3dc2dd22     	ldr	q2, [x9, #0xb70]
+    9510: 90ffffe8     	adrp	x8, 0x5000
+    9514: 9105f508     	add	x8, x8, #0x17d
+    9518: 91048289     	add	x9, x20, #0x120
+    951c: 3cc0a100     	ldur	q0, [x8, #0xa]
+    9520: 3dc00101     	ldr	q1, [x8]
+    9524: 52800128     	mov	w8, #0x9                // =9
+    9528: f90333e0     	str	x0, [sp, #0x660]
+    952c: 3d8197e2     	str	q2, [sp, #0x650]
+    9530: b9001928     	str	w8, [x9, #0x18]
+    9534: f0ffffc8     	adrp	x8, 0x4000
+    9538: 912fc908     	add	x8, x8, #0xbf2
+    953c: f940010a     	ldr	x10, [x8]
+    9540: f840710b     	ldur	x11, [x8, #0x7]
+    9544: 3900681f     	strb	wzr, [x0, #0x1a]
+    9548: 3d800001     	str	q1, [x0]
+    954c: 3c80a000     	stur	q0, [x0, #0xa]
+    9550: 91050689     	add	x9, x20, #0x141
+    9554: 52800148     	mov	w8, #0xa                // =10
+    9558: 52800400     	mov	w0, #0x20               // =32
+    955c: 3d8143e2     	str	q2, [sp, #0x500]
+    9560: ad1b03e1     	stp	q1, q0, [sp, #0x360]
+    9564: 3919c3f5     	strb	w21, [sp, #0x670]
+    9568: f901d7ea     	str	x10, [sp, #0x3a8]
+    956c: f900012a     	str	x10, [x9]
+    9570: f901c7eb     	str	x11, [sp, #0x388]
+    9574: f9033feb     	str	x11, [sp, #0x678]
+    9578: f90343f7     	str	x23, [sp, #0x680]
+    957c: b9068be8     	str	w8, [sp, #0x688]
+    9580: 9400250c     	bl	0x129b0 <_Znwm@plt>
+    9584: 90ffffe8     	adrp	x8, 0x5000
+    9588: 91001508     	add	x8, x8, #0x5
+    958c: 90ffffea     	adrp	x10, 0x5000
+    9590: 3dc00101     	ldr	q1, [x8]
+    9594: 3cc09100     	ldur	q0, [x8, #0x9]
+    9598: 3dc2cd42     	ldr	q2, [x10, #0xb30]
+    959c: 3900641f     	strb	wzr, [x0, #0x19]
+    95a0: 91058289     	add	x9, x20, #0x160
+    95a4: f90353e0     	str	x0, [sp, #0x6a0]
+    95a8: 52800168     	mov	w8, #0xb                // =11
+    95ac: 3d800001     	str	q1, [x0]
+    95b0: 3c809000     	stur	q0, [x0, #0x9]
+    95b4: 52800400     	mov	w0, #0x20               // =32
+    95b8: 3d8147e2     	str	q2, [sp, #0x510]
+    95bc: ad1a03e1     	stp	q1, q0, [sp, #0x340]
+    95c0: 3d81a7e2     	str	q2, [sp, #0x690]
+    95c4: b9001928     	str	w8, [x9, #0x18]
+    95c8: 940024fa     	bl	0x129b0 <_Znwm@plt>
+    95cc: 3dc143e0     	ldr	q0, [sp, #0x500]
+    95d0: 90ffffec     	adrp	x12, 0x5000
+    95d4: 91060289     	add	x9, x20, #0x180
+    95d8: 5280018a     	mov	w10, #0xc               // =12
+    95dc: 911cb98c     	add	x12, x12, #0x72e
+    95e0: 3d81afe0     	str	q0, [sp, #0x6b0]
+    95e4: f90363e0     	str	x0, [sp, #0x6c0]
+    95e8: b900192a     	str	w10, [x9, #0x18]
+    95ec: f940018a     	ldr	x10, [x12]
+    95f0: f0ffffc8     	adrp	x8, 0x4000
+    95f4: 5280050d     	mov	w13, #0x28              // =40
+    95f8: 9106868b     	add	x11, x20, #0x1a1
+    95fc: 913e3508     	add	x8, x8, #0xf8d
+    9600: 391b43ed     	strb	w13, [sp, #0x6d0]
+    9604: f90197ea     	str	x10, [sp, #0x328]
+    9608: f900016a     	str	x10, [x11]
+    960c: 90ffffea     	adrp	x10, 0x5000
+    9610: 3cc0a100     	ldur	q0, [x8, #0xa]
+    9614: 3dc00101     	ldr	q1, [x8]
+    9618: 528001a8     	mov	w8, #0xd                // =13
+    961c: 91203d4a     	add	x10, x10, #0x80f
+    9620: f840718b     	ldur	x11, [x12, #0x7]
+    9624: b906ebe8     	str	w8, [sp, #0x6e8]
+    9628: f9400148     	ldr	x8, [x10]
+    962c: f840714a     	ldur	x10, [x10, #0x7]
+    9630: 52800457     	mov	w23, #0x22              // =34
+    9634: 91070689     	add	x9, x20, #0x1c1
+    9638: f9036feb     	str	x11, [sp, #0x6d8]
+    963c: f90373f8     	str	x24, [sp, #0x6e0]
+    9640: 391bc3f7     	strb	w23, [sp, #0x6f0]
+    9644: f9019fe8     	str	x8, [sp, #0x338]
+    9648: f9000128     	str	x8, [x9]
+    964c: 5289a8c8     	mov	w8, #0x4d46             // =19782
+    9650: 3900681f     	strb	wzr, [x0, #0x1a]
+    9654: 3d800001     	str	q1, [x0]
+    9658: 3c80a000     	stur	q0, [x0, #0xa]
+    965c: f90383e8     	str	x8, [sp, #0x700]
+    9660: 528001c8     	mov	w8, #0xe                // =14
+    9664: 52800400     	mov	w0, #0x20               // =32
+    9668: ad1803e1     	stp	q1, q0, [sp, #0x300]
+    966c: 5280051b     	mov	w27, #0x28              // =40
+    9670: f90193eb     	str	x11, [sp, #0x320]
+    9674: f9019bea     	str	x10, [sp, #0x330]
+    9678: f9037fea     	str	x10, [sp, #0x6f8]
+    967c: b9070be8     	str	w8, [sp, #0x708]
+    9680: 940024cc     	bl	0x129b0 <_Znwm@plt>
+    9684: f0ffffc8     	adrp	x8, 0x4000
+    9688: 913d8108     	add	x8, x8, #0xf60
+    968c: 90ffffea     	adrp	x10, 0x5000
+    9690: 3dc2e540     	ldr	q0, [x10, #0xb90]
+    9694: 3dc00101     	ldr	q1, [x8]
+    9698: f840f10b     	ldur	x11, [x8, #0xf]
+    969c: f0ffffc8     	adrp	x8, 0x4000
+    96a0: 91078289     	add	x9, x20, #0x1e0
+    96a4: 528001ea     	mov	w10, #0xf               // =15
+    96a8: 91301908     	add	x8, x8, #0xc06
+    96ac: f90393e0     	str	x0, [sp, #0x720]
+    96b0: 3d81c7e0     	str	q0, [sp, #0x710]
+    96b4: b900192a     	str	w10, [x9, #0x18]
+    96b8: f940010a     	ldr	x10, [x8]
+    96bc: 3d800001     	str	q1, [x0]
+    96c0: f90177eb     	str	x11, [sp, #0x2e8]
+    96c4: f800f00b     	stur	x11, [x0, #0xf]
+    96c8: f840710b     	ldur	x11, [x8, #0x7]
+    96cc: 39005c1f     	strb	wzr, [x0, #0x17]
+    96d0: 91080689     	add	x9, x20, #0x201
+    96d4: 52800208     	mov	w8, #0x10               // =16
+    96d8: 52800400     	mov	w0, #0x20               // =32
+    96dc: 3d8133e0     	str	q0, [sp, #0x4c0]
+    96e0: 3d80b7e1     	str	q1, [sp, #0x2d0]
+    96e4: 391cc3fb     	strb	w27, [sp, #0x730]
+    96e8: 52800518     	mov	w24, #0x28              // =40
+    96ec: f9017fea     	str	x10, [sp, #0x2f8]
+    96f0: f900012a     	str	x10, [x9]
+    96f4: f9017beb     	str	x11, [sp, #0x2f0]
+    96f8: f9039feb     	str	x11, [sp, #0x738]
+    96fc: f903a3fc     	str	x28, [sp, #0x740]
+    9700: b9074be8     	str	w8, [sp, #0x748]
+    9704: 940024ab     	bl	0x129b0 <_Znwm@plt>
+    9708: 3dc14be0     	ldr	q0, [sp, #0x520]
+    970c: f0ffffc8     	adrp	x8, 0x4000
+    9710: 91328d08     	add	x8, x8, #0xca3
+    9714: 3dc00101     	ldr	q1, [x8]
+    9718: 3d81d7e0     	str	q0, [sp, #0x750]
+    971c: 3cc0c100     	ldur	q0, [x8, #0xc]
+    9720: 3900701f     	strb	wzr, [x0, #0x1c]
+    9724: 91088289     	add	x9, x20, #0x220
+    9728: f903b3e0     	str	x0, [sp, #0x760]
+    972c: 52800228     	mov	w8, #0x11               // =17
+    9730: 3d800001     	str	q1, [x0]
+    9734: 3c80c000     	stur	q0, [x0, #0xc]
+    9738: 52800400     	mov	w0, #0x20               // =32
+    973c: ad1583e1     	stp	q1, q0, [sp, #0x2b0]
+    9740: b9001928     	str	w8, [x9, #0x18]
+    9744: 9400249b     	bl	0x129b0 <_Znwm@plt>
+    9748: 3dc143e0     	ldr	q0, [sp, #0x500]
+    974c: f0ffffc8     	adrp	x8, 0x4000
+    9750: 91360508     	add	x8, x8, #0xd81
+    9754: 3dc00101     	ldr	q1, [x8]
+    9758: 3d81dfe0     	str	q0, [sp, #0x770]
+    975c: 3cc0a100     	ldur	q0, [x8, #0xa]
+    9760: 3900681f     	strb	wzr, [x0, #0x1a]
+    9764: 91090289     	add	x9, x20, #0x240
+    9768: f903c3e0     	str	x0, [sp, #0x780]
+    976c: 52800248     	mov	w8, #0x12               // =18
+    9770: 3d800001     	str	q1, [x0]
+    9774: 3c80a000     	stur	q0, [x0, #0xa]
+    9778: 52800400     	mov	w0, #0x20               // =32
+    977c: ad1483e1     	stp	q1, q0, [sp, #0x290]
+    9780: b9001928     	str	w8, [x9, #0x18]
+    9784: 9400248b     	bl	0x129b0 <_Znwm@plt>
+    9788: 3dc137e0     	ldr	q0, [sp, #0x4d0]
+    978c: 90ffffe8     	adrp	x8, 0x5000
+    9790: 9112b108     	add	x8, x8, #0x4ac
+    9794: 3dc00101     	ldr	q1, [x8]
+    9798: 3d81e7e0     	str	q0, [sp, #0x790]
+    979c: 3cc0d100     	ldur	q0, [x8, #0xd]
+    97a0: 3900741f     	strb	wzr, [x0, #0x1d]
+    97a4: 91098289     	add	x9, x20, #0x260
+    97a8: f903d3e0     	str	x0, [sp, #0x7a0]
+    97ac: 52800268     	mov	w8, #0x13               // =19
+    97b0: 3d800001     	str	q1, [x0]
+    97b4: 3c80d000     	stur	q0, [x0, #0xd]
+    97b8: 52800400     	mov	w0, #0x20               // =32
+    97bc: 3d809be1     	str	q1, [sp, #0x260]
+    97c0: 3d80a3e0     	str	q0, [sp, #0x280]
+    97c4: b9001928     	str	w8, [x9, #0x18]
+    97c8: 9400247a     	bl	0x129b0 <_Znwm@plt>
+    97cc: 3dc147e0     	ldr	q0, [sp, #0x510]
+    97d0: 90ffffe8     	adrp	x8, 0x5000
+    97d4: 910d2108     	add	x8, x8, #0x348
+    97d8: 910a0289     	add	x9, x20, #0x280
+    97dc: 3d81efe0     	str	q0, [sp, #0x7b0]
+    97e0: 3cc09100     	ldur	q0, [x8, #0x9]
+    97e4: 3dc00101     	ldr	q1, [x8]
+    97e8: 52800288     	mov	w8, #0x14               // =20
+    97ec: f903e3e0     	str	x0, [sp, #0x7c0]
+    97f0: b9001928     	str	w8, [x9, #0x18]
+    97f4: f0ffffc8     	adrp	x8, 0x4000
+    97f8: 91306d08     	add	x8, x8, #0xc1b
+    97fc: f940010a     	ldr	x10, [x8]
+    9800: f840710b     	ldur	x11, [x8, #0x7]
+    9804: 910a8689     	add	x9, x20, #0x2a1
+    9808: 391f43f3     	strb	w19, [sp, #0x7d0]
+    980c: f900012a     	str	x10, [x9]
+    9810: 528829a9     	mov	w9, #0x414d             // =16717
+    9814: 3900641f     	strb	wzr, [x0, #0x19]
+    9818: 3d800001     	str	q1, [x0]
+    981c: 3c809000     	stur	q0, [x0, #0x9]
+    9820: 528002a8     	mov	w8, #0x15               // =21
+    9824: 72a00b09     	movk	w9, #0x58, lsl #16
+    9828: 52800400     	mov	w0, #0x20               // =32
+    982c: ad1183e1     	stp	q1, q0, [sp, #0x230]
+    9830: f9013bea     	str	x10, [sp, #0x270]
+    9834: f9012beb     	str	x11, [sp, #0x250]
+    9838: f903efeb     	str	x11, [sp, #0x7d8]
+    983c: f903f3e9     	str	x9, [sp, #0x7e0]
+    9840: b907ebe8     	str	w8, [sp, #0x7e8]
+    9844: 9400245b     	bl	0x129b0 <_Znwm@plt>
+    9848: 3dc147e0     	ldr	q0, [sp, #0x510]
+    984c: 90ffffe8     	adrp	x8, 0x5000
+    9850: 910d8908     	add	x8, x8, #0x362
+    9854: 3dc00101     	ldr	q1, [x8]
+    9858: 3d81ffe0     	str	q0, [sp, #0x7f0]
+    985c: 3cc09100     	ldur	q0, [x8, #0x9]
+    9860: 3900641f     	strb	wzr, [x0, #0x19]
+    9864: 910b0289     	add	x9, x20, #0x2c0
+    9868: f90403e0     	str	x0, [sp, #0x800]
+    986c: 528002c8     	mov	w8, #0x16               // =22
+    9870: 3d800001     	str	q1, [x0]
+    9874: 3c809000     	stur	q0, [x0, #0x9]
+    9878: 52800400     	mov	w0, #0x20               // =32
+    987c: ad1083e1     	stp	q1, q0, [sp, #0x210]
+    9880: b9001928     	str	w8, [x9, #0x18]
+    9884: 9400244b     	bl	0x129b0 <_Znwm@plt>
+    9888: 3dc147e0     	ldr	q0, [sp, #0x510]
+    988c: f0ffffc8     	adrp	x8, 0x4000
+    9890: 91385d08     	add	x8, x8, #0xe17
+    9894: 3dc00101     	ldr	q1, [x8]
+    9898: 3d8207e0     	str	q0, [sp, #0x810]
+    989c: 3cc09100     	ldur	q0, [x8, #0x9]
+    98a0: 3900641f     	strb	wzr, [x0, #0x19]
+    98a4: 910b8289     	add	x9, x20, #0x2e0
+    98a8: f90413e0     	str	x0, [sp, #0x820]
+    98ac: 528002e8     	mov	w8, #0x17               // =23
+    98b0: 3d800001     	str	q1, [x0]
+    98b4: 3c809000     	stur	q0, [x0, #0x9]
+    98b8: 52800600     	mov	w0, #0x30               // =48
+    98bc: 3d8077e1     	str	q1, [sp, #0x1d0]
+    98c0: 3d807fe0     	str	q0, [sp, #0x1f0]
+    98c4: b9001928     	str	w8, [x9, #0x18]
+    98c8: 9400243a     	bl	0x129b0 <_Znwm@plt>
+    98cc: 90ffffe9     	adrp	x9, 0x5000
+    98d0: 910df129     	add	x9, x9, #0x37c
+    98d4: ad400121     	ldp	q1, q0, [x9]
+    98d8: 90ffffe9     	adrp	x9, 0x5000
+    98dc: 3dc2d922     	ldr	q2, [x9, #0xb60]
+    98e0: 528a6888     	mov	w8, #0x5344             // =21316
+    98e4: 72aa88a8     	movk	w8, #0x5445, lsl #16
+    98e8: 39008c1f     	strb	wzr, [x0, #0x23]
+    98ec: b801f008     	stur	w8, [x0, #0x1f]
+    98f0: 910c0288     	add	x8, x20, #0x300
+    98f4: f90423e0     	str	x0, [sp, #0x840]
+    98f8: 52800309     	mov	w9, #0x18               // =24
+    98fc: ad000001     	stp	q1, q0, [x0]
+    9900: 52800400     	mov	w0, #0x20               // =32
+    9904: 3d807be1     	str	q1, [sp, #0x1e0]
+    9908: 3d8083e0     	str	q0, [sp, #0x200]
+    990c: 3d8073e2     	str	q2, [sp, #0x1c0]
+    9910: 3d820fe2     	str	q2, [sp, #0x830]
+    9914: b9001909     	str	w9, [x8, #0x18]
+    9918: 94002426     	bl	0x129b0 <_Znwm@plt>
+    991c: 90ffffe8     	adrp	x8, 0x5000
+    9920: 911a6108     	add	x8, x8, #0x698
+    9924: 90ffffea     	adrp	x10, 0x5000
+    9928: 3dc00101     	ldr	q1, [x8]
+    992c: 3cc0b100     	ldur	q0, [x8, #0xb]
+    9930: 3dc2d142     	ldr	q2, [x10, #0xb40]
+    9934: 39006c1f     	strb	wzr, [x0, #0x1b]
+    9938: 910c8289     	add	x9, x20, #0x320
+    993c: f90433e0     	str	x0, [sp, #0x860]
+    9940: 52800328     	mov	w8, #0x19               // =25
+    9944: 3d800001     	str	q1, [x0]
+    9948: 3c80b000     	stur	q0, [x0, #0xb]
+    994c: 52800400     	mov	w0, #0x20               // =32
+    9950: 3d813fe2     	str	q2, [sp, #0x4f0]
+    9954: ad0c83e1     	stp	q1, q0, [sp, #0x190]
+    9958: 3d8217e2     	str	q2, [sp, #0x850]
+    995c: b9001928     	str	w8, [x9, #0x18]
+    9960: 94002414     	bl	0x129b0 <_Znwm@plt>
+    9964: 3dc147e0     	ldr	q0, [sp, #0x510]
+    9968: 90ffffe8     	adrp	x8, 0x5000
+    996c: 910b2908     	add	x8, x8, #0x2ca
+    9970: 910d0289     	add	x9, x20, #0x340
+    9974: 3d821fe0     	str	q0, [sp, #0x870]
+    9978: 3cc09100     	ldur	q0, [x8, #0x9]
+    997c: 3dc00101     	ldr	q1, [x8]
+    9980: 52800348     	mov	w8, #0x1a               // =26
+    9984: f90443e0     	str	x0, [sp, #0x880]
+    9988: b9001928     	str	w8, [x9, #0x18]
+    998c: f0ffffc8     	adrp	x8, 0x4000
+    9990: 913af108     	add	x8, x8, #0xebc
+    9994: f940010a     	ldr	x10, [x8]
+    9998: f840710b     	ldur	x11, [x8, #0x7]
+    999c: 910d8689     	add	x9, x20, #0x361
+    99a0: 392243f3     	strb	w19, [sp, #0x890]
+    99a4: f900012a     	str	x10, [x9]
+    99a8: 5289a889     	mov	w9, #0x4d44             // =19780
+    99ac: 3900641f     	strb	wzr, [x0, #0x19]
+    99b0: 3d800001     	str	q1, [x0]
+    99b4: 3c809000     	stur	q0, [x0, #0x9]
+    99b8: 52800368     	mov	w8, #0x1b               // =27
+    99bc: 72a00929     	movk	w9, #0x49, lsl #16
+    99c0: 52800400     	mov	w0, #0x20               // =32
+    99c4: ad0b03e1     	stp	q1, q0, [sp, #0x160]
+    99c8: f900dfea     	str	x10, [sp, #0x1b8]
+    99cc: f900c7eb     	str	x11, [sp, #0x188]
+    99d0: f9044feb     	str	x11, [sp, #0x898]
+    99d4: f90453e9     	str	x9, [sp, #0x8a0]
+    99d8: b908abe8     	str	w8, [sp, #0x8a8]
+    99dc: 940023f5     	bl	0x129b0 <_Znwm@plt>
+    99e0: 3dc13fe0     	ldr	q0, [sp, #0x4f0]
+    99e4: 90ffffe8     	adrp	x8, 0x5000
+    99e8: 91072908     	add	x8, x8, #0x1ca
+    99ec: 3dc00101     	ldr	q1, [x8]
+    99f0: 3d822fe0     	str	q0, [sp, #0x8b0]
+    99f4: 3cc0b100     	ldur	q0, [x8, #0xb]
+    99f8: 39006c1f     	strb	wzr, [x0, #0x1b]
+    99fc: 910e0289     	add	x9, x20, #0x380
+
+===== DATA.REL.RO =====
+00013000: 0030010000000000 0000000000000000  .0..............
+00013010: 0000000000000000 0000000000000000  ................
+00013020: 0000000000000000 0000000000000000  ................
+00013030: 0000000000000000 0000000000000000  ................
+00013040: 0000000000000000 0000000000000000  ................
+00013050: 0000000000000000 0800000000000000  ................
+00013060: 0000000000000000 0000000000000000  ................
+00013070: 0000000000000000 c4d1000000000000  ................
+00013080: c4d1000000000000 0000000000000000  ................
+00013090: 0000000000000000 0000000000000000  ................
+000130a0: 0000000000000000 f8ffffffffffffff  ................
+000130b0: f8ffffffffffffff 0000000000000000  ................
+000130c0: c4d1000000000000 c4d1000000000000  ................
+000130d0: 0000000000000000 0000000000000000  ................
+000130e0: 0000000000000000 0000000000000000  ................
+000130f0: 0000000000000000 0800000000000000  ................
+00013100: 0000000000000000 0000000000000000  ................
+00013110: 0000000000000000 38d1000000000000  ........8.......
+00013120: 44d1000000000000 0000000000000000  D...............
+00013130: 0000000000000000 0000000000000000  ................
+00013140: 0000000000000000 f8ffffffffffffff  ................
+00013150: f8ffffffffffffff 0000000000000000  ................
+00013160: 74d1000000000000 8cd1000000000000  t...............
+00013170: 0000000000000000 0000000000000000  ................
+00013180: 0000000000000000 0000000000000000  ................
+00013190: 0000000000000000 1000000000000000  ................
+000131a0: 0000000000000000 0000000000000000  ................
+000131b0: 84dc000000000000 0000000000000000  ................
+000131c0: 0000000000000000 0000000000000000  ................
+000131d0: 0000000000000000 0000000000000000  ................
+000131e0: 0000000000000000 0000000000000000  ................
+000131f0: 0000000000000000 0000000000000000  ................
+00013200: 0000000000000000 38d1000000000000  ........8.......
+00013210: 44d1000000000000 0000000000000000  D...............
+00013220: 0000000000000000 0000000000000000  ................
+00013230: 0000000000000000 f0ffffffffffffff  ................
+00013240: f0ffffffffffffff 0000000000000000  ................
+00013250: 74d1000000000000 8cd1000000000000  t...............
+00013260: 0000000000000000 0000000000000000  ................
+00013270: 0000000000000000 0000000000000000  ................
+00013280: 0000000000000000 0000000000000000  ................
+00013290: 0000000000000000 1000000000000000  ................
+000132a0: 0000000000000000 0000000000000000  ................
+000132b0: 84dc000000000000 0000000000000000  ................
+000132c0: 0000000000000000 0000000000000000  ................
+000132d0: 0000000000000000 0000000000000000  ................
+000132e0: 0000000000000000 0000000000000000  ................
+000132f0: 0000000000000000 0000000000000000  ................
+00013300: 0000000000000000 c4d1000000000000  ................
+00013310: c4d1000000000000 0000000000000000  ................
+00013320: 0000000000000000 0000000000000000  ................
+00013330: 0000000000000000 0000000000000000  ................
+00013340: 0000000000000000 f0ffffffffffffff  ................
+00013350: f0ffffffffffffff 0000000000000000  ................
+00013360: c4d1000000000000 c4d1000000000000  ................
+00013370: 0000000000000000 0000000000000000  ................
+00013380: 0000000000000000 0000000000000000  ................
+00013390: 0000000000000000 1000000000000000  ................
+000133a0: 0000000000000000 0000000000000000  ................
+000133b0: 84dc000000000000 0000000000000000  ................
+000133c0: 0000000000000000 0000000000000000  ................
+000133d0: 0000000000000000 0000000000000000  ................
+000133e0: 0000000000000000 0000000000000000  ................
+000133f0: 0000000000000000 0000000000000000  ................
+00013400: 0000000000000000 90dc000000000000  ................
+00013410: 9cdc000000000000 0000000000000000  ................
+00013420: 0000000000000000 0000000000000000  ................
+00013430: 0000000000000000 0000000000000000  ................
+00013440: 0000000000000000 f0ffffffffffffff  ................
+00013450: f0ffffffffffffff 0000000000000000  ................
+00013460: ccdc000000000000 e4dc000000000000  ................
+00013470: 0000000000000000 0000000000000000  ................
+00013480: 0000000000000000 0000000000000000  ................
+00013490: 0000000000000000 0000000000000000  ................
+000134a0: d8d2000000000000 f4db000000000000  ................
+000134b0: fcdb000000000000 40dc000000000000  ........@.......
+000134c0: d8d2000000000000 f4db000000000000  ................
+000134d0: 60dc000000000000 0000000000000000  `...............
+000134e0: 0000000000000000 d8d2000000000000  ................
+000134f0: f4db000000000000 58ea000000000000  ........X.......
+00013500: a4ea000000000000 d8d2000000000000  ................
+00013510: f4db000000000000 ccea000000000000  ................
+00013520: 0000000000000000 0000000000000000  ................
+00013530: d8d2000000000000 f4db000000000000  ................
+00013540: 44f5000000000000 88f5000000000000  D...............
+00013550: d8d2000000000000 f4db000000000000  ................
+00013560: a8f5000000000000 0000000000000000  ................
+00013570: 0000000000000000 d8d2000000000000  ................
+00013580: f4db000000000000 64ff000000000000  ........d.......
+00013590: a8ff000000000000 d8d2000000000000  ................
+000135a0: f4db000000000000 c8ff000000000000  ................
+000135b0: 0000000000000000 0000000000000000  ................
+000135c0: d8d2000000000000 f4db000000000000  ................
+000135d0: 980d010000000000 dc0d010000000000  ................
+000135e0: d8d2000000000000 f4db000000000000  ................
+000135f0: fc0d010000000000 0000000000000000  ................
+00013600: 0000000000000000 d8d2000000000000  ................
+00013610: f4db000000000000 2814010000000000  ........(.......
+00013620: 7414010000000000 d8d2000000000000  t...............
+00013630: f4db000000000000 9c14010000000000  ................
+00013640: 0000000000000000 0000000000000000  ................
+00013650: d8d2000000000000 f4db000000000000  ................
+00013660: 8017010000000000 c417010000000000  ................
+00013670: d8d2000000000000 f4db000000000000  ................
+00013680: e417010000000000 0000000000000000  ................
+00013690: 0000000000000000 d8d2000000000000  ................
+000136a0: f4db000000000000 881a010000000000  ................
+000136b0: cc1a010000000000 d8d2000000000000  ................
+000136c0: f4db000000000000 ec1a010000000000  ................
+000136d0: 0000000000000000 0000000000000000  ................
+000136e0: d8d2000000000000 f4db000000000000  ................
+000136f0: 5c1d010000000000 a81d010000000000  \...............
+00013700: d8d2000000000000 f4db000000000000  ................
+00013710: d01d010000000000                   ........
+
+===== DYNAMIC RELOCATIONS =====
+
+Relocation section '.rela.dyn' at offset 0x42a8 contains 74 entries:
+    Offset             Info             Type               Symbol's Value  Symbol's Name + Addend
+0000000000013070  0000001200000101 R_AARCH64_ABS64        0000000000000000 __cxa_pure_virtual + 0
+0000000000013318  0000001200000101 R_AARCH64_ABS64        0000000000000000 __cxa_pure_virtual + 0
+0000000000013320  0000001200000101 R_AARCH64_ABS64        0000000000000000 __cxa_pure_virtual + 0
+00000000000130d0  0000001300000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase10onFirstRefEv + 0
+0000000000013170  0000001300000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase10onFirstRefEv + 0
+0000000000013260  0000001300000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase10onFirstRefEv + 0
+0000000000013370  0000001300000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase10onFirstRefEv + 0
+0000000000013470  0000001300000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase10onFirstRefEv + 0
+00000000000130d8  0000001400000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase15onLastStrongRefEPKv + 0
+0000000000013178  0000001400000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase15onLastStrongRefEPKv + 0
+0000000000013268  0000001400000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase15onLastStrongRefEPKv + 0
+0000000000013378  0000001400000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase15onLastStrongRefEPKv + 0
+0000000000013478  0000001400000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase15onLastStrongRefEPKv + 0
+00000000000130e0  0000001500000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase20onIncStrongAttemptedEjPKv + 0
+0000000000013180  0000001500000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase20onIncStrongAttemptedEjPKv + 0
+0000000000013270  0000001500000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase20onIncStrongAttemptedEjPKv + 0
+0000000000013380  0000001500000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase20onIncStrongAttemptedEjPKv + 0
+0000000000013480  0000001500000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase20onIncStrongAttemptedEjPKv + 0
+00000000000130e8  0000001600000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase13onLastWeakRefEPKv + 0
+0000000000013188  0000001600000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase13onLastWeakRefEPKv + 0
+0000000000013278  0000001600000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase13onLastWeakRefEPKv + 0
+0000000000013388  0000001600000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase13onLastWeakRefEPKv + 0
+0000000000013488  0000001600000101 R_AARCH64_ABS64        0000000000000000 _ZN7android7RefBase13onLastWeakRefEPKv + 0
+0000000000013008  000000b200000101 R_AARCH64_ABS64        00000000000130f8 _ZTV21server_death_notifier + 18
+0000000000013010  0000007600000101 R_AARCH64_ABS64        0000000000013058 _ZTC21server_death_notifier0_N7android8hardware20hidl_death_recipientE + 18
+0000000000013018  0000007600000101 R_AARCH64_ABS64        0000000000013058 _ZTC21server_death_notifier0_N7android8hardware20hidl_death_recipientE + 68
+0000000000013020  000000b200000101 R_AARCH64_ABS64        00000000000130f8 _ZTV21server_death_notifier + 68
+0000000000013028  000000ad00000101 R_AARCH64_ABS64        0000000000013398 _ZTVN6vendor3qti8hardware3pal4V1_014implementation11PalCallbackE + 18
+0000000000013030  0000005100000101 R_AARCH64_ABS64        0000000000013298 _ZTCN6vendor3qti8hardware3pal4V1_014implementation11PalCallbackE0_NS3_12IPALCallbackE + 18
+0000000000013038  0000005c00000101 R_AARCH64_ABS64        0000000000013198 _ZTCN6vendor3qti8hardware3pal4V1_014implementation11PalCallbackE0_N7android4hidl4base4V1_05IBaseE + 18
+0000000000013040  0000005c00000101 R_AARCH64_ABS64        0000000000013198 _ZTCN6vendor3qti8hardware3pal4V1_014implementation11PalCallbackE0_N7android4hidl4base4V1_05IBaseE + b8
+0000000000013048  0000005100000101 R_AARCH64_ABS64        0000000000013298 _ZTCN6vendor3qti8hardware3pal4V1_014implementation11PalCallbackE0_NS3_12IPALCallbackE + c8
+0000000000013050  000000ad00000101 R_AARCH64_ABS64        0000000000013398 _ZTVN6vendor3qti8hardware3pal4V1_014implementation11PalCallbackE + c8
+0000000000013110  0000009a00000101 R_AARCH64_ABS64        000000000000cc80 _ZN21server_death_notifier11serviceDiedEmRKN7android2wpINS0_4hidl4base4V1_05IBaseEEE + 0
+00000000000131b8  0000002100000101 R_AARCH64_ABS64        0000000000000000 _ZN7android4hidl4base4V1_05IBase14interfaceChainENSt3__18functionIFvRKNS_8hardware8hidl_vecINS6_11hidl_stringEEEEEE + 0
+00000000000131c0  0000002200000101 R_AARCH64_ABS64        0000000000000000 _ZN7android4hidl4base4V1_05IBase5debugERKNS_8hardware11hidl_handleERKNS4_8hidl_vecINS4_11hidl_stringEEE + 0
+00000000000131c8  0000002300000101 R_AARCH64_ABS64        0000000000000000 _ZN7android4hidl4base4V1_05IBase19interfaceDescriptorENSt3__18functionIFvRKNS_8hardware11hidl_stringEEEE + 0
+00000000000131d0  0000002400000101 R_AARCH64_ABS64        0000000000000000 _ZN7android4hidl4base4V1_05IBase12getHashChainENSt3__18functionIFvRKNS_8hardware8hidl_vecINS6_10hidl_arrayIhLm32EJEEEEEEEE + 0
+00000000000131d8  0000002500000101 R_AARCH64_ABS64        0000000000000000 _ZN7android4hidl4base4V1_05IBase21setHALInstrumentationEv + 0
+00000000000131e0  0000002600000101 R_AARCH64_ABS64        0000000000000000 _ZN7android4hidl4base4V1_05IBase11linkToDeathERKNS_2spINS_8hardware20hidl_death_recipientEEEm + 0
+00000000000131e8  0000002700000101 R_AARCH64_ABS64        0000000000000000 _ZN7android4hidl4base4V1_05IBase4pingEv + 0
+00000000000131f0  0000002800000101 R_AARCH64_ABS64        0000000000000000 _ZN7android4hidl4base4V1_05IBase12getDebugInfoENSt3__18functionIFvRKNS2_9DebugInfoEEEE + 0
+00000000000131f8  0000002900000101 R_AARCH64_ABS64        0000000000000000 _ZN7android4hidl4base4V1_05IBase21notifySyspropsChangedEv + 0
+0000000000013200  0000002a00000101 R_AARCH64_ABS64        0000000000000000 _ZN7android4hidl4base4V1_05IBase13unlinkToDeathERKNS_2spINS_8hardware20hidl_death_recipientEEE + 0
+00000000000132b8  0000001700000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback14interfaceChainENSt3__18functionIFvRKN7android8hardware8hidl_vecINS8_11hidl_stringEEEEEE + 0
+00000000000132c0  0000001800000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback5debugERKN7android8hardware11hidl_handleERKNS6_8hidl_vecINS6_11hidl_stringEEE + 0
+00000000000132c8  0000001900000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback19interfaceDescriptorENSt3__18functionIFvRKN7android8hardware11hidl_stringEEEE + 0
+00000000000132d0  0000001a00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback12getHashChainENSt3__18functionIFvRKN7android8hardware8hidl_vecINS8_10hidl_arrayIhLm32EJEEEEEEEE + 0
+00000000000132d8  0000001b00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback21setHALInstrumentationEv + 0
+00000000000132e0  0000001c00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback11linkToDeathERKN7android2spINS5_8hardware20hidl_death_recipientEEEm + 0
+00000000000132e8  0000001d00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback4pingEv + 0
+00000000000132f0  0000001e00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback12getDebugInfoENSt3__18functionIFvRKN7android4hidl4base4V1_09DebugInfoEEEE + 0
+00000000000132f8  0000001f00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback21notifySyspropsChangedEv + 0
+0000000000013300  0000002000000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback13unlinkToDeathERKN7android2spINS5_8hardware20hidl_death_recipientEEE + 0
+00000000000133b8  0000001700000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback14interfaceChainENSt3__18functionIFvRKN7android8hardware8hidl_vecINS8_11hidl_stringEEEEEE + 0
+00000000000133c0  0000001800000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback5debugERKN7android8hardware11hidl_handleERKNS6_8hidl_vecINS6_11hidl_stringEEE + 0
+00000000000133c8  0000001900000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback19interfaceDescriptorENSt3__18functionIFvRKN7android8hardware11hidl_stringEEEE + 0
+00000000000133d0  0000001a00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback12getHashChainENSt3__18functionIFvRKN7android8hardware8hidl_vecINS8_10hidl_arrayIhLm32EJEEEEEEEE + 0
+00000000000133d8  0000001b00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback21setHALInstrumentationEv + 0
+00000000000133e0  0000001c00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback11linkToDeathERKN7android2spINS5_8hardware20hidl_death_recipientEEEm + 0
+00000000000133e8  0000001d00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback4pingEv + 0
+00000000000133f0  0000001e00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback12getDebugInfoENSt3__18functionIFvRKN7android4hidl4base4V1_09DebugInfoEEEE + 0
+00000000000133f8  0000001f00000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback21notifySyspropsChangedEv + 0
+0000000000013400  0000002000000101 R_AARCH64_ABS64        0000000000000000 _ZN6vendor3qti8hardware3pal4V1_012IPALCallback13unlinkToDeathERKN7android2spINS5_8hardware20hidl_death_recipientEEE + 0
+0000000000013418  0000007d00000101 R_AARCH64_ABS64        000000000000d2e0 _ZN6vendor3qti8hardware3pal4V1_014implementation11PalCallback14event_callbackEmjjRKN7android8hardware8hidl_vecIhEEm + 0
+0000000000013420  000000a800000101 R_AARCH64_ABS64        000000000000d3d4 _ZN6vendor3qti8hardware3pal4V1_014implementation11PalCallback22event_callback_rw_doneEmjjRKN7android8hardware8hidl_vecINS3_28PalEventReadWriteDonePayloadEEEm + 0
+00000000000139a0  0000004200000401 R_AARCH64_GLOB_DAT     0000000000000000 android_set_abort_message@LIBC + 0
+00000000000139a8  0000008c00000401 R_AARCH64_GLOB_DAT     0000000000014d30 pal_client + 0
+00000000000139b0  0000007500000401 R_AARCH64_GLOB_DAT     0000000000014d38 Server_death_notifier + 0
+00000000000139b8  0000000300000401 R_AARCH64_GLOB_DAT     0000000000000000 _ZNSt3__15mutexD1Ev + 0
+00000000000139c0  0000005000000401 R_AARCH64_GLOB_DAT     0000000000014d40 gLock + 0
+00000000000139c8  0000006b00000401 R_AARCH64_GLOB_DAT     0000000000014d68 pal_server_died + 0
+00000000000139d0  000000b200000401 R_AARCH64_GLOB_DAT     00000000000130f8 _ZTV21server_death_notifier + 0
+00000000000139d8  000000ad00000401 R_AARCH64_GLOB_DAT     0000000000013398 _ZTVN6vendor3qti8hardware3pal4V1_014implementation11PalCallbackE + 0
+
+Relocation section '.relr.dyn' at offset 0x44a8 contains 90 entries:
+Index: Entry            Address           Symbolic Address
+0000:  0000000000013000 0000000000013000
+0001:  0040301803018001 0000000000013078
+                        0000000000013080
+                        00000000000130c0
+                        00000000000130c8
+                        0000000000013118
+                        0000000000013120
+                        0000000000013160
+                        0000000000013168
+                        00000000000131b0
+0002:  0080600c0080180d 0000000000013208
+                        0000000000013210
+                        0000000000013250
+                        0000000000013258
+                        00000000000132b0
+                        0000000000013308
+                        0000000000013310
+                        0000000000013360
+                        0000000000013368
+                        00000000000133b0
+0003:  fcfe7f3f9fc0c019 0000000000013408
+                        0000000000013410
+                        0000000000013460
+                        0000000000013468
+                        00000000000134a0
+                        00000000000134a8
+                        00000000000134b0
+                        00000000000134b8
+                        00000000000134c0
+                        00000000000134c8
+                        00000000000134d0
+                        00000000000134e8
+                        00000000000134f0
+                        00000000000134f8
+                        0000000000013500
+                        0000000000013508
+                        0000000000013510
+                        0000000000013518
+                        0000000000013530
+                        0000000000013538
+                        0000000000013540
+                        0000000000013548
+                        0000000000013550
+                        0000000000013558
+                        0000000000013560
+                        0000000000013578
+                        0000000000013580
+                        0000000000013588
+                        0000000000013590
+                        0000000000013598
+                        00000000000135a0
+                        00000000000135a8
+                        00000000000135c0
+                        00000000000135c8
+                        00000000000135d0
+                        00000000000135d8
+                        00000000000135e0
+                        00000000000135e8
+0004:  000001ff9fcfe7f3 00000000000135f0
+                        0000000000013608
+                        0000000000013610
+                        0000000000013618
+                        0000000000013620
+                        0000000000013628
+                        0000000000013630
+                        0000000000013638
+                        0000000000013650
+                        0000000000013658
+                        0000000000013660
+                        0000000000013668
+                        0000000000013670
+                        0000000000013678
+                        0000000000013680
+                        0000000000013698
+                        00000000000136a0
+                        00000000000136a8
+                        00000000000136b0
+                        00000000000136b8
+                        00000000000136c0
+                        00000000000136c8
+                        00000000000136e0
+                        00000000000136e8
+                        00000000000136f0
+                        00000000000136f8
+                        0000000000013700
+                        0000000000013708
+                        0000000000013710
+                        0000000000013718
+                        0000000000013720
+                        0000000000013728
+
+Relocation section '.rela.plt' at offset 0x44d0 contains 61 entries:
+    Offset             Info             Type               Symbol's Value  Symbol's Name + Addend
+00000000000139f8  0000000200000402 R_AARCH64_JUMP_SLOT    0000000000000000 __cxa_finalize@LIBC + 0
+0000000000013a00  0000004300000402 R_AARCH64_JUMP_SLOT    0000000000000000 strlen@LIBC + 0
+0000000000013a08  0000004400000402 R_AARCH64_JUMP_SLOT    0000000000000000 write@LIBC + 0
+0000000000013a10  0000004200000402 R_AARCH64_JUMP_SLOT    0000000000000000 android_set_abort_message@LIBC + 0
+0000000000013a18  0000004100000402 R_AARCH64_JUMP_SLOT    0000000000000000 abort@LIBC + 0
+0000000000013a20  0000007100000402 R_AARCH64_JUMP_SLOT    000000000000b6bc _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_ + 0
+0000000000013a28  0000002b00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZdlPv + 0
+0000000000013a30  0000000100000402 R_AARCH64_JUMP_SLOT    0000000000000000 __cxa_atexit@LIBC + 0
+0000000000013a38  0000000700000402 R_AARCH64_JUMP_SLOT    0000000000000000 _Znwm + 0
+0000000000013a40  0000006900000402 R_AARCH64_JUMP_SLOT    000000000000b7b4 _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_device_id_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_S8_EEEEENS_15__tree_iteratorIS9_PNS_11__tree_nodeIS9_PvEElEENS_21__tree_const_iteratorIS9_SQ_lEERKT_DpOT0_ + 0
+0000000000013a48  000000a700000402 R_AARCH64_JUMP_SLOT    000000000000b8ac _ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIjJRKNS_4pairIKjS7_EEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_ + 0
+0000000000013a50  0000009e00000402 R_AARCH64_JUMP_SLOT    000000000000b9a4 _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjEENS_19__map_value_compareIS7_S8_NS_4lessIS7_EELb1EEENS5_IS8_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_jEEEEENS_15__tree_iteratorIS8_PNS_11__tree_nodeIS8_PvEElEENS_21__tree_const_iteratorIS8_SP_lEERKT_DpOT0_ + 0
+0000000000013a58  0000004600000402 R_AARCH64_JUMP_SLOT    0000000000000000 __stack_chk_fail@LIBC + 0
+0000000000013a60  0000009d00000402 R_AARCH64_JUMP_SLOT    000000000000c844 _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE12__find_equalIS7_EERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorIS9_PNS_11__tree_nodeIS9_SI_EElEERPNS_15__tree_end_nodeISK_EESL_RKT_ + 0
+0000000000013a68  0000003500000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_ + 0
+0000000000013a70  0000007200000402 R_AARCH64_JUMP_SLOT    00000000000127f8 _ZNSt3__127__tree_balance_after_insertIPNS_16__tree_node_baseIPvEEEEvT_S5_ + 0
+0000000000013a78  0000006800000402 R_AARCH64_JUMP_SLOT    0000000000008284 __ubsan_handle_add_overflow_minimal_abort + 0
+0000000000013a80  000000b100000402 R_AARCH64_JUMP_SLOT    000000000000c7e8 _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_audio_fmt_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE7destroyEPNS_11__tree_nodeIS9_PvEE + 0
+0000000000013a88  0000007300000402 R_AARCH64_JUMP_SLOT    000000000000c3dc _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_device_id_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE12__find_equalIS7_EERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorIS9_PNS_11__tree_nodeIS9_SI_EElEERPNS_15__tree_end_nodeISK_EESL_RKT_ + 0
+0000000000013a90  000000ac00000402 R_AARCH64_JUMP_SLOT    000000000000c380 _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE15pal_device_id_tEENS_19__map_value_compareIS7_S9_NS_4lessIS7_EELb1EEENS5_IS9_EEE7destroyEPNS_11__tree_nodeIS9_PvEE + 0
+0000000000013a98  0000007f00000402 R_AARCH64_JUMP_SLOT    000000000000c1ac _ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE12__find_equalIjEERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorIS8_PNS_11__tree_nodeIS8_SH_EElEERPNS_15__tree_end_nodeISJ_EESK_RKT_ + 0
+0000000000013aa0  0000007000000402 R_AARCH64_JUMP_SLOT    000000000000c150 _ZNSt3__16__treeINS_12__value_typeIjNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_19__map_value_compareIjS8_NS_4lessIjEELb1EEENS5_IS8_EEE7destroyEPNS_11__tree_nodeIS8_PvEE + 0
+0000000000013aa8  0000004800000402 R_AARCH64_JUMP_SLOT    000000000000bba0 _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjEENS_19__map_value_compareIS7_S8_NS_4lessIS7_EELb1EEENS5_IS8_EEE12__find_equalIS7_EERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorIS8_PNS_11__tree_nodeIS8_SH_EElEERPNS_15__tree_end_nodeISJ_EESK_RKT_ + 0
+0000000000013ab0  0000006100000402 R_AARCH64_JUMP_SLOT    000000000000bb44 _ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjEENS_19__map_value_compareIS7_S8_NS_4lessIS7_EELb1EEENS5_IS8_EEE7destroyEPNS_11__tree_nodeIS8_PvEE + 0
+0000000000013ab8  0000003300000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZNK7android7RefBase9decStrongEPKv + 0
+0000000000013ac0  0000000800000402 R_AARCH64_JUMP_SLOT    0000000000000000 __cfi_slowpath@LIBC_OMR1 + 0
+0000000000013ac8  0000003400000402 R_AARCH64_JUMP_SLOT    0000000000000000 memcmp@LIBC + 0
+0000000000013ad0  0000000400000402 R_AARCH64_JUMP_SLOT    0000000000000000 __android_log_print@LIBLOG + 0
+0000000000013ad8  0000000500000402 R_AARCH64_JUMP_SLOT    0000000000000000 _exit@LIBC + 0
+0000000000013ae0  0000003800000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZNSt3__15mutex4lockEv + 0
+0000000000013ae8  0000003600000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZNK7android7RefBase9incStrongEPKv + 0
+0000000000013af0  0000003900000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZNSt3__15mutex6unlockEv + 0
+0000000000013af8  0000000600000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN6vendor3qti8hardware3pal4V1_04IPAL10getServiceERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEEb + 0
+0000000000013b00  0000003a00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android14sp_report_raceEv + 0
+0000000000013b08  0000002c00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android7RefBaseC2Ev + 0
+0000000000013b10  0000009b00000402 R_AARCH64_JUMP_SLOT    000000000000d010 _ZN7android2spI21server_death_notifierEaSEPS1_ + 0
+0000000000013b18  0000000b00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware7details13return_statusD2Ev + 0
+0000000000013b20  0000003700000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android23sp_report_stack_pointerEv + 0
+0000000000013b28  0000003200000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android7RefBaseD2Ev + 0
+0000000000013b30  0000007c00000402 R_AARCH64_JUMP_SLOT    0000000000012800 _Z14get_pal_serverv + 0
+0000000000013b38  0000000900000402 R_AARCH64_JUMP_SLOT    0000000000000000 calloc@LIBC + 0
+0000000000013b40  0000004500000402 R_AARCH64_JUMP_SLOT    0000000000000000 memcpy@LIBC + 0
+0000000000013b48  0000000a00000402 R_AARCH64_JUMP_SLOT    0000000000000000 free@LIBC + 0
+0000000000013b50  0000002d00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZNK7android8hardware11hidl_handlecvPK13native_handleEv + 0
+0000000000013b58  0000003d00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _Znam + 0
+0000000000013b60  0000004700000402 R_AARCH64_JUMP_SLOT    0000000000000000 memset@LIBC + 0
+0000000000013b68  0000003c00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware7details14logAlwaysFatalEPKc + 0
+0000000000013b70  0000003b00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZdaPv + 0
+0000000000013b78  0000003e00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZNK7android8hardware7details13return_status16onValueRetrievalEv + 0
+0000000000013b80  0000000c00000402 R_AARCH64_JUMP_SLOT    0000000000000000 native_handle_create + 0
+0000000000013b88  0000000d00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware11hidl_stringC1EPKc + 0
+0000000000013b90  0000000e00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware11hidl_handleC1EPK13native_handle + 0
+0000000000013b98  0000002e00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware11hidl_handleC1EOS1_ + 0
+0000000000013ba0  0000002f00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware11hidl_stringC1ERKS1_ + 0
+0000000000013ba8  0000003000000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware11hidl_handleaSEOS1_ + 0
+0000000000013bb0  0000003100000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware11hidl_stringaSEOS1_ + 0
+0000000000013bb8  0000001000000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware11hidl_stringD1Ev + 0
+0000000000013bc0  0000000f00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware11hidl_handleD1Ev + 0
+0000000000013bc8  0000001100000402 R_AARCH64_JUMP_SLOT    0000000000000000 native_handle_delete + 0
+0000000000013bd0  0000003f00000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware11hidl_handleaSERKS1_ + 0
+0000000000013bd8  0000004000000402 R_AARCH64_JUMP_SLOT    0000000000000000 _ZN7android8hardware11hidl_stringaSERKS1_ + 0
+[unreal3579@unreal3579-pc ~]$ 
+
