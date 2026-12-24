@@ -1,0 +1,1788 @@
+[unreal3579@unreal3579-pc ~]$ adb pull /vendor/aera-stock-lib64/libutils.so ~/aera-stock-libutils.so
+
+echo "===== STOCK VENDOR LIBUTILS ====="
+sha256sum ~/aera-stock-libutils.so
+llvm-readelf -n ~/aera-stock-libutils.so | grep "Build ID"
+
+echo
+echo "===== RELEVANT SYMBOLS ====="
+llvm-nm -D -C ~/aera-stock-libutils.so | grep -E \
+    'RefBase::(RefBase|incStrong|weakref_type)'
+/vendor/aera-stock-lib64/libutils.so: 1 file pulled, 0 skipped. 25.3 MB/s (144384 bytes in 0.005s)
+===== STOCK VENDOR LIBUTILS =====
+5a8b5dbedd011e201db216447ded8c8950e8ad7edf5628e7f20f90e97e277f3a  /home/unreal3579/aera-stock-libutils.so
+    Build ID: 189e4d56eed8d4771aa438a777b8930b
+
+===== RELEVANT SYMBOLS =====
+000000000001d12c T android::RefBase::renameRefId(android::RefBase::weakref_type*, void const*, void const*)
+000000000001cdc4 T android::RefBase::weakref_type::attemptIncWeak(void const*)
+000000000001cc38 T android::RefBase::weakref_type::attemptIncStrong(void const*)
+000000000001cbe0 T android::RefBase::weakref_type::incWeakRequireWeak(void const*)
+000000000001ce50 T android::RefBase::weakref_type::tag(int)
+000000000001cf38 T android::RefBase::weakref_type::untag(int)
+000000000001ced8 T android::RefBase::weakref_type::tryTag(int)
+000000000001ca2c T android::RefBase::weakref_type::decWeak(void const*)
+000000000001c934 T android::RefBase::weakref_type::incWeak(void const*)
+000000000001ce48 T android::RefBase::weakref_type::trackMe(bool, bool)
+000000000001d030 T android::RefBase::RefBase()
+000000000001d030 T android::RefBase::RefBase()
+000000000001ce34 T android::RefBase::weakref_type::getWeakCount() const
+000000000001cbd4 T android::RefBase::weakref_type::refBase() const
+000000000001ce40 T android::RefBase::weakref_type::printRefs() const
+000000000001c990 T android::RefBase::incStrongRequireStrong(void const*) const
+00000000000107dc T android::RefBase::incStrong(void const*) const
+[unreal3579@unreal3579-pc ~]$ 
+[unreal3579@unreal3579-pc ~]$ 
+[unreal3579@unreal3579-pc ~]$ echo "===== RefBase::incStrong IMPLEMENTATION ====="
+llvm-objdump -d --demangle ~/aera-stock-libutils.so | \
+    grep -A 55 -B 5 'RefBase::incStrong'
+===== RefBase::incStrong IMPLEMENTATION =====
+    f630: b40000d7     	cbz	x23, 0xf648 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0xac>
+    f634: f94002e8     	ldr	x8, [x23]
+    f638: 910042c1     	add	x1, x22, #0x10
+    f63c: f85e8108     	ldur	x8, [x8, #-0x18]
+    f640: 8b0802e0     	add	x0, x23, x8
+    f644: 94000466     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+    f648: b5002178     	cbnz	x24, 0xfa74 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x4d8>
+    f64c: f9401be8     	ldr	x8, [sp, #0x30]
+    f650: eb08031f     	cmp	x24, x8
+    f654: 540021c1     	b.ne	0xfa8c <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x4f0>
+    f658: 9102e261     	add	x1, x19, #0xb8
+    f65c: 52800020     	mov	w0, #0x1                // =1
+    f660: a90353f7     	stp	x23, x20, [sp, #0x30]
+    f664: 94002a87     	bl	0x1a080 <do_report_sysprop_change+0x1ac>
+    f668: b9402be8     	ldr	w8, [sp, #0x28]
+    f66c: aa1303f4     	mov	x20, x19
+    f670: 53017d09     	lsr	w9, w8, #1
+    f674: 1200010a     	and	w10, w8, #0x1
+    f678: f8498e88     	ldr	x8, [x20, #0x98]!
+    f67c: 331e012a     	bfi	w10, w9, #2, #1
+    f680: a90167ea     	stp	x10, x25, [sp, #0x10]
+    f684: b40001c8     	cbz	x8, 0xf6bc <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x120>
+    f688: f9400a89     	ldr	x9, [x20, #0x10]
+    f68c: b4000189     	cbz	x9, 0xf6bc <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x120>
+    f690: d1000509     	sub	x9, x8, #0x1
+    f694: 93407eaa     	sxtw	x10, w21
+    f698: ea09011f     	tst	x8, x9
+    f69c: 54002240     	b.eq	0xfae4 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x548>
+    f6a0: eb0a011f     	cmp	x8, x10
+    f6a4: 54002248     	b.hi	0xfaec <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x550>
+    f6a8: 9ac8094b     	udiv	x11, x10, x8
+    f6ac: 9b08a96b     	msub	x11, x11, x8, x10
+    f6b0: f9404a6c     	ldr	x12, [x19, #0x90]
+    f6b4: f86b798c     	ldr	x12, [x12, x11, lsl #3]
+    f6b8: b5000acc     	cbnz	x12, 0xf810 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x274>
+    f6bc: b9405e60     	ldr	w0, [x19, #0x5c]
+    f6c0: 910043e3     	add	x3, sp, #0x10
+    f6c4: 52800021     	mov	w1, #0x1                // =1
+    f6c8: 2a1503e2     	mov	w2, w21
+    f6cc: 940041bd     	bl	0x1fdc0 <epoll_ctl@plt>
+    f6d0: 37f81e00     	tbnz	w0, #0x1f, 0xfa90 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x4f4>
+    f6d4: 9101a268     	add	x8, x19, #0x68
+    f6d8: d10023a0     	sub	x0, x29, #0x8
+    f6dc: d10043a1     	sub	x1, x29, #0x10
+    f6e0: d10043a2     	sub	x2, x29, #0x10
+    f6e4: 910083e3     	add	x3, sp, #0x20
+    f6e8: f81f83a8     	stur	x8, [x29, #-0x8]
+    f6ec: 9400047a     	bl	0x108d4 <android::RefBase::incStrong(void const*) const+0xf8>
+    f6f0: 2a1503e8     	mov	w8, w21
+    f6f4: f9404e78     	ldr	x24, [x19, #0x98]
+    f6f8: 93407d17     	sxtw	x23, w8
+    f6fc: b4001758     	cbz	x24, 0xf9e4 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x448>
+    f700: d1000708     	sub	x8, x24, #0x1
+    f704: ea08031f     	tst	x24, x8
+    f708: 54001ea0     	b.eq	0xfadc <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x540>
+    f70c: eb17031f     	cmp	x24, x23
+    f710: aa1703fa     	mov	x26, x23
+    f714: 54000068     	b.hi	0xf720 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x184>
+    f718: 9ad80ae9     	udiv	x9, x23, x24
+    f71c: 9b18dd3a     	msub	x26, x9, x24, x23
+    f720: f9404a69     	ldr	x9, [x19, #0x90]
+    f724: f87a7929     	ldr	x9, [x9, x26, lsl #3]
+    f728: b5002aa9     	cbnz	x9, 0xfc7c <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x6e0>
+    f72c: 52800400     	mov	w0, #0x20               // =32
+    f730: 9400409c     	bl	0x1f9a0 <_Znwm@plt>
+    f734: f9405668     	ldr	x8, [x19, #0xa8]
+    f738: a9005c1f     	stp	xzr, x23, [x0]
+    f73c: b9001015     	str	w21, [x0, #0x10]
+    f740: b1000508     	adds	x8, x8, #0x1
+    f744: f9000c19     	str	x25, [x0, #0x18]
+    f748: 54001822     	b.hs	0xfa4c <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x4b0>
+    f74c: 9e230302     	ucvtf	s2, x24
+    f750: bd40b260     	ldr	s0, [x19, #0xb0]
+    f754: 9e230101     	ucvtf	s1, x8
+    f758: 1e220802     	fmul	s2, s0, s2
+    f75c: 1e212040     	fcmp	s2, s1
+    f760: 54000904     	b.mi	0xf880 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x2e4>
+    f764: f9404a69     	ldr	x9, [x19, #0x90]
+    f768: f87a7928     	ldr	x8, [x9, x26, lsl #3]
+    f76c: b5001ac8     	cbnz	x8, 0xfac4 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x528>
+    f770: aa1303ea     	mov	x10, x19
+    f774: f84a0d48     	ldr	x8, [x10, #0xa0]!
+    f778: f9000140     	str	x0, [x10]
+    f77c: f9000008     	str	x8, [x0]
+    f780: f83a792a     	str	x10, [x9, x26, lsl #3]
+    f784: b4000188     	cbz	x8, 0xf7b4 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x218>
+    f788: f1000709     	subs	x9, x24, #0x1
+    f78c: 54001623     	b.lo	0xfa50 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x4b4>
+    f790: f9400508     	ldr	x8, [x8, #0x8]
+    f794: ea18013f     	tst	x9, x24
+    f798: 540019e0     	b.eq	0xfad4 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x538>
+    f79c: eb18011f     	cmp	x8, x24
+    f7a0: 54000063     	b.lo	0xf7ac <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x210>
+    f7a4: 9ad80909     	udiv	x9, x8, x24
+    f7a8: 9b18a128     	msub	x8, x9, x24, x8
+    f7ac: f9404a69     	ldr	x9, [x19, #0x90]
+    f7b0: f8287920     	str	x0, [x9, x8, lsl #3]
+    f7b4: f9405668     	ldr	x8, [x19, #0xa8]
+    f7b8: b1000508     	adds	x8, x8, #0x1
+    f7bc: 540014c2     	b.hs	0xfa54 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x4b8>
+    f7c0: f9005668     	str	x8, [x19, #0xa8]
+    f7c4: 52800034     	mov	w20, #0x1               // =1
+    f7c8: f9401be8     	ldr	x8, [sp, #0x30]
+--
+    f860: d10023a0     	sub	x0, x29, #0x8
+    f864: d10043a1     	sub	x1, x29, #0x10
+    f868: d10043a2     	sub	x2, x29, #0x10
+    f86c: 910083e3     	add	x3, sp, #0x20
+    f870: f81f83b4     	stur	x20, [x29, #-0x8]
+    f874: 94000418     	bl	0x108d4 <android::RefBase::incStrong(void const*) const+0xf8>
+    f878: f9000ef9     	str	x25, [x23, #0x18]
+    f87c: 17ffffd2     	b	0xf7c4 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x228>
+    f880: b7f80ed8     	tbnz	x24, #0x3f, 0xfa58 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x4bc>
+    f884: f1000f1f     	cmp	x24, #0x3
+    f888: 54000b23     	b.lo	0xf9ec <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x450>
+    f88c: d1000708     	sub	x8, x24, #0x1
+    f890: ea08031f     	tst	x24, x8
+    f894: 1a9f07e8     	cset	w8, ne
+    f898: 1e201820     	fdiv	s0, s1, s0
+    f89c: aa180508     	orr	x8, x8, x24, lsl #1
+    f8a0: aa0003f9     	mov	x25, x0
+    f8a4: 9e290009     	fcvtpu	x9, s0
+    f8a8: eb09011f     	cmp	x8, x9
+    f8ac: 9a898115     	csel	x21, x8, x9, hi
+    f8b0: f10006a8     	subs	x8, x21, #0x1
+    f8b4: 54000a01     	b.ne	0xf9f4 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x458>
+    f8b8: 52800055     	mov	w21, #0x2               // =2
+    f8bc: eb1802bf     	cmp	x21, x24
+    f8c0: 540017c9     	b.ls	0xfbb8 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x61c>
+    f8c4: d37dfea8     	lsr	x8, x21, #61
+    f8c8: b5000ca8     	cbnz	x8, 0xfa5c <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x4c0>
+    f8cc: d37df2a0     	lsl	x0, x21, #3
+    f8d0: 94004034     	bl	0x1f9a0 <_Znwm@plt>
+    f8d4: 2a1f03f8     	mov	w24, wzr
+    f8d8: f9404a61     	ldr	x1, [x19, #0x90]
+    f8dc: f9004a60     	str	x0, [x19, #0x90]
+    f8e0: b4000061     	cbz	x1, 0xf8ec <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x350>
+    f8e4: aa1403e0     	mov	x0, x20
+    f8e8: 97ffff22     	bl	0xf570 <android::Looper::removeSequenceNumberLocked(unsigned long)+0x570>
+    f8ec: aa1903e0     	mov	x0, x25
+    f8f0: f9000295     	str	x21, [x20]
+    f8f4: 37000658     	tbnz	w24, #0x0, 0xf9bc <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x420>
+    f8f8: f9404a69     	ldr	x9, [x19, #0x90]
+    f8fc: f10006a8     	subs	x8, x21, #0x1
+    f900: f900013f     	str	xzr, [x9]
+    f904: 540001e0     	b.eq	0xf940 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x3a4>
+    f908: f9404a69     	ldr	x9, [x19, #0x90]
+    f90c: f1000abf     	cmp	x21, #0x2
+    f910: f900053f     	str	xzr, [x9, #0x8]
+    f914: 54000160     	b.eq	0xf940 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x3a4>
+    f918: f9404a69     	ldr	x9, [x19, #0x90]
+    f91c: f1000ebf     	cmp	x21, #0x3
+    f920: f900093f     	str	xzr, [x9, #0x10]
+    f924: 540000e0     	b.eq	0xf940 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x3a4>
+    f928: 52800069     	mov	w9, #0x3                // =3
+    f92c: f9404a6a     	ldr	x10, [x19, #0x90]
+    f930: f829795f     	str	xzr, [x10, x9, lsl #3]
+    f934: 91000529     	add	x9, x9, #0x1
+    f938: eb0902bf     	cmp	x21, x9
+    f93c: 54ffff81     	b.ne	0xf92c <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x390>
+    f940: aa1303eb     	mov	x11, x19
+    f944: f84a0d69     	ldr	x9, [x11, #0xa0]!
+    f948: b40003a9     	cbz	x9, 0xf9bc <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x420>
+    f94c: f940052a     	ldr	x10, [x9, #0x8]
+    f950: ea0802bf     	tst	x21, x8
+--
+    fa48: 17ffffd9     	b	0xf9ac <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x410>
+    fa4c: 94000620     	bl	0x112cc <systemTime+0x88>
+    fa50: 940022e1     	bl	0x185d4 <android::Thread::_threadLoop(void*)+0xb48>
+    fa54: 9400061e     	bl	0x112cc <systemTime+0x88>
+    fa58: 940005ee     	bl	0x11210 <android::String8::String8(char const*, unsigned long)+0x1b8>
+    fa5c: 940004ce     	bl	0x10d94 <android::RefBase::incStrong(void const*) const+0x5b8>
+    fa60: 940022dd     	bl	0x185d4 <android::Thread::_threadLoop(void*)+0xb48>
+    fa64: 52800059     	mov	w25, #0x2               // =2
+    fa68: f9006279     	str	x25, [x19, #0xc0]
+    fa6c: 17fffee6     	b	0xf604 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x68>
+    fa70: 94000617     	bl	0x112cc <systemTime+0x88>
+    fa74: f9400308     	ldr	x8, [x24]
+    fa78: 910042c1     	add	x1, x22, #0x10
+    fa7c: f85e8108     	ldur	x8, [x8, #-0x18]
+    fa80: 8b080300     	add	x0, x24, x8
+    fa84: 94000180     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+    fa88: 17fffef1     	b	0xf64c <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0xb0>
+    fa8c: 94000154     	bl	0xffdc <android::sp_report_race()>
+    fa90: 94003f94     	bl	0x1f8e0 <__errno@plt>
+    fa94: b9400000     	ldr	w0, [x0]
+    fa98: 94003f98     	bl	0x1f8f8 <strerror@plt>
+    fa9c: aa0003e4     	mov	x4, x0
+    faa0: b0ffffc1     	adrp	x1, 0x8000
+    faa4: 910e3c21     	add	x1, x1, #0x38f
+    faa8: d0ffffc2     	adrp	x2, 0x9000
+    faac: 9101c042     	add	x2, x2, #0x70
+    fab0: 528000c0     	mov	w0, #0x6                // =6
+    fab4: 2a1503e3     	mov	w3, w21
+    fab8: 94003f78     	bl	0x1f898 <__android_log_print@plt>
+    fabc: 12800014     	mov	w20, #-0x1              // =-1
+    fac0: 17ffff42     	b	0xf7c8 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x22c>
+    fac4: f9400109     	ldr	x9, [x8]
+    fac8: f9000009     	str	x9, [x0]
+    facc: f9000100     	str	x0, [x8]
+    fad0: 17ffff39     	b	0xf7b4 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x218>
+    fad4: 8a090108     	and	x8, x8, x9
+    fad8: 17ffff35     	b	0xf7ac <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x210>
+    fadc: 8a17011a     	and	x26, x8, x23
+    fae0: 17ffff10     	b	0xf720 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x184>
+    fae4: 8a0a012b     	and	x11, x9, x10
+    fae8: 17fffef2     	b	0xf6b0 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x114>
+    faec: aa0a03eb     	mov	x11, x10
+    faf0: 17fffef0     	b	0xf6b0 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x114>
+    faf4: b0ffffc1     	adrp	x1, 0x8000
+    faf8: 910e3c21     	add	x1, x1, #0x38f
+    fafc: b0ffffc2     	adrp	x2, 0x8000
+    fb00: 91133c42     	add	x2, x2, #0x4cf
+    fb04: 14000005     	b	0xfb18 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x57c>
+    fb08: b0ffffc1     	adrp	x1, 0x8000
+    fb0c: 910e3c21     	add	x1, x1, #0x38f
+    fb10: b0ffffc2     	adrp	x2, 0x8000
+    fb14: 912fac42     	add	x2, x2, #0xbeb
+    fb18: 528000c0     	mov	w0, #0x6                // =6
+    fb1c: 94003f5f     	bl	0x1f898 <__android_log_print@plt>
+    fb20: 12800014     	mov	w20, #-0x1              // =-1
+    fb24: 17ffff32     	b	0xf7ec <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x250>
+    fb28: ea09011f     	tst	x8, x9
+    fb2c: 54000a20     	b.eq	0xfc70 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x6d4>
+    fb30: eb08019f     	cmp	x12, x8
+    fb34: 54000063     	b.lo	0xfb40 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x5a4>
+    fb38: 9ac8098d     	udiv	x13, x12, x8
+--
+   1022c: f9400294     	ldr	x20, [x20]
+   10230: aa0003f3     	mov	x19, x0
+   10234: b4000094     	cbz	x20, 0x10244 <android::Looper::setForThread(android::sp<android::Looper> const&)+0x38>
+   10238: aa1403e0     	mov	x0, x20
+   1023c: aa1303e1     	mov	x1, x19
+   10240: 94000167     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   10244: b5000175     	cbnz	x21, 0x10270 <android::Looper::setForThread(android::sp<android::Looper> const&)+0x64>
+   10248: f9400268     	ldr	x8, [x19]
+   1024c: eb0802bf     	cmp	x21, x8
+   10250: 540000e1     	b.ne	0x1026c <android::Looper::setForThread(android::sp<android::Looper> const&)+0x60>
+   10254: f9000274     	str	x20, [x19]
+   10258: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+   1025c: f9400bf5     	ldr	x21, [sp, #0x10]
+   10260: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+   10264: d50323bf     	autiasp
+   10268: d65f03c0     	ret
+   1026c: 97ffff5c     	bl	0xffdc <android::sp_report_race()>
+   10270: aa1503e0     	mov	x0, x21
+   10274: aa1303e1     	mov	x1, x19
+   10278: 97ffff83     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   1027c: 17fffff3     	b	0x10248 <android::Looper::setForThread(android::sp<android::Looper> const&)+0x3c>
+   10280: d503233f     	paciasp
+   10284: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   10288: f9000bf3     	str	x19, [sp, #0x10]
+   1028c: 910003fd     	mov	x29, sp
+   10290: aa0003f3     	mov	x19, x0
+   10294: 52801e00     	mov	w0, #0xf0               // =240
+   10298: 94003dc2     	bl	0x1f9a0 <_Znwm@plt>
+   1029c: f9400268     	ldr	x8, [x19]
+   102a0: aa0003f3     	mov	x19, x0
+   102a4: 39400101     	ldrb	w1, [x8]
+   102a8: 94000ef6     	bl	0x13e80 <android::Looper::Looper(bool)>
+   102ac: aa1303e0     	mov	x0, x19
+   102b0: f9400bf3     	ldr	x19, [sp, #0x10]
+   102b4: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   102b8: d50323bf     	autiasp
+   102bc: d65f03c0     	ret
+   102c0: d503233f     	paciasp
+   102c4: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   102c8: f9000bf3     	str	x19, [sp, #0x10]
+   102cc: 910003fd     	mov	x29, sp
+   102d0: f9000fa0     	str	x0, [x29, #0x18]
+   102d4: 910063a0     	add	x0, x29, #0x18
+   102d8: aa0803f3     	mov	x19, x8
+   102dc: 97ffffe9     	bl	0x10280 <android::Looper::setForThread(android::sp<android::Looper> const&)+0x74>
+   102e0: aa0003e1     	mov	x1, x0
+   102e4: f9000260     	str	x0, [x19]
+   102e8: f9400bf3     	ldr	x19, [sp, #0x10]
+   102ec: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   102f0: d50323bf     	autiasp
+   102f4: 1400013a     	b	0x107dc <android::RefBase::incStrong(void const*) const>
+
+00000000000102f8 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)>:
+   102f8: d503233f     	paciasp
+   102fc: d10283ff     	sub	sp, sp, #0xa0
+   10300: a9047bfd     	stp	x29, x30, [sp, #0x40]
+   10304: a9056ffc     	stp	x28, x27, [sp, #0x50]
+   10308: a90667fa     	stp	x26, x25, [sp, #0x60]
+   1030c: a9075ff8     	stp	x24, x23, [sp, #0x70]
+   10310: a90857f6     	stp	x22, x21, [sp, #0x80]
+   10314: a9094ff4     	stp	x20, x19, [sp, #0x90]
+   10318: 910103fd     	add	x29, sp, #0x40
+   1031c: aa0003f3     	mov	x19, x0
+   10320: 91006000     	add	x0, x0, #0x18
+   10324: aa0303f5     	mov	x21, x3
+   10328: aa0203f7     	mov	x23, x2
+   1032c: aa0103f6     	mov	x22, x1
+   10330: 94003eb0     	bl	0x1fdf0 <_ZNSt3__15mutex4lockEv@plt>
+   10334: aa1303f4     	mov	x20, x19
+   10338: aa1f03f9     	mov	x25, xzr
+   1033c: a9c46288     	ldp	x8, x24, [x20, #0x40]!
+   10340: eb080309     	subs	x9, x24, x8
+   10344: 54000b81     	b.ne	0x104b4 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x1bc>
+   10348: f94002fb     	ldr	x27, [x23]
+   1034c: 52bdfe1a     	mov	w26, #-0x10100000       // =-269484032
+   10350: f9000bff     	str	xzr, [sp, #0x10]
+   10354: b40002bb     	cbz	x27, 0x103a8 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0xb0>
+   10358: f9400368     	ldr	x8, [x27]
+   1035c: 52800020     	mov	w0, #0x1                // =1
+   10360: f85e8108     	ldur	x8, [x8, #-0x18]
+   10364: 8b080378     	add	x24, x27, x8
+   10368: f9400717     	ldr	x23, [x24, #0x8]
+   1036c: 910012e1     	add	x1, x23, #0x4
+   10370: 94002284     	bl	0x18d80 <android::LightRefBase_reportIncStrongRequireStrongFailed(void const*)+0x28>
+   10374: 7144001f     	cmp	w0, #0x100, lsl #12     // =0x100000
+   10378: 540016e2     	b.hs	0x10654 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x35c>
+   1037c: 52800020     	mov	w0, #0x1                // =1
+   10380: aa1703e1     	mov	x1, x23
+   10384: 9400227f     	bl	0x18d80 <android::LightRefBase_reportIncStrongRequireStrongFailed(void const*)+0x28>
+   10388: 2a0003e4     	mov	w4, w0
+   1038c: 34001140     	cbz	w0, 0x105b4 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x2bc>
+   10390: 0a1a0088     	and	w8, w4, w26
+   10394: 35001108     	cbnz	w8, 0x105b4 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x2bc>
+   10398: 52a20008     	mov	w8, #0x10000000         // =268435456
+   1039c: 6b08009f     	cmp	w4, w8
+   103a0: 540016c0     	b.eq	0x10678 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x380>
+   103a4: a9446268     	ldp	x8, x24, [x19, #0x40]
+   103a8: 52800309     	mov	w9, #0x18               // =24
+   103ac: b94002bc     	ldr	w28, [x21]
+   103b0: 910003eb     	mov	x11, sp
+   103b4: 9b092337     	madd	x23, x25, x9, x8
+   103b8: aa1303e9     	mov	x9, x19
+   103bc: 91002175     	add	x21, x11, #0x8
+   103c0: f8450d2a     	ldr	x10, [x9, #0x50]!
+   103c4: a9006ff6     	stp	x22, x27, [sp]
+   103c8: b90013fc     	str	w28, [sp, #0x10]
+--
+   103e8: f8008c3b     	str	x27, [x1, #0x8]!
+   103ec: b40000bb     	cbz	x27, 0x10400 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x108>
+   103f0: f9400368     	ldr	x8, [x27]
+   103f4: f85e8108     	ldur	x8, [x8, #-0x18]
+   103f8: 8b080360     	add	x0, x27, x8
+   103fc: 940000f8     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   10400: b900131c     	str	w28, [x24, #0x10]
+   10404: f9002674     	str	x20, [x19, #0x48]
+   10408: 39416277     	ldrb	w23, [x19, #0x58]
+   1040c: b40002bb     	cbz	x27, 0x10460 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x168>
+   10410: f9400368     	ldr	x8, [x27]
+   10414: 12800000     	mov	w0, #-0x1               // =-1
+   10418: f85e8108     	ldur	x8, [x8, #-0x18]
+   1041c: 8b080376     	add	x22, x27, x8
+   10420: f94006d4     	ldr	x20, [x22, #0x8]
+   10424: aa1403e1     	mov	x1, x20
+   10428: 9400244a     	bl	0x19550 <android::elapsedRealtimeNano()+0x98>
+   1042c: 34000b40     	cbz	w0, 0x10594 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x29c>
+   10430: 0a1a0008     	and	w8, w0, w26
+   10434: 35000b08     	cbnz	w8, 0x10594 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x29c>
+   10438: 7100041f     	cmp	w0, #0x1
+   1043c: 54000cc0     	b.eq	0x105d4 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x2dc>
+   10440: 91001281     	add	x1, x20, #0x4
+   10444: 12800000     	mov	w0, #-0x1               // =-1
+   10448: 94002442     	bl	0x19550 <android::elapsedRealtimeNano()+0x98>
+   1044c: 51440008     	sub	w8, w0, #0x100, lsl #12 // =0x100000
+   10450: 3144011f     	cmn	w8, #0x100, lsl #12     // =0x100000
+   10454: 54000da9     	b.ls	0x10608 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x310>
+   10458: 7100041f     	cmp	w0, #0x1
+   1045c: 54000e60     	b.eq	0x10628 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x330>
+   10460: 91006260     	add	x0, x19, #0x18
+   10464: 94003e69     	bl	0x1fe08 <_ZNSt3__15mutex6unlockEv@plt>
+   10468: b5000159     	cbnz	x25, 0x10490 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x198>
+   1046c: 37000137     	tbnz	w23, #0x0, 0x10490 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x198>
+   10470: 52800028     	mov	w8, #0x1                // =1
+   10474: f9000fe8     	str	x8, [sp, #0x18]
+   10478: b9401660     	ldr	w0, [x19, #0x14]
+   1047c: 910063e1     	add	x1, sp, #0x18
+   10480: 52800102     	mov	w2, #0x8                // =8
+   10484: 94003e6d     	bl	0x1fe38 <write@plt>
+   10488: f100201f     	cmp	x0, #0x8
+   1048c: 54001401     	b.ne	0x1070c <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x414>
+   10490: a9494ff4     	ldp	x20, x19, [sp, #0x90]
+   10494: a94857f6     	ldp	x22, x21, [sp, #0x80]
+   10498: a9475ff8     	ldp	x24, x23, [sp, #0x70]
+   1049c: a94667fa     	ldp	x26, x25, [sp, #0x60]
+   104a0: a9456ffc     	ldp	x28, x27, [sp, #0x50]
+   104a4: a9447bfd     	ldp	x29, x30, [sp, #0x40]
+   104a8: 910283ff     	add	sp, sp, #0xa0
+   104ac: d50323bf     	autiasp
+   104b0: d65f03c0     	ret
+   104b4: 9343fd29     	asr	x9, x9, #3
+   104b8: b201f3ea     	mov	x10, #-0x5555555555555556 // =-6148914691236517206
+   104bc: f295556a     	movk	x10, #0xaaab
+   104c0: 9b0a7d29     	mul	x9, x9, x10
+   104c4: aa0803ea     	mov	x10, x8
+   104c8: f841854b     	ldr	x11, [x10], #0x18
+   104cc: eb0b02df     	cmp	x22, x11
+   104d0: 54fff3cb     	b.lt	0x10348 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x50>
+   104d4: 91000739     	add	x25, x25, #0x1
+   104d8: eb19013f     	cmp	x9, x25
+--
+   1053c: eb0b015f     	cmp	x10, x11
+   10540: 9a8b814a     	csel	x10, x10, x11, hi
+   10544: eb0d011f     	cmp	x8, x13
+   10548: 9a8c3140     	csel	x0, x10, x12, lo
+   1054c: b4001280     	cbz	x0, 0x1079c <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x4a4>
+   10550: 94000217     	bl	0x10dac <android::RefBase::incStrong(void const*) const+0x5d0>
+   10554: f9000fe0     	str	x0, [sp, #0x18]
+   10558: 52800308     	mov	w8, #0x18               // =24
+   1055c: 9b080329     	madd	x9, x25, x8, x0
+   10560: 9b080028     	madd	x8, x1, x8, x0
+   10564: 910063e0     	add	x0, sp, #0x18
+   10568: 910003e1     	mov	x1, sp
+   1056c: a90227e9     	stp	x9, x9, [sp, #0x20]
+   10570: f9001be8     	str	x8, [sp, #0x30]
+   10574: 94000dbb     	bl	0x13c60 <android::SortedVectorImpl::add(void const*)+0x928>
+   10578: 910063e1     	add	x1, sp, #0x18
+   1057c: aa1403e0     	mov	x0, x20
+   10580: aa1703e2     	mov	x2, x23
+   10584: 97fffde3     	bl	0xfd10 <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x774>
+   10588: 910063e0     	add	x0, sp, #0x18
+   1058c: 97fffe30     	bl	0xfe4c <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x8b0>
+   10590: 17ffff9e     	b	0x10408 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x110>
+   10594: d503201f     	nop
+   10598: 10fc3440     	adr	x0, 0x8c20
+   1059c: d503201f     	nop
+   105a0: 30fc7d21     	adr	x1, 0x9545
+   105a4: d503201f     	nop
+   105a8: 30fc3b82     	adr	x2, 0x8d19
+   105ac: aa1403e3     	mov	x3, x20
+   105b0: 94003cea     	bl	0x1f958 <__android_log_assert@plt>
+   105b4: d503201f     	nop
+   105b8: 10fc3340     	adr	x0, 0x8c20
+   105bc: d503201f     	nop
+   105c0: 30fc7c21     	adr	x1, 0x9545
+   105c4: d503201f     	nop
+   105c8: 30fc5a62     	adr	x2, 0x9115
+   105cc: aa1703e3     	mov	x3, x23
+   105d0: 94003ce2     	bl	0x1f958 <__android_log_assert@plt>
+   105d4: d50339bf     	dmb	ishld
+   105d8: aa1503e1     	mov	x1, x21
+   105dc: f9400680     	ldr	x0, [x20, #0x8]
+   105e0: f9400008     	ldr	x8, [x0]
+   105e4: f9400d08     	ldr	x8, [x8, #0x18]
+   105e8: d63f0100     	blr	x8
+   105ec: b9401288     	ldr	w8, [x20, #0x10]
+   105f0: 3707f288     	tbnz	w8, #0x0, 0x10440 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x148>
+   105f4: f94002c8     	ldr	x8, [x22]
+   105f8: aa1603e0     	mov	x0, x22
+   105fc: f9400508     	ldr	x8, [x8, #0x8]
+   10600: d63f0100     	blr	x8
+   10604: 17ffff8f     	b	0x10440 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x148>
+   10608: d503201f     	nop
+   1060c: 10fc5a20     	adr	x0, 0x9150
+   10610: d503201f     	nop
+   10614: 30fc7981     	adr	x1, 0x9545
+   10618: d503201f     	nop
+   1061c: 50fc0922     	adr	x2, 0x8742
+   10620: aa1403e3     	mov	x3, x20
+   10624: 94003ccd     	bl	0x1f958 <__android_log_assert@plt>
+   10628: d50339bf     	dmb	ishld
+   1062c: b9401288     	ldr	w8, [x20, #0x10]
+--
+   107cc: d503201f     	nop
+   107d0: 70fc1522     	adr	x2, 0x8a77
+   107d4: aa1f03e0     	mov	x0, xzr
+   107d8: 94003c60     	bl	0x1f958 <__android_log_assert@plt>
+
+00000000000107dc <android::RefBase::incStrong(void const*) const>:
+   107dc: d503233f     	paciasp
+   107e0: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   107e4: a9014ff4     	stp	x20, x19, [sp, #0x10]
+   107e8: 910003fd     	mov	x29, sp
+   107ec: f9400413     	ldr	x19, [x0, #0x8]
+   107f0: aa0003f4     	mov	x20, x0
+   107f4: 52800020     	mov	w0, #0x1                // =1
+   107f8: 91001261     	add	x1, x19, #0x4
+   107fc: 94002161     	bl	0x18d80 <android::LightRefBase_reportIncStrongRequireStrongFailed(void const*)+0x28>
+   10800: 7144001f     	cmp	w0, #0x100, lsl #12     // =0x100000
+   10804: 54000202     	b.hs	0x10844 <android::RefBase::incStrong(void const*) const+0x68>
+   10808: 52800020     	mov	w0, #0x1                // =1
+   1080c: aa1303e1     	mov	x1, x19
+   10810: 9400215c     	bl	0x18d80 <android::LightRefBase_reportIncStrongRequireStrongFailed(void const*)+0x28>
+   10814: 2a0003e4     	mov	w4, w0
+   10818: 34000420     	cbz	w0, 0x1089c <android::RefBase::incStrong(void const*) const+0xc0>
+   1081c: 52bdfe08     	mov	w8, #-0x10100000        // =-269484032
+   10820: 0a080088     	and	w8, w4, w8
+   10824: 350003c8     	cbnz	w8, 0x1089c <android::RefBase::incStrong(void const*) const+0xc0>
+   10828: 52a20008     	mov	w8, #0x10000000         // =268435456
+   1082c: 6b08009f     	cmp	w4, w8
+   10830: 540001c0     	b.eq	0x10868 <android::RefBase::incStrong(void const*) const+0x8c>
+   10834: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+   10838: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   1083c: d50323bf     	autiasp
+   10840: d65f03c0     	ret
+   10844: 2a0003e4     	mov	w4, w0
+   10848: d503201f     	nop
+   1084c: 10fc0fe0     	adr	x0, 0x8a48
+   10850: d503201f     	nop
+   10854: 30fc6781     	adr	x1, 0x9545
+   10858: d503201f     	nop
+   1085c: 10fc1222     	adr	x2, 0x8aa0
+   10860: aa1303e3     	mov	x3, x19
+   10864: 94003c3d     	bl	0x1f958 <__android_log_assert@plt>
+   10868: ca1403a8     	eor	x8, x29, x20
+   1086c: f13ffd1f     	cmp	x8, #0xfff
+   10870: 54000269     	b.ls	0x108bc <android::RefBase::incStrong(void const*) const+0xe0>
+   10874: 52be0000     	mov	w0, #-0x10000000        // =-268435456
+   10878: aa1303e1     	mov	x1, x19
+   1087c: 94002141     	bl	0x18d80 <android::LightRefBase_reportIncStrongRequireStrongFailed(void const*)+0x28>
+   10880: f9400660     	ldr	x0, [x19, #0x8]
+   10884: f9400008     	ldr	x8, [x0]
+   10888: f9400910     	ldr	x16, [x8, #0x10]
+   1088c: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+   10890: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   10894: d50323bf     	autiasp
+   10898: d61f0200     	br	x16
+   1089c: d503201f     	nop
+   108a0: 10fc1c00     	adr	x0, 0x8c20
+   108a4: d503201f     	nop
+   108a8: 30fc64e1     	adr	x1, 0x9545
+   108ac: d503201f     	nop
+   108b0: 30fc4322     	adr	x2, 0x9115
+   108b4: aa1303e3     	mov	x3, x19
+   108b8: 94003c28     	bl	0x1f958 <__android_log_assert@plt>
+   108bc: d503201f     	nop
+   108c0: 30fc6421     	adr	x1, 0x9545
+   108c4: d503201f     	nop
+   108c8: 70fc0d62     	adr	x2, 0x8a77
+   108cc: aa1f03e0     	mov	x0, xzr
+   108d0: 94003c22     	bl	0x1f958 <__android_log_assert@plt>
+   108d4: d503233f     	paciasp
+   108d8: a9bb7bfd     	stp	x29, x30, [sp, #-0x50]!
+   108dc: f9000bf9     	str	x25, [sp, #0x10]
+   108e0: a9025ff8     	stp	x24, x23, [sp, #0x20]
+   108e4: a90357f6     	stp	x22, x21, [sp, #0x30]
+   108e8: a9044ff4     	stp	x20, x19, [sp, #0x40]
+   108ec: 910003fd     	mov	x29, sp
+   108f0: f9400016     	ldr	x22, [x0]
+   108f4: f9400037     	ldr	x23, [x1]
+   108f8: aa0303f4     	mov	x20, x3
+   108fc: aa0203f5     	mov	x21, x2
+   10900: f94006d8     	ldr	x24, [x22, #0x8]
+   10904: b4001298     	cbz	x24, 0x10b54 <android::RefBase::incStrong(void const*) const+0x378>
+   10908: d1000708     	sub	x8, x24, #0x1
+   1090c: ea08031f     	tst	x24, x8
+   10910: 54001260     	b.eq	0x10b5c <android::RefBase::incStrong(void const*) const+0x380>
+   10914: eb1802ff     	cmp	x23, x24
+   10918: aa1703f9     	mov	x25, x23
+   1091c: 54000063     	b.lo	0x10928 <android::RefBase::incStrong(void const*) const+0x14c>
+   10920: 9ad80ae9     	udiv	x9, x23, x24
+   10924: 9b18dd39     	msub	x25, x9, x24, x23
+   10928: f94002c9     	ldr	x9, [x22]
+   1092c: f8797929     	ldr	x9, [x9, x25, lsl #3]
+   10930: b5002129     	cbnz	x9, 0x10d54 <android::RefBase::incStrong(void const*) const+0x578>
+   10934: 52800700     	mov	w0, #0x38               // =56
+   10938: 94003c1a     	bl	0x1f9a0 <_Znwm@plt>
+   1093c: f94002a8     	ldr	x8, [x21]
+   10940: f9400289     	ldr	x9, [x20]
+   10944: aa0003f3     	mov	x19, x0
+   10948: b9400a8a     	ldr	w10, [x20, #0x8]
+   1094c: aa0003e1     	mov	x1, x0
+   10950: a9005c1f     	stp	xzr, x23, [x0]
+   10954: a9012408     	stp	x8, x9, [x0, #0x10]
+   10958: f9400a88     	ldr	x8, [x20, #0x10]
+   1095c: b900200a     	str	w10, [x0, #0x20]
+   10960: f8028c28     	str	x8, [x1, #0x28]!
+   10964: b40000a8     	cbz	x8, 0x10978 <android::RefBase::incStrong(void const*) const+0x19c>
+   10968: f9400109     	ldr	x9, [x8]
+   1096c: f85e8129     	ldur	x9, [x9, #-0x18]
+   10970: 8b090100     	add	x0, x8, x9
+   10974: 97ffff9a     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   10978: f9400e88     	ldr	x8, [x20, #0x18]
+   1097c: f9001a68     	str	x8, [x19, #0x30]
+   10980: f9400ec8     	ldr	x8, [x22, #0x18]
+   10984: b1000508     	adds	x8, x8, #0x1
+   10988: 540014e2     	b.hs	0x10c24 <android::RefBase::incStrong(void const*) const+0x448>
+   1098c: 9e230302     	ucvtf	s2, x24
+   10990: bd4022c0     	ldr	s0, [x22, #0x20]
+   10994: 9e230101     	ucvtf	s1, x8
+   10998: 910042d5     	add	x21, x22, #0x10
+   1099c: 1e220802     	fmul	s2, s0, s2
+   109a0: 1e212040     	fcmp	s2, s1
+   109a4: 54000404     	b.mi	0x10a24 <android::RefBase::incStrong(void const*) const+0x248>
+   109a8: f94002c8     	ldr	x8, [x22]
+   109ac: f8797909     	ldr	x9, [x8, x25, lsl #3]
+   109b0: b5000ca9     	cbnz	x9, 0x10b44 <android::RefBase::incStrong(void const*) const+0x368>
+   109b4: f94002a9     	ldr	x9, [x21]
+   109b8: f9000269     	str	x9, [x19]
+   109bc: f90002b3     	str	x19, [x21]
+   109c0: f8397915     	str	x21, [x8, x25, lsl #3]
+   109c4: f9400268     	ldr	x8, [x19]
+   109c8: b4000188     	cbz	x8, 0x109f8 <android::RefBase::incStrong(void const*) const+0x21c>
+   109cc: f1000709     	subs	x9, x24, #0x1
+   109d0: 540012e3     	b.lo	0x10c2c <android::RefBase::incStrong(void const*) const+0x450>
+   109d4: f9400508     	ldr	x8, [x8, #0x8]
+   109d8: ea18013f     	tst	x9, x24
+   109dc: 54000c60     	b.eq	0x10b68 <android::RefBase::incStrong(void const*) const+0x38c>
+   109e0: eb18011f     	cmp	x8, x24
+   109e4: 54000063     	b.lo	0x109f0 <android::RefBase::incStrong(void const*) const+0x214>
+   109e8: 9ad80909     	udiv	x9, x8, x24
+   109ec: 9b18a128     	msub	x8, x9, x24, x8
+   109f0: f94002c9     	ldr	x9, [x22]
+   109f4: f8287933     	str	x19, [x9, x8, lsl #3]
+   109f8: f9400ec8     	ldr	x8, [x22, #0x18]
+   109fc: b1000508     	adds	x8, x8, #0x1
+   10a00: 54001142     	b.hs	0x10c28 <android::RefBase::incStrong(void const*) const+0x44c>
+   10a04: f9000ec8     	str	x8, [x22, #0x18]
+   10a08: a9444ff4     	ldp	x20, x19, [sp, #0x40]
+   10a0c: f9400bf9     	ldr	x25, [sp, #0x10]
+   10a10: a94357f6     	ldp	x22, x21, [sp, #0x30]
+   10a14: a9425ff8     	ldp	x24, x23, [sp, #0x20]
+   10a18: a8c57bfd     	ldp	x29, x30, [sp], #0x50
+   10a1c: d50323bf     	autiasp
+   10a20: d65f03c0     	ret
+   10a24: b7f81078     	tbnz	x24, #0x3f, 0x10c30 <android::RefBase::incStrong(void const*) const+0x454>
+   10a28: f1000f1f     	cmp	x24, #0x3
+   10a2c: 54000e82     	b.hs	0x10bfc <android::RefBase::incStrong(void const*) const+0x420>
+   10a30: 52800028     	mov	w8, #0x1                // =1
+   10a34: 1e201820     	fdiv	s0, s1, s0
+   10a38: aa180508     	orr	x8, x8, x24, lsl #1
+   10a3c: 9e290009     	fcvtpu	x9, s0
+   10a40: eb09011f     	cmp	x8, x9
+   10a44: 9a898114     	csel	x20, x8, x9, hi
+   10a48: f1000688     	subs	x8, x20, #0x1
+   10a4c: 54000921     	b.ne	0x10b70 <android::RefBase::incStrong(void const*) const+0x394>
+   10a50: 52800054     	mov	w20, #0x2               // =2
+   10a54: f94006d8     	ldr	x24, [x22, #0x8]
+   10a58: eb18029f     	cmp	x20, x24
+   10a5c: 54000ec9     	b.ls	0x10c34 <android::RefBase::incStrong(void const*) const+0x458>
+   10a60: d37dfe88     	lsr	x8, x20, #61
+   10a64: b5000808     	cbnz	x8, 0x10b64 <android::RefBase::incStrong(void const*) const+0x388>
+   10a68: d37df280     	lsl	x0, x20, #3
+   10a6c: 94003bcd     	bl	0x1f9a0 <_Znwm@plt>
+   10a70: 2a1f03f8     	mov	w24, wzr
+   10a74: f94002c8     	ldr	x8, [x22]
+   10a78: f90002c0     	str	x0, [x22]
+   10a7c: b5000b28     	cbnz	x8, 0x10be0 <android::RefBase::incStrong(void const*) const+0x404>
+   10a80: f90006d4     	str	x20, [x22, #0x8]
+   10a84: 37000998     	tbnz	w24, #0x0, 0x10bb4 <android::RefBase::incStrong(void const*) const+0x3d8>
+   10a88: f94002c9     	ldr	x9, [x22]
+   10a8c: f1000688     	subs	x8, x20, #0x1
+   10a90: f900013f     	str	xzr, [x9]
+   10a94: 540001e0     	b.eq	0x10ad0 <android::RefBase::incStrong(void const*) const+0x2f4>
+   10a98: f94002c9     	ldr	x9, [x22]
+   10a9c: f1000a9f     	cmp	x20, #0x2
+   10aa0: f900053f     	str	xzr, [x9, #0x8]
+   10aa4: 54000160     	b.eq	0x10ad0 <android::RefBase::incStrong(void const*) const+0x2f4>
+   10aa8: f94002c9     	ldr	x9, [x22]
+   10aac: f1000e9f     	cmp	x20, #0x3
+   10ab0: f900093f     	str	xzr, [x9, #0x10]
+   10ab4: 540000e0     	b.eq	0x10ad0 <android::RefBase::incStrong(void const*) const+0x2f4>
+   10ab8: 52800069     	mov	w9, #0x3                // =3
+   10abc: f94002ca     	ldr	x10, [x22]
+   10ac0: f829795f     	str	xzr, [x10, x9, lsl #3]
+   10ac4: 91000529     	add	x9, x9, #0x1
+   10ac8: eb09029f     	cmp	x20, x9
+   10acc: 54ffff81     	b.ne	0x10abc <android::RefBase::incStrong(void const*) const+0x2e0>
+   10ad0: f94002a9     	ldr	x9, [x21]
+   10ad4: b4000709     	cbz	x9, 0x10bb4 <android::RefBase::incStrong(void const*) const+0x3d8>
+   10ad8: f940052a     	ldr	x10, [x9, #0x8]
+   10adc: ea08029f     	tst	x20, x8
+   10ae0: 54000d40     	b.eq	0x10c88 <android::RefBase::incStrong(void const*) const+0x4ac>
+   10ae4: eb14015f     	cmp	x10, x20
+   10ae8: 54000063     	b.lo	0x10af4 <android::RefBase::incStrong(void const*) const+0x318>
+   10aec: 9ad4094b     	udiv	x11, x10, x20
+   10af0: 9b14a96a     	msub	x10, x11, x20, x10
+   10af4: f94002cb     	ldr	x11, [x22]
+   10af8: f82a7975     	str	x21, [x11, x10, lsl #3]
+   10afc: f940012b     	ldr	x11, [x9]
+   10b00: b40005ab     	cbz	x11, 0x10bb4 <android::RefBase::incStrong(void const*) const+0x3d8>
+   10b04: f940056c     	ldr	x12, [x11, #0x8]
+   10b08: ea08029f     	tst	x20, x8
+   10b0c: 54000c20     	b.eq	0x10c90 <android::RefBase::incStrong(void const*) const+0x4b4>
+   10b10: eb14019f     	cmp	x12, x20
+   10b14: 54000063     	b.lo	0x10b20 <android::RefBase::incStrong(void const*) const+0x344>
+   10b18: 9ad4098d     	udiv	x13, x12, x20
+   10b1c: 9b14b1ac     	msub	x12, x13, x20, x12
+   10b20: eb0a019f     	cmp	x12, x10
+   10b24: 540007a0     	b.eq	0x10c18 <android::RefBase::incStrong(void const*) const+0x43c>
+   10b28: f94002cd     	ldr	x13, [x22]
+   10b2c: f86c79ae     	ldr	x14, [x13, x12, lsl #3]
+   10b30: b50002ce     	cbnz	x14, 0x10b88 <android::RefBase::incStrong(void const*) const+0x3ac>
+   10b34: f82c79a9     	str	x9, [x13, x12, lsl #3]
+   10b38: aa0b03e9     	mov	x9, x11
+   10b3c: aa0c03ea     	mov	x10, x12
+   10b40: 1400001b     	b	0x10bac <android::RefBase::incStrong(void const*) const+0x3d0>
+   10b44: f9400128     	ldr	x8, [x9]
+   10b48: f9000268     	str	x8, [x19]
+   10b4c: f9000133     	str	x19, [x9]
+   10b50: 17ffffaa     	b	0x109f8 <android::RefBase::incStrong(void const*) const+0x21c>
+   10b54: aa1f03f9     	mov	x25, xzr
+   10b58: 17ffff77     	b	0x10934 <android::RefBase::incStrong(void const*) const+0x158>
+   10b5c: 8a170119     	and	x25, x8, x23
+   10b60: 17ffff72     	b	0x10928 <android::RefBase::incStrong(void const*) const+0x14c>
+   10b64: 9400008c     	bl	0x10d94 <android::RefBase::incStrong(void const*) const+0x5b8>
+   10b68: 8a090108     	and	x8, x8, x9
+   10b6c: 17ffffa1     	b	0x109f0 <android::RefBase::incStrong(void const*) const+0x214>
+   10b70: ea08029f     	tst	x20, x8
+   10b74: 54fff700     	b.eq	0x10a54 <android::RefBase::incStrong(void const*) const+0x278>
+   10b78: aa1403e0     	mov	x0, x20
+   10b7c: 94003cc7     	bl	0x1fe98 <_ZNSt3__112__next_primeEm@plt>
+   10b80: aa0003f4     	mov	x20, x0
+   10b84: 17ffffb4     	b	0x10a54 <android::RefBase::incStrong(void const*) const+0x278>
+   10b88: f940016d     	ldr	x13, [x11]
+   10b8c: f900012d     	str	x13, [x9]
+   10b90: f94002cd     	ldr	x13, [x22]
+   10b94: f86c79ad     	ldr	x13, [x13, x12, lsl #3]
+   10b98: f94001ad     	ldr	x13, [x13]
+   10b9c: f900016d     	str	x13, [x11]
+   10ba0: f94002cd     	ldr	x13, [x22]
+   10ba4: f86c79ac     	ldr	x12, [x13, x12, lsl #3]
+   10ba8: f900018b     	str	x11, [x12]
+   10bac: f940012b     	ldr	x11, [x9]
+   10bb0: b50008eb     	cbnz	x11, 0x10ccc <android::RefBase::incStrong(void const*) const+0x4f0>
+   10bb4: f94006d8     	ldr	x24, [x22, #0x8]
+   10bb8: f1000708     	subs	x8, x24, #0x1
+   10bbc: 54000643     	b.lo	0x10c84 <android::RefBase::incStrong(void const*) const+0x4a8>
+   10bc0: ea18011f     	tst	x8, x24
+   10bc4: 54000061     	b.ne	0x10bd0 <android::RefBase::incStrong(void const*) const+0x3f4>
+   10bc8: 8a170119     	and	x25, x8, x23
+   10bcc: 17ffff77     	b	0x109a8 <android::RefBase::incStrong(void const*) const+0x1cc>
+   10bd0: eb1802ff     	cmp	x23, x24
+   10bd4: 540001c2     	b.hs	0x10c0c <android::RefBase::incStrong(void const*) const+0x430>
+   10bd8: aa1703f9     	mov	x25, x23
+   10bdc: 17ffff73     	b	0x109a8 <android::RefBase::incStrong(void const*) const+0x1cc>
+   10be0: f94006c9     	ldr	x9, [x22, #0x8]
+   10be4: d37dfd2a     	lsr	x10, x9, #61
+   10be8: b50001ca     	cbnz	x10, 0x10c20 <android::RefBase::incStrong(void const*) const+0x444>
+   10bec: d37df121     	lsl	x1, x9, #3
+   10bf0: aa0803e0     	mov	x0, x8
+   10bf4: 94003b83     	bl	0x1fa00 <_ZdlPvm@plt>
+   10bf8: 17ffffa2     	b	0x10a80 <android::RefBase::incStrong(void const*) const+0x2a4>
+   10bfc: d1000708     	sub	x8, x24, #0x1
+   10c00: ea08031f     	tst	x24, x8
+   10c04: 1a9f07e8     	cset	w8, ne
+   10c08: 17ffff8b     	b	0x10a34 <android::RefBase::incStrong(void const*) const+0x258>
+   10c0c: 9ad80ae8     	udiv	x8, x23, x24
+   10c10: 9b18dd19     	msub	x25, x8, x24, x23
+   10c14: 17ffff65     	b	0x109a8 <android::RefBase::incStrong(void const*) const+0x1cc>
+   10c18: aa0b03e9     	mov	x9, x11
+   10c1c: 17ffffe4     	b	0x10bac <android::RefBase::incStrong(void const*) const+0x3d0>
+   10c20: 9400017c     	bl	0x11210 <android::String8::String8(char const*, unsigned long)+0x1b8>
+   10c24: 940001aa     	bl	0x112cc <systemTime+0x88>
+   10c28: 940001a9     	bl	0x112cc <systemTime+0x88>
+   10c2c: 94001e6a     	bl	0x185d4 <android::Thread::_threadLoop(void*)+0xb48>
+   10c30: 94000178     	bl	0x11210 <android::String8::String8(char const*, unsigned long)+0x1b8>
+   10c34: 54fffc02     	b.hs	0x10bb4 <android::RefBase::incStrong(void const*) const+0x3d8>
+   10c38: f9400ec8     	ldr	x8, [x22, #0x18]
+   10c3c: bd4022c1     	ldr	s1, [x22, #0x20]
+   10c40: f1000f1f     	cmp	x24, #0x3
+   10c44: 9e230100     	ucvtf	s0, x8
+   10c48: 1e211800     	fdiv	s0, s0, s1
+   10c4c: 9e290000     	fcvtpu	x0, s0
+   10c50: 54000083     	b.lo	0x10c60 <android::RefBase::incStrong(void const*) const+0x484>
+   10c54: d1000708     	sub	x8, x24, #0x1
+   10c58: 8a080308     	and	x8, x24, x8
+   10c5c: b40001e8     	cbz	x8, 0x10c98 <android::RefBase::incStrong(void const*) const+0x4bc>
+   10c60: 94003c8e     	bl	0x1fe98 <_ZNSt3__112__next_primeEm@plt>
+   10c64: eb00029f     	cmp	x20, x0
+   10c68: 9a808294     	csel	x20, x20, x0, hi
+   10c6c: eb18029f     	cmp	x20, x24
+   10c70: 54fffa22     	b.hs	0x10bb4 <android::RefBase::incStrong(void const*) const+0x3d8>
+   10c74: b5ffef74     	cbnz	x20, 0x10a60 <android::RefBase::incStrong(void const*) const+0x284>
+   10c78: aa1f03e0     	mov	x0, xzr
+   10c7c: 52800038     	mov	w24, #0x1               // =1
+   10c80: 17ffff7d     	b	0x10a74 <android::RefBase::incStrong(void const*) const+0x298>
+   10c84: 94001e54     	bl	0x185d4 <android::Thread::_threadLoop(void*)+0xb48>
+   10c88: 8a08014a     	and	x10, x10, x8
+   10c8c: 17ffff9a     	b	0x10af4 <android::RefBase::incStrong(void const*) const+0x318>
+   10c90: 8a08018c     	and	x12, x12, x8
+   10c94: 17ffffa3     	b	0x10b20 <android::RefBase::incStrong(void const*) const+0x344>
+   10c98: f100081f     	cmp	x0, #0x2
+   10c9c: 54fffe43     	b.lo	0x10c64 <android::RefBase::incStrong(void const*) const+0x488>
+   10ca0: d1000408     	sub	x8, x0, #0x1
+   10ca4: dac01108     	clz	x8, x8
+   10ca8: b40004e8     	cbz	x8, 0x10d44 <android::RefBase::incStrong(void const*) const+0x568>
+   10cac: cb0803e8     	neg	x8, x8
+   10cb0: 52800029     	mov	w9, #0x1                // =1
+   10cb4: 9ac82120     	lsl	x0, x9, x8
+   10cb8: 17ffffeb     	b	0x10c64 <android::RefBase::incStrong(void const*) const+0x488>
+   10cbc: aa0a03ec     	mov	x12, x10
+   10cc0: 1400001c     	b	0x10d30 <android::RefBase::incStrong(void const*) const+0x554>
+   10cc4: 8a08018c     	and	x12, x12, x8
+   10cc8: 14000008     	b	0x10ce8 <android::RefBase::incStrong(void const*) const+0x50c>
+   10ccc: f940056c     	ldr	x12, [x11, #0x8]
+   10cd0: ea08029f     	tst	x20, x8
+   10cd4: 54ffff80     	b.eq	0x10cc4 <android::RefBase::incStrong(void const*) const+0x4e8>
+   10cd8: eb14019f     	cmp	x12, x20
+   10cdc: 54000063     	b.lo	0x10ce8 <android::RefBase::incStrong(void const*) const+0x50c>
+   10ce0: 9ad4098d     	udiv	x13, x12, x20
+   10ce4: 9b14b1ac     	msub	x12, x13, x20, x12
+   10ce8: eb0a019f     	cmp	x12, x10
+   10cec: 54fffe80     	b.eq	0x10cbc <android::RefBase::incStrong(void const*) const+0x4e0>
+   10cf0: f94002cd     	ldr	x13, [x22]
+   10cf4: f86c79ae     	ldr	x14, [x13, x12, lsl #3]
+   10cf8: b500006e     	cbnz	x14, 0x10d04 <android::RefBase::incStrong(void const*) const+0x528>
+   10cfc: f82c79a9     	str	x9, [x13, x12, lsl #3]
+   10d00: 1400000c     	b	0x10d30 <android::RefBase::incStrong(void const*) const+0x554>
+   10d04: f940016d     	ldr	x13, [x11]
+   10d08: f900012d     	str	x13, [x9]
+   10d0c: f94002cd     	ldr	x13, [x22]
+   10d10: f86c79ad     	ldr	x13, [x13, x12, lsl #3]
+   10d14: f94001ad     	ldr	x13, [x13]
+   10d18: f900016d     	str	x13, [x11]
+   10d1c: f94002cd     	ldr	x13, [x22]
+   10d20: f86c79ad     	ldr	x13, [x13, x12, lsl #3]
+   10d24: aa0a03ec     	mov	x12, x10
+   10d28: f90001ab     	str	x11, [x13]
+   10d2c: aa0903eb     	mov	x11, x9
+   10d30: aa0b03e9     	mov	x9, x11
+   10d34: f940016b     	ldr	x11, [x11]
+   10d38: aa0c03ea     	mov	x10, x12
+   10d3c: b5fffc8b     	cbnz	x11, 0x10ccc <android::RefBase::incStrong(void const*) const+0x4f0>
+   10d40: 17ffff9d     	b	0x10bb4 <android::RefBase::incStrong(void const*) const+0x3d8>
+   10d44: 94001e4b     	bl	0x18670 <android::Thread::_threadLoop(void*)+0xbe4>
+   10d48: 8a08014a     	and	x10, x10, x8
+   10d4c: eb19015f     	cmp	x10, x25
+   10d50: 54ffdf21     	b.ne	0x10934 <android::RefBase::incStrong(void const*) const+0x158>
+   10d54: f9400129     	ldr	x9, [x9]
+   10d58: b4ffdee9     	cbz	x9, 0x10934 <android::RefBase::incStrong(void const*) const+0x158>
+   10d5c: f940052a     	ldr	x10, [x9, #0x8]
+   10d60: eb17015f     	cmp	x10, x23
+   10d64: 54000100     	b.eq	0x10d84 <android::RefBase::incStrong(void const*) const+0x5a8>
+   10d68: ea08031f     	tst	x24, x8
+   10d6c: 54fffee0     	b.eq	0x10d48 <android::RefBase::incStrong(void const*) const+0x56c>
+   10d70: eb18015f     	cmp	x10, x24
+   10d74: 54fffec3     	b.lo	0x10d4c <android::RefBase::incStrong(void const*) const+0x570>
+   10d78: 9ad8094b     	udiv	x11, x10, x24
+   10d7c: 9b18a96a     	msub	x10, x11, x24, x10
+   10d80: 17fffff3     	b	0x10d4c <android::RefBase::incStrong(void const*) const+0x570>
+   10d84: f940092a     	ldr	x10, [x9, #0x10]
+   10d88: eb17015f     	cmp	x10, x23
+   10d8c: 54fffe41     	b.ne	0x10d54 <android::RefBase::incStrong(void const*) const+0x578>
+   10d90: 17ffff1e     	b	0x10a08 <android::RefBase::incStrong(void const*) const+0x22c>
+   10d94: d503233f     	paciasp
+   10d98: a9bf7bfd     	stp	x29, x30, [sp, #-0x10]!
+   10d9c: 910003fd     	mov	x29, sp
+   10da0: b0ffffc0     	adrp	x0, 0x9000
+   10da4: 9113b800     	add	x0, x0, #0x4ee
+   10da8: 94003c1e     	bl	0x1fe20 <_ZNSt3__122__libcpp_verbose_abortEPKcz@plt>
+   10dac: d503233f     	paciasp
+   10db0: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   10db4: f9000bf3     	str	x19, [sp, #0x10]
+   10db8: 910003fd     	mov	x29, sp
+   10dbc: b201f3e8     	mov	x8, #-0x5555555555555556 // =-6148914691236517206
+   10dc0: f2e15548     	movk	x8, #0xaaa, lsl #48
+   10dc4: eb08001f     	cmp	x0, x8
+   10dc8: 54000049     	b.ls	0x10dd0 <android::RefBase::incStrong(void const*) const+0x5f4>
+   10dcc: 97fffff2     	bl	0x10d94 <android::RefBase::incStrong(void const*) const+0x5b8>
+   10dd0: 8b000408     	add	x8, x0, x0, lsl #1
+   10dd4: aa0003f3     	mov	x19, x0
+   10dd8: d37df108     	lsl	x8, x8, #3
+   10ddc: aa0803e0     	mov	x0, x8
+   10de0: 94003af0     	bl	0x1f9a0 <_Znwm@plt>
+   10de4: aa1303e1     	mov	x1, x19
+   10de8: f9400bf3     	ldr	x19, [sp, #0x10]
+   10dec: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   10df0: d50323bf     	autiasp
+   10df4: d65f03c0     	ret
+
+0000000000010df8 <android::Looper::sendMessage(android::sp<android::MessageHandler> const&, android::Message const&)>:
+   10df8: d503233f     	paciasp
+   10dfc: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+   10e00: f9000bf5     	str	x21, [sp, #0x10]
+   10e04: a9024ff4     	stp	x20, x19, [sp, #0x20]
+   10e08: 910003fd     	mov	x29, sp
+   10e0c: aa0003f5     	mov	x21, x0
+   10e10: 52800020     	mov	w0, #0x1                // =1
+   10e14: aa0203f3     	mov	x19, x2
+   10e18: aa0103f4     	mov	x20, x1
+   10e1c: 9400010a     	bl	0x11244 <systemTime>
+   10e20: aa0003e1     	mov	x1, x0
+   10e24: aa1503e0     	mov	x0, x21
+   10e28: aa1403e2     	mov	x2, x20
+   10e2c: aa1303e3     	mov	x3, x19
+   10e30: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+   10e34: f9400bf5     	ldr	x21, [sp, #0x10]
+   10e38: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+   10e3c: d50323bf     	autiasp
+   10e40: 17fffd2e     	b	0x102f8 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)>
+
+0000000000010e44 <android::String8::String8()>:
+   10e44: d503233f     	paciasp
+   10e48: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   10e4c: f9000bf3     	str	x19, [sp, #0x10]
+   10e50: 910003fd     	mov	x29, sp
+   10e54: aa0003f3     	mov	x19, x0
+   10e58: 940000ca     	bl	0x11180 <android::String8::String8(char const*, unsigned long)+0x128>
+   10e5c: f9000260     	str	x0, [x19]
+   10e60: f9400bf3     	ldr	x19, [sp, #0x10]
+   10e64: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   10e68: d50323bf     	autiasp
+   10e6c: d65f03c0     	ret
+
+0000000000010e70 <android::String8::String8(char16_t const*)>:
+   10e70: d503233f     	paciasp
+   10e74: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   10e78: a9014ff4     	stp	x20, x19, [sp, #0x10]
+   10e7c: 910003fd     	mov	x29, sp
+   10e80: aa0003f4     	mov	x20, x0
+   10e84: aa0103e0     	mov	x0, x1
+   10e88: aa0103f3     	mov	x19, x1
+   10e8c: 94000009     	bl	0x10eb0 <strlen16>
+   10e90: aa0003e1     	mov	x1, x0
+--
+   13b5c: f85e8129     	ldur	x9, [x9, #-0x18]
+   13b60: 8b090100     	add	x0, x8, x9
+   13b64: 97fff148     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   13b68: aa1403e0     	mov	x0, x20
+   13b6c: 17fffff5     	b	0x13b40 <android::SortedVectorImpl::add(void const*)+0x808>
+   13b70: 97fff489     	bl	0x10d94 <android::RefBase::incStrong(void const*) const+0x5b8>
+   13b74: 97fff5d6     	bl	0x112cc <systemTime+0x88>
+   13b78: 940020ce     	bl	0x1beb0 <virtual thunk to android::LooperCallback::~LooperCallback()+0xdc>
+   13b7c: cb010108     	sub	x8, x8, x1
+   13b80: b201f3ea     	mov	x10, #-0x5555555555555556 // =-6148914691236517206
+   13b84: 9344fd09     	asr	x9, x8, #4
+   13b88: f295556a     	movk	x10, #0xaaab
+   13b8c: 9b0a7d29     	mul	x9, x9, x10
+   13b90: 5280060a     	mov	w10, #0x30              // =48
+   13b94: 9bca7d29     	umulh	x9, x9, x10
+   13b98: eb0903ff     	cmp	xzr, x9
+   13b9c: 54000601     	b.ne	0x13c5c <android::SortedVectorImpl::add(void const*)+0x924>
+   13ba0: aa0003f3     	mov	x19, x0
+   13ba4: aa0103e0     	mov	x0, x1
+   13ba8: aa0803e1     	mov	x1, x8
+   13bac: 94002f95     	bl	0x1fa00 <_ZdlPvm@plt>
+   13bb0: aa1303e0     	mov	x0, x19
+   13bb4: 17ffffca     	b	0x13adc <android::SortedVectorImpl::add(void const*)+0x7a4>
+   13bb8: 9344fd4a     	asr	x10, x10, #4
+   13bbc: b200f3eb     	mov	x11, #0x5555555555555555 // =6148914691236517205
+   13bc0: 9b0b7d4a     	mul	x10, x10, x11
+   13bc4: 5280060b     	mov	w11, #0x30              // =48
+   13bc8: 9b0b654a     	madd	x10, x10, x11, x25
+   13bcc: cb1a014a     	sub	x10, x10, x26
+   13bd0: 8b080148     	add	x8, x10, x8
+   13bd4: 91016108     	add	x8, x8, #0x58
+   13bd8: b940092a     	ldr	w10, [x9, #0x8]
+   13bdc: f940012b     	ldr	x11, [x9]
+   13be0: b81e010a     	stur	w10, [x8, #-0x20]
+   13be4: f81d810b     	stur	x11, [x8, #-0x28]
+   13be8: b940192a     	ldr	w10, [x9, #0x18]
+   13bec: f940092b     	ldr	x11, [x9, #0x10]
+   13bf0: b81f010a     	stur	w10, [x8, #-0x10]
+   13bf4: f81e810b     	stur	x11, [x8, #-0x18]
+   13bf8: f940112a     	ldr	x10, [x9, #0x20]
+   13bfc: f81f810a     	stur	x10, [x8, #-0x8]
+   13c00: f900113f     	str	xzr, [x9, #0x20]
+   13c04: f940152a     	ldr	x10, [x9, #0x28]
+   13c08: 9100c129     	add	x9, x9, #0x30
+   13c0c: eb16013f     	cmp	x9, x22
+   13c10: f803050a     	str	x10, [x8], #0x30
+   13c14: 54fffe21     	b.ne	0x13bd8 <android::SortedVectorImpl::add(void const*)+0x8a0>
+   13c18: 17ffffc8     	b	0x13b38 <android::SortedVectorImpl::add(void const*)+0x800>
+   13c1c: 91014314     	add	x20, x24, #0x50
+   13c20: f9400288     	ldr	x8, [x20]
+   13c24: aa0003f8     	mov	x24, x0
+   13c28: b50000e8     	cbnz	x8, 0x13c44 <android::SortedVectorImpl::add(void const*)+0x90c>
+   13c2c: 91004288     	add	x8, x20, #0x10
+   13c30: 9100c294     	add	x20, x20, #0x30
+   13c34: aa1803e0     	mov	x0, x24
+   13c38: eb16011f     	cmp	x8, x22
+   13c3c: 54ffff21     	b.ne	0x13c20 <android::SortedVectorImpl::add(void const*)+0x8e8>
+   13c40: 17ffffc3     	b	0x13b4c <android::SortedVectorImpl::add(void const*)+0x814>
+   13c44: f9400109     	ldr	x9, [x8]
+   13c48: aa1403e1     	mov	x1, x20
+   13c4c: f85e8129     	ldur	x9, [x9, #-0x18]
+--
+   13d24: 9b097d08     	mul	x8, x8, x9
+   13d28: 9a9f1500     	csinc	x0, x8, xzr, ne
+   13d2c: f9401268     	ldr	x8, [x19, #0x20]
+   13d30: d342fc16     	lsr	x22, x0, #2
+   13d34: f90017e8     	str	x8, [sp, #0x28]
+   13d38: 97fff41d     	bl	0x10dac <android::RefBase::incStrong(void const*) const+0x5d0>
+   13d3c: 52800308     	mov	w8, #0x18               // =24
+   13d40: f940066a     	ldr	x10, [x19, #0x8]
+   13d44: d503201f     	nop
+   13d48: 9b0802c9     	madd	x9, x22, x8, x0
+   13d4c: eb0a028b     	subs	x11, x20, x10
+   13d50: 9b080028     	madd	x8, x1, x8, x0
+   13d54: 54000320     	b.eq	0x13db8 <android::SortedVectorImpl::add(void const*)+0xa80>
+   13d58: 8b0b012b     	add	x11, x9, x11
+   13d5c: aa0903ec     	mov	x12, x9
+   13d60: f940014d     	ldr	x13, [x10]
+   13d64: f900018d     	str	x13, [x12]
+   13d68: f940054d     	ldr	x13, [x10, #0x8]
+   13d6c: f900058d     	str	x13, [x12, #0x8]
+   13d70: b940114d     	ldr	w13, [x10, #0x10]
+   13d74: f900055f     	str	xzr, [x10, #0x8]
+   13d78: 9100614a     	add	x10, x10, #0x18
+   13d7c: b900118d     	str	w13, [x12, #0x10]
+   13d80: 9100618c     	add	x12, x12, #0x18
+   13d84: eb0b019f     	cmp	x12, x11
+   13d88: 54fffec1     	b.ne	0x13d60 <android::SortedVectorImpl::add(void const*)+0xa28>
+   13d8c: f940066a     	ldr	x10, [x19, #0x8]
+   13d90: f940026c     	ldr	x12, [x19]
+   13d94: 3dc00660     	ldr	q0, [x19, #0x10]
+   13d98: a9002660     	stp	x0, x9, [x19]
+   13d9c: 910023e0     	add	x0, sp, #0x8
+   13da0: a901226b     	stp	x11, x8, [x19, #0x10]
+   13da4: a900abec     	stp	x12, x10, [sp, #0x8]
+   13da8: 3c8183e0     	stur	q0, [sp, #0x18]
+   13dac: 97fff028     	bl	0xfe4c <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)+0x8b0>
+   13db0: aa1503e1     	mov	x1, x21
+   13db4: 17ffffca     	b	0x13cdc <android::SortedVectorImpl::add(void const*)+0x9a4>
+   13db8: aa0903eb     	mov	x11, x9
+   13dbc: 17fffff5     	b	0x13d90 <android::SortedVectorImpl::add(void const*)+0xa58>
+   13dc0: 97fff514     	bl	0x11210 <android::String8::String8(char const*, unsigned long)+0x1b8>
+   13dc4: d503233f     	paciasp
+   13dc8: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   13dcc: a9014ff4     	stp	x20, x19, [sp, #0x10]
+   13dd0: 910003fd     	mov	x29, sp
+   13dd4: f9400028     	ldr	x8, [x1]
+   13dd8: aa0103f3     	mov	x19, x1
+   13ddc: aa0003f4     	mov	x20, x0
+   13de0: f9000008     	str	x8, [x0]
+   13de4: f9400428     	ldr	x8, [x1, #0x8]
+   13de8: aa0003e1     	mov	x1, x0
+   13dec: f8008c28     	str	x8, [x1, #0x8]!
+   13df0: b40000a8     	cbz	x8, 0x13e04 <android::SortedVectorImpl::add(void const*)+0xacc>
+   13df4: f9400109     	ldr	x9, [x8]
+   13df8: f85e8129     	ldur	x9, [x9, #-0x18]
+   13dfc: 8b090100     	add	x0, x8, x9
+   13e00: 97fff277     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   13e04: b9401268     	ldr	w8, [x19, #0x10]
+   13e08: b9001288     	str	w8, [x20, #0x10]
+   13e0c: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+   13e10: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   13e14: d50323bf     	autiasp
+   13e18: d65f03c0     	ret
+
+0000000000013e1c <android::VectorImpl::appendVector(android::VectorImpl const&)>:
+   13e1c: d503233f     	paciasp
+   13e20: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+   13e24: a90157f6     	stp	x22, x21, [sp, #0x10]
+   13e28: a9024ff4     	stp	x20, x19, [sp, #0x20]
+   13e2c: 910003fd     	mov	x29, sp
+   13e30: a940d835     	ldp	x21, x22, [x1, #0x8]
+   13e34: aa0003f4     	mov	x20, x0
+   13e38: f9400813     	ldr	x19, [x0, #0x10]
+   13e3c: aa1303e1     	mov	x1, x19
+   13e40: aa1603e2     	mov	x2, x22
+   13e44: 97fff893     	bl	0x12090 <android::VectorImpl::_grow(unsigned long, unsigned long)>
+   13e48: b5000100     	cbnz	x0, 0x13e68 <android::VectorImpl::appendVector(android::VectorImpl const&)+0x4c>
+   13e4c: 92800173     	mov	x19, #-0xc              // =-12
+   13e50: aa1303e0     	mov	x0, x19
+   13e54: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+   13e58: a94157f6     	ldp	x22, x21, [sp, #0x10]
+   13e5c: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+   13e60: d50323bf     	autiasp
+   13e64: d65f03c0     	ret
+   13e68: aa0003e1     	mov	x1, x0
+   13e6c: aa1403e0     	mov	x0, x20
+   13e70: aa1503e2     	mov	x2, x21
+   13e74: aa1603e3     	mov	x3, x22
+   13e78: 97fffa31     	bl	0x1273c <android::VectorImpl::editItemLocation(unsigned long)+0x118>
+   13e7c: 17fffff5     	b	0x13e50 <android::VectorImpl::appendVector(android::VectorImpl const&)+0x34>
+
+0000000000013e80 <android::Looper::Looper(bool)>:
+   13e80: d503233f     	paciasp
+   13e84: d10103ff     	sub	sp, sp, #0x40
+   13e88: a9017bfd     	stp	x29, x30, [sp, #0x10]
+   13e8c: a90257f6     	stp	x22, x21, [sp, #0x20]
+   13e90: a9034ff4     	stp	x20, x19, [sp, #0x30]
+   13e94: 910043fd     	add	x29, sp, #0x10
+   13e98: aa0003f3     	mov	x19, x0
+   13e9c: 52800300     	mov	w0, #0x18               // =24
+   13ea0: 2a0103f4     	mov	w20, w1
+   13ea4: 94002ebf     	bl	0x1f9a0 <_Znwm@plt>
+   13ea8: b0ffffa8     	adrp	x8, 0x8000
+   13eac: aa1303f5     	mov	x21, x19
+   13eb0: 90ffffa9     	adrp	x9, 0x7000
+   13eb4: fd407900     	ldr	d0, [x8, #0xf0]
+   13eb8: d0000068     	adrp	x8, 0x21000
+   13ebc: 910ce108     	add	x8, x8, #0x338
+   13ec0: a9000268     	stp	x8, x0, [x19]
+   13ec4: 12800008     	mov	w8, #-0x1               // =-1
+   13ec8: 3dc3b921     	ldr	q1, [x9, #0xee0]
+   13ecc: fd000000     	str	d0, [x0]
+--
+   1478c: b40000c8     	cbz	x8, 0x147a4 <android::Looper::pollAll(int, int*, int*, void**)+0x36c>
+   14790: f9400109     	ldr	x9, [x8]
+   14794: 91008301     	add	x1, x24, #0x20
+   14798: f85e8129     	ldur	x9, [x9, #-0x18]
+   1479c: 8b090100     	add	x0, x8, x9
+   147a0: 97fff00f     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   147a4: a94d26c8     	ldp	x8, x9, [x22, #0xd0]
+   147a8: f9401a6a     	ldr	x10, [x19, #0x30]
+   147ac: f90033ea     	str	x10, [sp, #0x60]
+   147b0: eb09011f     	cmp	x8, x9
+   147b4: 54000c62     	b.hs	0x14940 <android::Looper::pollAll(int, int*, int*, void**)+0x508>
+   147b8: b94043e9     	ldr	w9, [sp, #0x40]
+   147bc: f9401fea     	ldr	x10, [sp, #0x38]
+   147c0: b9000909     	str	w9, [x8, #0x8]
+   147c4: f900010a     	str	x10, [x8]
+   147c8: b8418309     	ldur	w9, [x24, #0x18]
+   147cc: f841030a     	ldur	x10, [x24, #0x10]
+   147d0: b9001909     	str	w9, [x8, #0x18]
+   147d4: f900090a     	str	x10, [x8, #0x10]
+   147d8: 9100c10a     	add	x10, x8, #0x30
+   147dc: f9402fe9     	ldr	x9, [sp, #0x58]
+   147e0: f9001109     	str	x9, [x8, #0x20]
+   147e4: f94033e9     	ldr	x9, [sp, #0x60]
+   147e8: f9002fff     	str	xzr, [sp, #0x58]
+   147ec: f9001509     	str	x9, [x8, #0x28]
+   147f0: f9006aca     	str	x10, [x22, #0xd0]
+   147f4: 9100077b     	add	x27, x27, #0x1
+   147f8: eb1a037f     	cmp	x27, x26
+   147fc: 54000b80     	b.eq	0x1496c <android::Looper::pollAll(int, int*, int*, void**)+0x534>
+   14800: 17ffffbb     	b	0x146ec <android::Looper::pollAll(int, int*, int*, void**)+0x2b4>
+   14804: 8a04012a     	and	x10, x9, x4
+   14808: 17ffffcb     	b	0x14734 <android::Looper::pollAll(int, int*, int*, void**)+0x2fc>
+   1480c: f94013e8     	ldr	x8, [sp, #0x20]
+   14810: b900011f     	str	wzr, [x8]
+   14814: 17ffff84     	b	0x14624 <android::Looper::pollAll(int, int*, int*, void**)+0x1ec>
+   14818: f94017e8     	ldr	x8, [sp, #0x28]
+   1481c: f900011f     	str	xzr, [x8]
+   14820: 17ffff83     	b	0x1462c <android::Looper::pollAll(int, int*, int*, void**)+0x1f4>
+   14824: f9400fe8     	ldr	x8, [sp, #0x18]
+   14828: b900011f     	str	wzr, [x8]
+   1482c: 17ffff7c     	b	0x1461c <android::Looper::pollAll(int, int*, int*, void**)+0x1e4>
+   14830: 1280005b     	mov	w27, #-0x3              // =-3
+   14834: 1400004f     	b	0x14970 <android::Looper::pollAll(int, int*, int*, void**)+0x538>
+   14838: 36001e83     	tbz	w3, #0x0, 0x14c08 <android::Looper::pollAll(int, int*, int*, void**)+0x7d0>
+   1483c: aa1603e0     	mov	x0, x22
+   14840: 94001bdc     	bl	0x1b7b0 <android::Looper::awoken()>
+   14844: 17ffffec     	b	0x147f4 <android::Looper::pollAll(int, int*, int*, void**)+0x3bc>
+   14848: 9101a3e1     	add	x1, sp, #0x68
+   1484c: 52800020     	mov	w0, #0x1                // =1
+   14850: a906ffff     	stp	xzr, xzr, [sp, #0x68]
+   14854: 94002c71     	bl	0x1fa18 <clock_gettime@plt>
+   14858: f94037e9     	ldr	x9, [sp, #0x68]
+   1485c: 5299400a     	mov	w10, #0xca00            // =51712
+   14860: 72a7734a     	movk	w10, #0x3b9a, lsl #16
+   14864: 9b0a7d28     	mul	x8, x9, x10
+   14868: 9b4a7d29     	smulh	x9, x9, x10
+   1486c: eb88fd3f     	cmp	x9, x8, asr #63
+   14870: 54001ae1     	b.ne	0x14bcc <android::Looper::pollAll(int, int*, int*, void**)+0x794>
+   14874: f9403be9     	ldr	x9, [sp, #0x70]
+   14878: ab090108     	adds	x8, x8, x9
+   1487c: 54001aa6     	b.vs	0x14bd0 <android::Looper::pollAll(int, int*, int*, void**)+0x798>
+--
+   149fc: b40000e8     	cbz	x8, 0x14a18 <android::Looper::pollAll(int, int*, int*, void**)+0x5e0>
+   14a00: f9400109     	ldr	x9, [x8]
+   14a04: 9100e3e1     	add	x1, sp, #0x38
+   14a08: f85e8129     	ldur	x9, [x9, #-0x18]
+   14a0c: 8b090100     	add	x0, x8, x9
+   14a10: 97ffef73     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   14a14: f94022d3     	ldr	x19, [x22, #0x40]
+   14a18: f94026d4     	ldr	x20, [x22, #0x48]
+   14a1c: b94012a8     	ldr	w8, [x21, #0x10]
+   14a20: 91006275     	add	x21, x19, #0x18
+   14a24: eb1402bf     	cmp	x21, x20
+   14a28: b90037e8     	str	w8, [sp, #0x34]
+   14a2c: 54000d41     	b.ne	0x14bd4 <android::Looper::pollAll(int, int*, int*, void**)+0x79c>
+   14a30: eb14027f     	cmp	x19, x20
+   14a34: 540001a0     	b.eq	0x14a68 <android::Looper::pollAll(int, int*, int*, void**)+0x630>
+   14a38: d100429a     	sub	x26, x20, #0x10
+   14a3c: f9400348     	ldr	x8, [x26]
+   14a40: b40000c8     	cbz	x8, 0x14a58 <android::Looper::pollAll(int, int*, int*, void**)+0x620>
+   14a44: f9400109     	ldr	x9, [x8]
+   14a48: aa1a03e1     	mov	x1, x26
+   14a4c: f85e8129     	ldur	x9, [x9, #-0x18]
+   14a50: 8b090100     	add	x0, x8, x9
+   14a54: 97ffed8c     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   14a58: d1002348     	sub	x8, x26, #0x8
+   14a5c: d100635a     	sub	x26, x26, #0x18
+   14a60: eb13011f     	cmp	x8, x19
+   14a64: 54fffec1     	b.ne	0x14a3c <android::Looper::pollAll(int, int*, int*, void**)+0x604>
+   14a68: 52800028     	mov	w8, #0x1                // =1
+   14a6c: 910062c0     	add	x0, x22, #0x18
+   14a70: f90026d3     	str	x19, [x22, #0x48]
+   14a74: 390162c8     	strb	w8, [x22, #0x58]
+   14a78: 94002ce4     	bl	0x1fe08 <_ZNSt3__15mutex6unlockEv@plt>
+   14a7c: f9401fe0     	ldr	x0, [sp, #0x38]
+   14a80: 9100d3e1     	add	x1, sp, #0x34
+   14a84: f9400008     	ldr	x8, [x0]
+   14a88: f9400908     	ldr	x8, [x8, #0x10]
+   14a8c: d63f0100     	blr	x8
+   14a90: f9401fe8     	ldr	x8, [sp, #0x38]
+   14a94: b40000c8     	cbz	x8, 0x14aac <android::Looper::pollAll(int, int*, int*, void**)+0x674>
+   14a98: f9400109     	ldr	x9, [x8]
+   14a9c: 9100e3e1     	add	x1, sp, #0x38
+   14aa0: f85e8129     	ldur	x9, [x9, #-0x18]
+   14aa4: 8b090100     	add	x0, x8, x9
+   14aa8: 97ffed77     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   14aac: 910062c0     	add	x0, x22, #0x18
+   14ab0: 94002cd0     	bl	0x1fdf0 <_ZNSt3__15mutex4lockEv@plt>
+   14ab4: a94426c8     	ldp	x8, x9, [x22, #0x40]
+   14ab8: 1280003b     	mov	w27, #-0x2              // =-2
+   14abc: 390162df     	strb	wzr, [x22, #0x58]
+   14ac0: eb09011f     	cmp	x8, x9
+   14ac4: 54fff5e0     	b.eq	0x14980 <android::Looper::pollAll(int, int*, int*, void**)+0x548>
+   14ac8: 17ffffb8     	b	0x149a8 <android::Looper::pollAll(int, int*, int*, void**)+0x570>
+   14acc: f90076c9     	str	x9, [x22, #0xe8]
+   14ad0: 17ffffac     	b	0x14980 <android::Looper::pollAll(int, int*, int*, void**)+0x548>
+   14ad4: 910062c0     	add	x0, x22, #0x18
+   14ad8: 290207e2     	stp	w2, w1, [sp, #0x10]
+   14adc: f90007e3     	str	x3, [sp, #0x8]
+   14ae0: 94002cc4     	bl	0x1fdf0 <_ZNSt3__15mutex4lockEv@plt>
+   14ae4: 9101a2c0     	add	x0, x22, #0x68
+   14ae8: 8b130341     	add	x1, x26, x19
+   14aec: 94001c0c     	bl	0x1bb1c <android::Looper::removeFd(int)+0xf8>
+--
+   14df8: f9400275     	ldr	x21, [x19]
+   14dfc: aa0003f4     	mov	x20, x0
+   14e00: b4000095     	cbz	x21, 0x14e10 <android::Looper::prepare(int)+0x74>
+   14e04: aa1503e0     	mov	x0, x21
+   14e08: aa1403e1     	mov	x1, x20
+   14e0c: 97ffee74     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   14e10: b50003f6     	cbnz	x22, 0x14e8c <android::Looper::prepare(int)+0xf0>
+   14e14: f9400288     	ldr	x8, [x20]
+   14e18: eb0802df     	cmp	x22, x8
+   14e1c: 540001c0     	b.eq	0x14e54 <android::Looper::prepare(int)+0xb8>
+   14e20: 97ffec6f     	bl	0xffdc <android::sp_report_race()>
+   14e24: aa1403e0     	mov	x0, x20
+   14e28: aa1303e1     	mov	x1, x19
+   14e2c: 97ffee6c     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   14e30: 39404288     	ldrb	w8, [x20, #0x10]
+   14e34: 6b0802bf     	cmp	w21, w8
+   14e38: 54000161     	b.ne	0x14e64 <android::Looper::prepare(int)+0xc8>
+   14e3c: a9434ff4     	ldp	x20, x19, [sp, #0x30]
+   14e40: a94257f6     	ldp	x22, x21, [sp, #0x20]
+   14e44: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+   14e48: 910103ff     	add	sp, sp, #0x40
+   14e4c: d50323bf     	autiasp
+   14e50: d65f03c0     	ret
+   14e54: f9000295     	str	x21, [x20]
+   14e58: 385fc3b5     	ldurb	w21, [x29, #-0x4]
+   14e5c: f9400274     	ldr	x20, [x19]
+   14e60: 17fffff4     	b	0x14e30 <android::Looper::prepare(int)+0x94>
+   14e64: 90ffffa1     	adrp	x1, 0x8000
+   14e68: 910e3c21     	add	x1, x1, #0x38f
+   14e6c: 90ffffa2     	adrp	x2, 0x8000
+   14e70: 91329c42     	add	x2, x2, #0xca7
+   14e74: 528000a0     	mov	w0, #0x5                // =5
+   14e78: 94002a88     	bl	0x1f898 <__android_log_print@plt>
+   14e7c: 17fffff0     	b	0x14e3c <android::Looper::prepare(int)+0xa0>
+   14e80: 910003e1     	mov	x1, sp
+   14e84: 97ffec80     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   14e88: 17ffffda     	b	0x14df0 <android::Looper::prepare(int)+0x54>
+   14e8c: aa1603e0     	mov	x0, x22
+   14e90: aa1403e1     	mov	x1, x20
+   14e94: 97ffec7c     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   14e98: 17ffffdf     	b	0x14e14 <android::Looper::prepare(int)+0x78>
+
+0000000000014e9c <android::Looper::sendMessageDelayed(long, android::sp<android::MessageHandler> const&, android::Message const&)>:
+   14e9c: d503233f     	paciasp
+   14ea0: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+   14ea4: a90157f6     	stp	x22, x21, [sp, #0x10]
+   14ea8: a9024ff4     	stp	x20, x19, [sp, #0x20]
+   14eac: 910003fd     	mov	x29, sp
+   14eb0: aa0003f5     	mov	x21, x0
+   14eb4: 52800020     	mov	w0, #0x1                // =1
+   14eb8: aa0303f3     	mov	x19, x3
+   14ebc: aa0203f4     	mov	x20, x2
+   14ec0: aa0103f6     	mov	x22, x1
+   14ec4: 97fff0e0     	bl	0x11244 <systemTime>
+   14ec8: ab160001     	adds	x1, x0, x22
+   14ecc: 54000126     	b.vs	0x14ef0 <android::Looper::sendMessageDelayed(long, android::sp<android::MessageHandler> const&, android::Message const&)+0x54>
+   14ed0: aa1503e0     	mov	x0, x21
+   14ed4: aa1403e2     	mov	x2, x20
+   14ed8: aa1303e3     	mov	x3, x19
+   14edc: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+   14ee0: a94157f6     	ldp	x22, x21, [sp, #0x10]
+   14ee4: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+   14ee8: d50323bf     	autiasp
+   14eec: 17ffed03     	b	0x102f8 <android::Looper::sendMessageAtTime(long, android::sp<android::MessageHandler> const&, android::Message const&)>
+   14ef0: 97fff0f7     	bl	0x112cc <systemTime+0x88>
+
+0000000000014ef4 <android::Looper::~Looper()>:
+   14ef4: d503233f     	paciasp
+   14ef8: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+--
+   15c68: b40000d4     	cbz	x20, 0x15c80 <android::String8::~String8()+0xa0>
+   15c6c: f9400288     	ldr	x8, [x20]
+   15c70: aa1303e1     	mov	x1, x19
+   15c74: f85e8108     	ldur	x8, [x8, #-0x18]
+   15c78: 8b080280     	add	x0, x20, x8
+   15c7c: 97ffead8     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   15c80: b5000175     	cbnz	x21, 0x15cac <android::String8::~String8()+0xcc>
+   15c84: f9400268     	ldr	x8, [x19]
+   15c88: eb0802bf     	cmp	x21, x8
+   15c8c: 540001c1     	b.ne	0x15cc4 <android::String8::~String8()+0xe4>
+   15c90: aa1303e0     	mov	x0, x19
+   15c94: f9000274     	str	x20, [x19]
+   15c98: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+   15c9c: f9400bf5     	ldr	x21, [sp, #0x10]
+   15ca0: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+   15ca4: d50323bf     	autiasp
+   15ca8: d65f03c0     	ret
+   15cac: f94002a8     	ldr	x8, [x21]
+   15cb0: aa1303e1     	mov	x1, x19
+   15cb4: f85e8108     	ldur	x8, [x8, #-0x18]
+   15cb8: 8b0802a0     	add	x0, x21, x8
+   15cbc: 97ffe8f2     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   15cc0: 17fffff1     	b	0x15c84 <android::String8::~String8()+0xa4>
+   15cc4: 97ffe8c6     	bl	0xffdc <android::sp_report_race()>
+
+0000000000015cc8 <android::String16::editResize(unsigned long)>:
+   15cc8: d503233f     	paciasp
+   15ccc: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+   15cd0: f9000bf5     	str	x21, [sp, #0x10]
+   15cd4: a9024ff4     	stp	x20, x19, [sp, #0x20]
+   15cd8: 910003fd     	mov	x29, sp
+   15cdc: f9400008     	ldr	x8, [x0]
+   15ce0: b85fc109     	ldur	w9, [x8, #-0x4]
+   15ce4: 36f80149     	tbz	w9, #0x1f, 0x15d0c <android::String16::editResize(unsigned long)+0x44>
+   15ce8: d1006100     	sub	x0, x8, #0x18
+   15cec: 97fff021     	bl	0x11d70 <android::SharedBuffer::editResize(unsigned long) const>
+   15cf0: 52b00008     	mov	w8, #-0x80000000        // =-2147483648
+   15cf4: b9001408     	str	w8, [x0, #0x14]
+   15cf8: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+   15cfc: f9400bf5     	ldr	x21, [sp, #0x10]
+   15d00: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+   15d04: d50323bf     	autiasp
+   15d08: d65f03c0     	ret
+   15d0c: d37ff928     	lsl	x8, x9, #1
+   15d10: aa0003f5     	mov	x21, x0
+   15d14: aa0103e0     	mov	x0, x1
+   15d18: 91000908     	add	x8, x8, #0x2
+   15d1c: eb08003f     	cmp	x1, x8
+   15d20: 9a883033     	csel	x19, x1, x8, lo
+   15d24: 97fffcfc     	bl	0x15114 <android::SharedBuffer::alloc(unsigned long)>
+   15d28: 52b00008     	mov	w8, #-0x80000000        // =-2147483648
+   15d2c: f94002a1     	ldr	x1, [x21]
+   15d30: aa0003f4     	mov	x20, x0
+   15d34: b9001408     	str	w8, [x0, #0x14]
+   15d38: 91006000     	add	x0, x0, #0x18
+   15d3c: aa1303e2     	mov	x2, x19
+   15d40: 940028c2     	bl	0x20048 <memcpy@plt>
+   15d44: aa1403e0     	mov	x0, x20
+   15d48: 17ffffec     	b	0x15cf8 <android::String16::editResize(unsigned long)+0x30>
+
+0000000000015d4c <android::String8::format(char const*, ...)>:
+--
+   1613c: b900101f     	str	wzr, [x0, #0x10]
+   16140: fd000000     	str	d0, [x0]
+   16144: f9000f00     	str	x0, [x24, #0x18]
+   16148: aa0803e0     	mov	x0, x8
+   1614c: a9006709     	stp	x9, x25, [x24]
+   16150: 97ffe9a3     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   16154: f9400fb9     	ldr	x25, [x29, #0x18]
+   16158: b40000d9     	cbz	x25, 0x16170 <android::Looper::addFd(int, int, int, int (*)(int, int, void*), void*)+0xac>
+   1615c: f9400328     	ldr	x8, [x25]
+   16160: 910063a1     	add	x1, x29, #0x18
+   16164: f85e8108     	ldur	x8, [x8, #-0x18]
+   16168: 8b080320     	add	x0, x25, x8
+   1616c: 97ffe7c6     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   16170: f9400fa8     	ldr	x8, [x29, #0x18]
+   16174: eb08033f     	cmp	x25, x8
+   16178: 540005e1     	b.ne	0x16234 <android::Looper::addFd(int, int, int, int (*)(int, int, void*), void*)+0x170>
+   1617c: f9400308     	ldr	x8, [x24]
+   16180: f9000fb8     	str	x24, [x29, #0x18]
+   16184: 910023e1     	add	x1, sp, #0x8
+   16188: f90007f8     	str	x24, [sp, #0x8]
+   1618c: f85e8108     	ldur	x8, [x8, #-0x18]
+   16190: 8b080300     	add	x0, x24, x8
+   16194: 97ffe992     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   16198: 910023e4     	add	x4, sp, #0x8
+   1619c: aa1703e0     	mov	x0, x23
+   161a0: 2a1603e1     	mov	w1, w22
+   161a4: 2a1503e2     	mov	w2, w21
+   161a8: 2a1403e3     	mov	w3, w20
+   161ac: aa1303e5     	mov	x5, x19
+   161b0: 97ffe4fb     	bl	0xf59c <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)>
+   161b4: f9400308     	ldr	x8, [x24]
+   161b8: 2a0003f3     	mov	w19, w0
+   161bc: 910023e1     	add	x1, sp, #0x8
+   161c0: f85e8108     	ldur	x8, [x8, #-0x18]
+   161c4: 8b080300     	add	x0, x24, x8
+   161c8: 97ffe7af     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   161cc: f9400fa8     	ldr	x8, [x29, #0x18]
+   161d0: b40000c8     	cbz	x8, 0x161e8 <android::Looper::addFd(int, int, int, int (*)(int, int, void*), void*)+0x124>
+   161d4: f9400109     	ldr	x9, [x8]
+   161d8: 910063a1     	add	x1, x29, #0x18
+   161dc: f85e8129     	ldur	x9, [x9, #-0x18]
+   161e0: 8b090100     	add	x0, x8, x9
+   161e4: 97ffe7a8     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   161e8: 2a1303e0     	mov	w0, w19
+   161ec: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+   161f0: f94013f9     	ldr	x25, [sp, #0x20]
+   161f4: a94457f6     	ldp	x22, x21, [sp, #0x40]
+   161f8: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+   161fc: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+   16200: 910183ff     	add	sp, sp, #0x60
+   16204: d50323bf     	autiasp
+   16208: d65f03c0     	ret
+   1620c: 910023e4     	add	x4, sp, #0x8
+   16210: aa1703e0     	mov	x0, x23
+   16214: 2a1603e1     	mov	w1, w22
+   16218: 2a1503e2     	mov	w2, w21
+   1621c: 2a1403e3     	mov	w3, w20
+   16220: aa1303e5     	mov	x5, x19
+   16224: f90007ff     	str	xzr, [sp, #0x8]
+   16228: 97ffe4dd     	bl	0xf59c <android::Looper::addFd(int, int, int, android::sp<android::LooperCallback> const&, void*)>
+   1622c: 2a0003f3     	mov	w19, w0
+   16230: 17ffffe7     	b	0x161cc <android::Looper::addFd(int, int, int, int (*)(int, int, void*), void*)+0x108>
+   16234: 97ffe76a     	bl	0xffdc <android::sp_report_race()>
+
+0000000000016238 <android::SortedVectorImpl::remove(void const*)>:
+   16238: d503233f     	paciasp
+   1623c: a9bb7bfd     	stp	x29, x30, [sp, #-0x50]!
+   16240: f9000bf9     	str	x25, [sp, #0x10]
+   16244: a9025ff8     	stp	x24, x23, [sp, #0x20]
+   16248: a90357f6     	stp	x22, x21, [sp, #0x30]
+   1624c: a9044ff4     	stp	x20, x19, [sp, #0x40]
+   16250: 910003fd     	mov	x29, sp
+   16254: f9400808     	ldr	x8, [x0, #0x10]
+   16258: b40005e8     	cbz	x8, 0x16314 <android::SortedVectorImpl::remove(void const*)+0xdc>
+   1625c: f1000516     	subs	x22, x8, #0x1
+   16260: 540005a4     	b.mi	0x16314 <android::SortedVectorImpl::remove(void const*)+0xdc>
+   16264: f9400417     	ldr	x23, [x0, #0x8]
+   16268: f9401018     	ldr	x24, [x0, #0x20]
+--
+   17abc: b4002008     	cbz	x8, 0x17ebc <android::Thread::_threadLoop(void*)+0x430>
+   17ac0: f9400109     	ldr	x9, [x8]
+   17ac4: d10023a1     	sub	x1, x29, #0x8
+   17ac8: f85e8129     	ldur	x9, [x9, #-0x18]
+   17acc: 8b090100     	add	x0, x8, x9
+   17ad0: 97ffe343     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   17ad4: f85f83b8     	ldur	x24, [x29, #-0x8]
+   17ad8: f90007f8     	str	x24, [sp, #0x8]
+   17adc: b4001f78     	cbz	x24, 0x17ec8 <android::Thread::_threadLoop(void*)+0x43c>
+   17ae0: f9400308     	ldr	x8, [x24]
+   17ae4: 52800020     	mov	w0, #0x1                // =1
+   17ae8: f85e8108     	ldur	x8, [x8, #-0x18]
+   17aec: 8b080316     	add	x22, x24, x8
+   17af0: f94006d5     	ldr	x21, [x22, #0x8]
+   17af4: 910012a1     	add	x1, x21, #0x4
+   17af8: 940004a2     	bl	0x18d80 <android::LightRefBase_reportIncStrongRequireStrongFailed(void const*)+0x28>
+   17afc: 7144001f     	cmp	w0, #0x100, lsl #12     // =0x100000
+   17b00: 54001e82     	b.hs	0x17ed0 <android::Thread::_threadLoop(void*)+0x444>
+   17b04: f94006c8     	ldr	x8, [x22, #0x8]
+   17b08: f9000be8     	str	x8, [sp, #0x10]
+   17b0c: f9400295     	ldr	x21, [x20]
+   17b10: b4000155     	cbz	x21, 0x17b38 <android::Thread::_threadLoop(void*)+0xac>
+   17b14: f94002a8     	ldr	x8, [x21]
+   17b18: aa1403e1     	mov	x1, x20
+   17b1c: f85e8108     	ldur	x8, [x8, #-0x18]
+   17b20: 8b0802a0     	add	x0, x21, x8
+   17b24: 97ffe158     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   17b28: f9400288     	ldr	x8, [x20]
+   17b2c: eb0802bf     	cmp	x21, x8
+   17b30: 540010e1     	b.ne	0x17d4c <android::Thread::_threadLoop(void*)+0x2c0>
+   17b34: f900029f     	str	xzr, [x20]
+   17b38: 94001ff4     	bl	0x1fb08 <gettid@plt>
+   17b3c: 52800028     	mov	w8, #0x1                // =1
+   17b40: 52a20016     	mov	w22, #0x10000000        // =268435456
+   17b44: 52bdfe17     	mov	w23, #-0x10100000       // =-269484032
+   17b48: aa1803f9     	mov	x25, x24
+   17b4c: b9008260     	str	w0, [x19, #0x80]
+   17b50: f9400269     	ldr	x9, [x19]
+   17b54: 37000a08     	tbnz	w8, #0x0, 0x17c94 <android::Thread::_threadLoop(void*)+0x208>
+   17b58: f9401528     	ldr	x8, [x9, #0x28]
+   17b5c: aa1303e0     	mov	x0, x19
+   17b60: d63f0100     	blr	x8
+   17b64: 2a0003f4     	mov	w20, w0
+   17b68: 91006260     	add	x0, x19, #0x18
+   17b6c: 9400201d     	bl	0x1fbe0 <pthread_mutex_lock@plt>
+   17b70: 6b0003ff     	cmp	wzr, w0
+   17b74: 54001a26     	b.vs	0x17eb8 <android::Thread::_threadLoop(void*)+0x42c>
+   17b78: 360015f4     	tbz	w20, #0x0, 0x17e34 <android::Thread::_threadLoop(void*)+0x3a8>
+   17b7c: 3941d268     	ldrb	w8, [x19, #0x74]
+   17b80: 370015a8     	tbnz	w8, #0x0, 0x17e34 <android::Thread::_threadLoop(void*)+0x3a8>
+   17b84: 91006260     	add	x0, x19, #0x18
+   17b88: 9400201c     	bl	0x1fbf8 <pthread_mutex_unlock@plt>
+   17b8c: f85f83ba     	ldur	x26, [x29, #-0x8]
+   17b90: b400037a     	cbz	x26, 0x17bfc <android::Thread::_threadLoop(void*)+0x170>
+   17b94: f9400348     	ldr	x8, [x26]
+   17b98: 12800000     	mov	w0, #-0x1               // =-1
+   17b9c: f85e8108     	ldur	x8, [x8, #-0x18]
+   17ba0: 8b080355     	add	x21, x26, x8
+   17ba4: f94006b4     	ldr	x20, [x21, #0x8]
+   17ba8: aa1403e1     	mov	x1, x20
+   17bac: 94000669     	bl	0x19550 <android::elapsedRealtimeNano()+0x98>
+--
+   1b5b8: b40000e8     	cbz	x8, 0x1b5d4 <android::Looper::pollInner(int)+0x2bc>
+   1b5bc: f9400109     	ldr	x9, [x8]
+   1b5c0: 910043e1     	add	x1, sp, #0x10
+   1b5c4: f85e8129     	ldur	x9, [x9, #-0x18]
+   1b5c8: 8b090100     	add	x0, x8, x9
+   1b5cc: 97ffd484     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   1b5d0: f94002c1     	ldr	x1, [x22]
+   1b5d4: b9401288     	ldr	w8, [x20, #0x10]
+   1b5d8: aa1603e0     	mov	x0, x22
+   1b5dc: b90043e8     	str	w8, [sp, #0x40]
+   1b5e0: 940000ce     	bl	0x1b918 <android::Looper::awoken()+0x168>
+   1b5e4: aa1903e0     	mov	x0, x25
+   1b5e8: 39016277     	strb	w23, [x19, #0x58]
+   1b5ec: 94001207     	bl	0x1fe08 <_ZNSt3__15mutex6unlockEv@plt>
+   1b5f0: f9400be0     	ldr	x0, [sp, #0x10]
+   1b5f4: 910103e1     	add	x1, sp, #0x40
+   1b5f8: f9400008     	ldr	x8, [x0]
+   1b5fc: f9400908     	ldr	x8, [x8, #0x10]
+   1b600: d63f0100     	blr	x8
+   1b604: f9400be8     	ldr	x8, [sp, #0x10]
+   1b608: b40000c8     	cbz	x8, 0x1b620 <android::Looper::pollInner(int)+0x308>
+   1b60c: f9400109     	ldr	x9, [x8]
+   1b610: 910043e1     	add	x1, sp, #0x10
+   1b614: f85e8129     	ldur	x9, [x9, #-0x18]
+   1b618: 8b090100     	add	x0, x8, x9
+   1b61c: 97ffd29a     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   1b620: aa1903e0     	mov	x0, x25
+   1b624: 940011f3     	bl	0x1fdf0 <_ZNSt3__15mutex4lockEv@plt>
+   1b628: a9442668     	ldp	x8, x9, [x19, #0x40]
+   1b62c: 3901627f     	strb	wzr, [x19, #0x58]
+   1b630: eb09011f     	cmp	x8, x9
+   1b634: 54000940     	b.eq	0x1b75c <android::Looper::pollInner(int)+0x444>
+   1b638: 52800020     	mov	w0, #0x1                // =1
+   1b63c: 97ffd702     	bl	0x11244 <systemTime>
+   1b640: f94002d4     	ldr	x20, [x22]
+   1b644: f9400288     	ldr	x8, [x20]
+   1b648: eb00011f     	cmp	x8, x0
+   1b64c: 54fffb0d     	b.le	0x1b5ac <android::Looper::pollInner(int)+0x294>
+   1b650: 12800035     	mov	w21, #-0x2              // =-2
+   1b654: 17ffff95     	b	0x1b4a8 <android::Looper::pollInner(int)+0x190>
+   1b658: b9000ff5     	str	w21, [sp, #0xc]
+   1b65c: 17ffff95     	b	0x1b4b0 <android::Looper::pollInner(int)+0x198>
+   1b660: 37f808b6     	tbnz	w22, #0x1f, 0x1b774 <android::Looper::pollInner(int)+0x45c>
+   1b664: 34ffee36     	cbz	w22, 0x1b428 <android::Looper::pollInner(int)+0x110>
+   1b668: 910123e8     	add	x8, sp, #0x48
+   1b66c: d102c2b4     	sub	x20, x21, #0xb0
+   1b670: 2a1603fc     	mov	w28, w22
+   1b674: b0ffff76     	adrp	x22, 0x8000
+   1b678: 910e3ed6     	add	x22, x22, #0x38f
+   1b67c: d0ffff7b     	adrp	x27, 0x9000
+   1b680: 910c977b     	add	x27, x27, #0x325
+   1b684: 91002118     	add	x24, x8, #0x8
+   1b688: b0ffff77     	adrp	x23, 0x8000
+   1b68c: 913b92f7     	add	x23, x23, #0xee4
+   1b690: f940031a     	ldr	x26, [x24]
+   1b694: b85f8319     	ldur	w25, [x24, #-0x8]
+   1b698: f100075f     	cmp	x26, #0x1
+   1b69c: f90023fa     	str	x26, [sp, #0x40]
+   1b6a0: 54000101     	b.ne	0x1b6c0 <android::Looper::pollInner(int)+0x3a8>
+   1b6a4: 37000439     	tbnz	w25, #0x0, 0x1b728 <android::Looper::pollInner(int)+0x410>
+   1b6a8: 528000a0     	mov	w0, #0x5                // =5
+--
+   1b8e8: f8010c28     	str	x8, [x1, #0x10]!
+   1b8ec: b40000a8     	cbz	x8, 0x1b900 <android::Looper::awoken()+0x150>
+   1b8f0: f9400109     	ldr	x9, [x8]
+   1b8f4: f85e8129     	ldur	x9, [x9, #-0x18]
+   1b8f8: 8b090100     	add	x0, x8, x9
+   1b8fc: 97ffd3b8     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   1b900: f9400e88     	ldr	x8, [x20, #0x18]
+   1b904: f9000e68     	str	x8, [x19, #0x18]
+   1b908: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+   1b90c: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   1b910: d50323bf     	autiasp
+   1b914: d65f03c0     	ret
+   1b918: d503233f     	paciasp
+   1b91c: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   1b920: f9000bf3     	str	x19, [sp, #0x10]
+   1b924: 910003fd     	mov	x29, sp
+   1b928: f9400408     	ldr	x8, [x0, #0x8]
+   1b92c: aa0003f3     	mov	x19, x0
+   1b930: aa0103e2     	mov	x2, x1
+   1b934: 91006020     	add	x0, x1, #0x18
+   1b938: aa0803e1     	mov	x1, x8
+   1b93c: 9400016a     	bl	0x1bee4 <virtual thunk to android::LooperCallback::~LooperCallback()+0x110>
+   1b940: aa0003e1     	mov	x1, x0
+   1b944: aa1303e0     	mov	x0, x19
+   1b948: f9400bf3     	ldr	x19, [sp, #0x10]
+   1b94c: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   1b950: d50323bf     	autiasp
+   1b954: 14000122     	b	0x1bddc <virtual thunk to android::LooperCallback::~LooperCallback()+0x8>
+
+000000000001b958 <android::Looper::getFdStateDebug(int, int*, int*, android::sp<android::LooperCallback>*, void**)>:
+   1b958: d503233f     	paciasp
+   1b95c: d10143ff     	sub	sp, sp, #0x50
+   1b960: a9017bfd     	stp	x29, x30, [sp, #0x10]
+   1b964: a9025ff8     	stp	x24, x23, [sp, #0x20]
+   1b968: a90357f6     	stp	x22, x21, [sp, #0x30]
+   1b96c: a9044ff4     	stp	x20, x19, [sp, #0x40]
+   1b970: 910043fd     	add	x29, sp, #0x10
+   1b974: aa0003f3     	mov	x19, x0
+   1b978: 91006000     	add	x0, x0, #0x18
+   1b97c: aa0503f4     	mov	x20, x5
+   1b980: aa0403f5     	mov	x21, x4
+   1b984: aa0303f6     	mov	x22, x3
+   1b988: aa0203f7     	mov	x23, x2
+   1b98c: b81fc3a1     	stur	w1, [x29, #-0x4]
+   1b990: 94001118     	bl	0x1fdf0 <_ZNSt3__15mutex4lockEv@plt>
+   1b994: 91024260     	add	x0, x19, #0x90
+   1b998: d10013a1     	sub	x1, x29, #0x4
+   1b99c: 97ffecd3     	bl	0x16ce8 <android::Looper::repoll(int)+0x164>
+   1b9a0: b40002c0     	cbz	x0, 0x1b9f8 <android::Looper::getFdStateDebug(int, int*, int*, android::sp<android::LooperCallback>*, void**)+0xa0>
+   1b9a4: aa0003e8     	mov	x8, x0
+   1b9a8: 9101a260     	add	x0, x19, #0x68
+   1b9ac: 91006101     	add	x1, x8, #0x18
+   1b9b0: 97ffff95     	bl	0x1b804 <android::Looper::awoken()+0x54>
+   1b9b4: b4000220     	cbz	x0, 0x1b9f8 <android::Looper::getFdStateDebug(int, int*, int*, android::sp<android::LooperCallback>*, void**)+0xa0>
+   1b9b8: aa0003f8     	mov	x24, x0
+   1b9bc: b4000077     	cbz	x23, 0x1b9c8 <android::Looper::getFdStateDebug(int, int*, int*, android::sp<android::LooperCallback>*, void**)+0x70>
+   1b9c0: b9401f08     	ldr	w8, [x24, #0x1c]
+   1b9c4: b90002e8     	str	w8, [x23]
+   1b9c8: b4000076     	cbz	x22, 0x1b9d4 <android::Looper::getFdStateDebug(int, int*, int*, android::sp<android::LooperCallback>*, void**)+0x7c>
+   1b9cc: b9402308     	ldr	w8, [x24, #0x20]
+   1b9d0: b90002c8     	str	w8, [x22]
+--
+   1c0d4: b40000d4     	cbz	x20, 0x1c0ec <virtual thunk to android::LooperCallback::~LooperCallback()+0x318>
+   1c0d8: f9400288     	ldr	x8, [x20]
+   1c0dc: aa1303e1     	mov	x1, x19
+   1c0e0: f85e8108     	ldur	x8, [x8, #-0x18]
+   1c0e4: 8b080280     	add	x0, x20, x8
+   1c0e8: 97ffd1bd     	bl	0x107dc <android::RefBase::incStrong(void const*) const>
+   1c0ec: b40000d5     	cbz	x21, 0x1c104 <virtual thunk to android::LooperCallback::~LooperCallback()+0x330>
+   1c0f0: f94002a8     	ldr	x8, [x21]
+   1c0f4: aa1303e1     	mov	x1, x19
+   1c0f8: f85e8108     	ldur	x8, [x8, #-0x18]
+   1c0fc: 8b0802a0     	add	x0, x21, x8
+   1c100: 97ffcfe1     	bl	0x10084 <android::RefBase::decStrong(void const*) const>
+   1c104: f9400268     	ldr	x8, [x19]
+   1c108: eb0802bf     	cmp	x21, x8
+   1c10c: 54000101     	b.ne	0x1c12c <virtual thunk to android::LooperCallback::~LooperCallback()+0x358>
+   1c110: aa1303e0     	mov	x0, x19
+   1c114: f9000274     	str	x20, [x19]
+   1c118: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+   1c11c: f9400bf5     	ldr	x21, [sp, #0x10]
+   1c120: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+   1c124: d50323bf     	autiasp
+   1c128: d65f03c0     	ret
+   1c12c: 97ffcfac     	bl	0xffdc <android::sp_report_race()>
+   1c130: eb02003f     	cmp	x1, x2
+   1c134: 54000041     	b.ne	0x1c13c <virtual thunk to android::LooperCallback::~LooperCallback()+0x368>
+   1c138: d65f03c0     	ret
+   1c13c: d503233f     	paciasp
+   1c140: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   1c144: f9000bf3     	str	x19, [sp, #0x10]
+   1c148: 910003fd     	mov	x29, sp
+   1c14c: f9400408     	ldr	x8, [x0, #0x8]
+   1c150: aa0003f3     	mov	x19, x0
+   1c154: aa0203e0     	mov	x0, x2
+   1c158: aa0103e2     	mov	x2, x1
+   1c15c: aa0803e1     	mov	x1, x8
+   1c160: 97ffff61     	bl	0x1bee4 <virtual thunk to android::LooperCallback::~LooperCallback()+0x110>
+   1c164: aa0003e1     	mov	x1, x0
+   1c168: aa1303e0     	mov	x0, x19
+   1c16c: f9400bf3     	ldr	x19, [sp, #0x10]
+   1c170: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   1c174: d50323bf     	autiasp
+   1c178: 17ffff19     	b	0x1bddc <virtual thunk to android::LooperCallback::~LooperCallback()+0x8>
+   1c17c: d503233f     	paciasp
+   1c180: a9bc7bfd     	stp	x29, x30, [sp, #-0x40]!
+   1c184: f9000bf7     	str	x23, [sp, #0x10]
+   1c188: a90257f6     	stp	x22, x21, [sp, #0x20]
+   1c18c: a9034ff4     	stp	x20, x19, [sp, #0x30]
+   1c190: 910003fd     	mov	x29, sp
+   1c194: aa0303f4     	mov	x20, x3
+   1c198: aa0103f5     	mov	x21, x1
+   1c19c: aa0003f3     	mov	x19, x0
+   1c1a0: eb01001f     	cmp	x0, x1
+   1c1a4: aa0203f6     	mov	x22, x2
+   1c1a8: 54000280     	b.eq	0x1c1f8 <virtual thunk to android::LooperCallback::~LooperCallback()+0x424>
+   1c1ac: f94002c8     	ldr	x8, [x22]
+   1c1b0: f9400669     	ldr	x9, [x19, #0x8]
+   1c1b4: eb08013f     	cmp	x9, x8
+   1c1b8: 540000a1     	b.ne	0x1c1cc <virtual thunk to android::LooperCallback::~LooperCallback()+0x3f8>
+   1c1bc: b9401269     	ldr	w9, [x19, #0x10]
+   1c1c0: b940028a     	ldr	w10, [x20]
+   1c1c4: 6b0a013f     	cmp	w9, w10
+--
+   1c980: d503201f     	nop
+   1c984: 10f608e2     	adr	x2, 0x8aa0
+   1c988: aa1303e3     	mov	x3, x19
+   1c98c: 94000bf3     	bl	0x1f958 <__android_log_assert@plt>
+
+000000000001c990 <android::RefBase::incStrongRequireStrong(void const*) const>:
+   1c990: d503233f     	paciasp
+   1c994: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   1c998: f9000bf3     	str	x19, [sp, #0x10]
+   1c99c: 910003fd     	mov	x29, sp
+   1c9a0: f9400413     	ldr	x19, [x0, #0x8]
+   1c9a4: 52800020     	mov	w0, #0x1                // =1
+   1c9a8: 91001261     	add	x1, x19, #0x4
+   1c9ac: 97fff0f5     	bl	0x18d80 <android::LightRefBase_reportIncStrongRequireStrongFailed(void const*)+0x28>
+   1c9b0: 7144001f     	cmp	w0, #0x100, lsl #12     // =0x100000
+   1c9b4: 54000143     	b.lo	0x1c9dc <android::RefBase::incStrongRequireStrong(void const*) const+0x4c>
+   1c9b8: 2a0003e4     	mov	w4, w0
+   1c9bc: d503201f     	nop
+   1c9c0: 10f60440     	adr	x0, 0x8a48
+   1c9c4: d503201f     	nop
+   1c9c8: 30f65be1     	adr	x1, 0x9545
+   1c9cc: d503201f     	nop
+   1c9d0: 10f60682     	adr	x2, 0x8aa0
+   1c9d4: aa1303e3     	mov	x3, x19
+   1c9d8: 94000be0     	bl	0x1f958 <__android_log_assert@plt>
+   1c9dc: 52800020     	mov	w0, #0x1                // =1
+   1c9e0: aa1303e1     	mov	x1, x19
+   1c9e4: 97fff0e7     	bl	0x18d80 <android::LightRefBase_reportIncStrongRequireStrongFailed(void const*)+0x28>
+   1c9e8: 7100041f     	cmp	w0, #0x1
+   1c9ec: 5400010b     	b.lt	0x1ca0c <android::RefBase::incStrongRequireStrong(void const*) const+0x7c>
+   1c9f0: 52a20008     	mov	w8, #0x10000000         // =268435456
+   1c9f4: 6b08001f     	cmp	w0, w8
+   1c9f8: 540000a0     	b.eq	0x1ca0c <android::RefBase::incStrongRequireStrong(void const*) const+0x7c>
+   1c9fc: f9400bf3     	ldr	x19, [sp, #0x10]
+   1ca00: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   1ca04: d50323bf     	autiasp
+   1ca08: d65f03c0     	ret
+   1ca0c: d503201f     	nop
+   1ca10: 10f62fc0     	adr	x0, 0x9008
+   1ca14: d503201f     	nop
+   1ca18: 30f65961     	adr	x1, 0x9545
+   1ca1c: d503201f     	nop
+   1ca20: 50f63cc2     	adr	x2, 0x91ba
+   1ca24: aa1303e3     	mov	x3, x19
+   1ca28: 94000bcc     	bl	0x1f958 <__android_log_assert@plt>
+
+000000000001ca2c <android::RefBase::weakref_type::decWeak(void const*)>:
+   1ca2c: d503233f     	paciasp
+   1ca30: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+   1ca34: a9014ff4     	stp	x20, x19, [sp, #0x10]
+   1ca38: 910003fd     	mov	x29, sp
+   1ca3c: aa0103f4     	mov	x20, x1
+   1ca40: aa0003f3     	mov	x19, x0
+   1ca44: 91001001     	add	x1, x0, #0x4
+   1ca48: 12800000     	mov	w0, #-0x1               // =-1
+   1ca4c: 97fff2c1     	bl	0x19550 <android::elapsedRealtimeNano()+0x98>
+   1ca50: 51440008     	sub	w8, w0, #0x100, lsl #12 // =0x100000
+   1ca54: 3144011f     	cmn	w8, #0x100, lsl #12     // =0x100000
+   1ca58: 54000429     	b.ls	0x1cadc <android::RefBase::weakref_type::decWeak(void const*)+0xb0>
+   1ca5c: 7100041f     	cmp	w0, #0x1
+   1ca60: 54000361     	b.ne	0x1cacc <android::RefBase::weakref_type::decWeak(void const*)+0xa0>
+   1ca64: d50339bf     	dmb	ishld
+   1ca68: b9401268     	ldr	w8, [x19, #0x10]
+   1ca6c: 37000168     	tbnz	w8, #0x0, 0x1ca98 <android::RefBase::weakref_type::decWeak(void const*)+0x6c>
+   1ca70: b9400268     	ldr	w8, [x19]
+   1ca74: 52a20009     	mov	w9, #0x10000000         // =268435456
+   1ca78: 6b09011f     	cmp	w8, w9
+   1ca7c: 54000400     	b.eq	0x1cafc <android::RefBase::weakref_type::decWeak(void const*)+0xd0>
+   1ca80: aa1303e0     	mov	x0, x19
+   1ca84: 52800301     	mov	w1, #0x18               // =24
+   1ca88: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+   1ca8c: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   1ca90: d50323bf     	autiasp
+   1ca94: 14000bdb     	b	0x1fa00 <_ZdlPvm@plt>
+   1ca98: f9400660     	ldr	x0, [x19, #0x8]
+   1ca9c: aa1403e1     	mov	x1, x20
+   1caa0: f9400008     	ldr	x8, [x0]
+   1caa4: f9401508     	ldr	x8, [x8, #0x28]
+   1caa8: d63f0100     	blr	x8
+   1caac: f9400660     	ldr	x0, [x19, #0x8]
+   1cab0: b40000e0     	cbz	x0, 0x1cacc <android::RefBase::weakref_type::decWeak(void const*)+0xa0>
+   1cab4: f9400008     	ldr	x8, [x0]
+   1cab8: f9400510     	ldr	x16, [x8, #0x8]
+   1cabc: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+   1cac0: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+   1cac4: d50323bf     	autiasp
+   1cac8: d61f0200     	br	x16
+   1cacc: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+[unreal3579@unreal3579-pc ~]$ 
+
